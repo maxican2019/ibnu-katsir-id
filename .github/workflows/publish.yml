@@ -34,6 +34,7 @@ jobs:
       - name: Siapkan situs
         run: |
           cp config/notice.json dist/notice.json
+          mkdir -p dist/demo && cp examples/web/index.html dist/demo/index.html
           touch dist/.nojekyll
           tar -czf api-v1.tar.gz -C dist api
           gzip -k -9 ibnu_katsir_id_full.db
@@ -57,9 +58,24 @@ jobs:
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
+    outputs:
+      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - id: deploy
         uses: actions/deploy-pages@v4
+
+  smoke:
+    needs: pages
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Uji situs yang sudah terbit (CORS, gzip, ayat -> blok, demo)
+        run: |
+          sleep 30
+          python scripts/smoke_live.py "${{ needs.pages.outputs.url }}"
 
   baca:
     needs: build
