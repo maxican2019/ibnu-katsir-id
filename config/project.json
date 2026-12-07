@@ -1,7 +1,7 @@
 {
   "name": "Tafsir Ibnu Katsir Terbuka (Arab + Indonesia)",
-  "repo_url": "https://github.com/<pengguna>/<repo>",
-  "pages_url": "https://<pengguna>.github.io/<repo>",
+  "repo_url": "https://github.com/maxican2019/ibnu-katsir-id",
+  "pages_url": "https://maxican2019.github.io/ibnu-katsir-id",
   "api_base_path": "api/v1",
   "per_page": 20,
   "edition": "ar-tafsir-ibn-kathir"

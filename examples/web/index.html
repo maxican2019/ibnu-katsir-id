@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tafsir Ibnu Katsir Terbuka — contoh klien</title>
+<style>
+:root{--bg:#fafaf7;--fg:#1c1c1a;--mut:#6b6b66;--card:#fff;--line:#dcdcd4;--acc:#1f6f55;--warn:#fff4d6;--warnfg:#5c4500}
+@media (prefers-color-scheme:dark){:root{--bg:#161614;--fg:#ecebe6;--mut:#9a9992;--card:#1f1f1c;--line:#34342f;--acc:#5fc9a2;--warn:#3a3112;--warnfg:#f0dfa0}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,sans-serif}
+main{max-width:780px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:1.3rem;margin:.2rem 0 1rem}
+.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:end}
+label{display:flex;flex-direction:column;font-size:.8rem;color:var(--mut);gap:2px}
+select,input,button{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg)}
+input{width:90px}button{background:var(--acc);color:#fff;border-color:var(--acc);cursor:pointer}
+button.alt{background:var(--card);color:var(--fg);border-color:var(--line)}button:disabled{opacity:.5}
+.notice{background:var(--warn);color:var(--warnfg);padding:10px 12px;border-radius:8px;margin:16px 0;font-size:.88rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin-top:12px}
+.meta{color:var(--mut);font-size:.85rem;margin-bottom:8px}
+.ar{direction:rtl;font-size:1.35rem;line-height:2.1;white-space:pre-wrap;font-family:"Amiri","Noto Naskh Arabic","Traditional Arabic",serif}
+.id{white-space:pre-wrap;margin-top:12px}.err{color:#b3261e;margin-top:12px}
+details{margin-top:8px}summary{cursor:pointer;color:var(--mut)}
+a{color:var(--acc)}
+</style>
+</head>
+<body>
+<main>
+<h1>Tafsir Ibnu Katsir Terbuka — contoh klien</h1>
+<div class="bar">
+  <label>Surat <select id="surah"></select></label>
+  <label>Ayat <input id="ayah" type="number" min="1" value="1"></label>
+  <button id="go">Tampilkan</button>
+  <button id="prev" class="alt" disabled>« Blok</button>
+  <button id="next" class="alt" disabled>Blok »</button>
+</div>
+<div class="notice" id="notice">Terjemahan Indonesia dibuat dengan bantuan AI dan belum diverifikasi ahli. Rujuklah kitab asli dan ulama.</div>
+<div id="out"></div>
+<p class="meta">Data dimuat dari <code id="basetxt"></code></p>
+</main>
+<script>
+// Basis API: ../api/v1/ relatif terhadap halaman ini (situs Pages), atau ?base=URL untuk uji lokal.
+const q = new URLSearchParams(location.search);
+let BASE = q.get('base') || new URL('../api/v1/', location.href).href;
+if (!BASE.endsWith('/')) BASE += '/';
+document.getElementById('basetxt').textContent = BASE;
+
+const $ = id => document.getElementById(id);
+const get = async p => { const r = await fetch(new URL(p, BASE)); if (!r.ok) throw new Error(r.status + ' ' + p); return r.json(); };
+let current = null;
+
+function show(res) {
+  const b = res.block, n = res.notice;
+  current = b;
+  $('notice').textContent = n.disclaimer + ' ' + n.attribution;
+  const out = $('out'); out.textContent = '';
+  const card = document.createElement('div'); card.className = 'card';
+  const meta = document.createElement('div'); meta.className = 'meta';
+  meta.textContent = `Blok ${b.id} · QS ${b.ayat} · juz ${Array.isArray(b.juz) ? b.juz.join('–') : b.juz} · tinjauan: ${b.review}`;
+  const ar = document.createElement('div'); ar.className = 'ar'; ar.lang = 'ar'; ar.textContent = b.ar.text;
+  const idn = document.createElement('div'); idn.className = 'id';
+  idn.textContent = b.indonesia.text + '\n\n(terjemahan AI, belum diverifikasi)';
+  const det = document.createElement('details');
+  const sm = document.createElement('summary'); sm.textContent = 'Koreksi';
+  const lk = document.createElement('div');
+  for (const [k, label] of [['edit_id', 'Koreksi terjemahan'], ['edit_ar', 'Koreksi teks Arab']]) {
+    if (!b.links[k]) continue;
+    const a = document.createElement('a'); a.href = b.links[k]; a.textContent = label; a.target = '_blank'; a.rel = 'noopener';
+    lk.append(a, ' · ');
+  }
+  det.append(sm, lk);
+  card.append(meta, ar, idn, det); out.append(card);
+  $('prev').disabled = !b.links.prev; $('next').disabled = !b.links.next;
+}
+const fail = e => { $('out').innerHTML = ''; const d = document.createElement('div'); d.className = 'err';
+  d.textContent = 'Gagal memuat: ' + e.message + (location.protocol === 'file:' ? ' (buka lewat server, bukan file://)' : ''); $('out').append(d); };
+
+async function load() {
+  try {
+    const a = await get(`all/ayah/${$('surah').value}/${$('ayah').value}.json`);
+    show(await get(a.block_url));
+  } catch (e) { fail(e); }
+}
+async function nav(k) { try { show(await get(current.links[k])); } catch (e) { fail(e); } }
+
+(async () => {
+  try {
+    const s = await get('surah.json');
+    for (const x of s.surahs) { const o = document.createElement('option'); o.value = x.number; o.textContent = `${x.number}. ${x.name_latin}`; $('surah').append(o); }
+    $('surah').value = q.get('s') || 1; $('ayah').value = q.get('a') || 1;
+    await load();
+  } catch (e) { fail(e); }
+})();
+$('go').onclick = load; $('prev').onclick = () => nav('prev'); $('next').onclick = () => nav('next');
+</script>
+</body>
+</html>

@@ -2,7 +2,7 @@
 
 API ini berupa **berkas JSON statis** yang disajikan GitHub Pages. Tidak ada server, kunci API, atau batas per pengguna dari proyek ini; hanya batas wajar milik GitHub.
 
-- Basis URL: `https://<pengguna>.github.io/<repo>/api/v1/`
+- Basis URL: `https://maxican2019.github.io/ibnu-katsir-id/api/v1/`
 - Semua endpoint adalah `GET`, hanya-baca, berformat JSON UTF-8.
 - Header CORS terbuka, jadi bisa dipanggil dari browser.
 - **Wajib:** bila Anda menampilkan atau mempublikasikan ulang isinya, sertakan penafian dan atribusi dari objek `notice` (lihat [TERMS.md](../TERMS.md)).
@@ -52,8 +52,8 @@ Semua tautan di dalam respons (`links`, `next`, `prev`, `block_url`) bersifat re
     "review": "machine",
     "links": {"prev": "all/block/254.json", "next": "all/block/256.json",
               "surah": "all/surah/4.json", "page": "all/blocks/page-13.json",
-              "edit_id": "https://github.com/<pengguna>/<repo>/blob/main/data/id/…",
-              "edit_ar": "https://github.com/<pengguna>/<repo>/blob/main/data/ar/…"}
+              "edit_id": "https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/…",
+              "edit_ar": "https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/…"}
   },
   "notice": {"disclaimer": "…", "attribution": "…", "terms": "…"}
 }
@@ -86,11 +86,11 @@ Pada varian `ar`, kunci `indonesia` dan `review` tidak ada; pada varian `id`, ku
 ## Contoh kode
 
 ```bash
-curl -s https://<pengguna>.github.io/<repo>/api/v1/meta.json
+curl -s https://maxican2019.github.io/ibnu-katsir-id/api/v1/meta.json
 ```
 
 ```javascript
-const base = "https://<pengguna>.github.io/<repo>/api/v1/";
+const base = "https://maxican2019.github.io/ibnu-katsir-id/api/v1/";
 const ayah = await (await fetch(base + "all/ayah/2/255.json")).json();
 const block = await (await fetch(base + ayah.block_url)).json();
 console.log(block.block.indonesia.text);
@@ -99,14 +99,14 @@ console.log(block.notice.disclaimer); // tampilkan bersama teks
 
 ```python
 import requests
-base = "https://<pengguna>.github.io/<repo>/api/v1/"
+base = "https://maxican2019.github.io/ibnu-katsir-id/api/v1/"
 a = requests.get(base + "all/ayah/2/255.json").json()
 b = requests.get(base + a["block_url"]).json()["block"]
 print(b["indonesia"]["text"])
 ```
 
 ```dart
-final base = 'https://<pengguna>.github.io/<repo>/api/v1/';
+final base = 'https://maxican2019.github.io/ibnu-katsir-id/api/v1/';
 final a = jsonDecode((await http.get(Uri.parse('${base}all/ayah/2/255.json'))).body);
 final b = jsonDecode((await http.get(Uri.parse(base + a['block_url']))).body);
 print(b['block']['indonesia']['text']);
