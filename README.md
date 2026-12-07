@@ -1,3 +1,5 @@
+<h1 align="center">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</h1>
+
 # Tafsir Ibnu Katsir Terbuka (Terjemahan Indonesia)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan **belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab**. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
