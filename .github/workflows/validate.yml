@@ -18,16 +18,14 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Pull request terjemahan tidak boleh mengubah teks Arab (dan sebaliknya)
+      - name: Daftar berkas yang berubah
         run: |
           git diff --name-only origin/${{ github.base_ref }}...HEAD > changed.txt
           cat changed.txt
-          if grep -q '^data/ar/' changed.txt && grep -q '^data/id/' changed.txt; then
-            echo "::error::Satu pull request tidak boleh mengubah data/ar/ dan data/id/ sekaligus."
+          # hanya berkas yang ditambah atau diubah; penghapusan data/ar/ diizinkan
+          if git diff --name-only --diff-filter=AMR origin/${{ github.base_ref }}...HEAD | grep -q '^data/ar/'; then
+            echo "::error::Teks Arab tidak disimpan di repositori ini (data/ar/ tidak boleh ada)."
             exit 1
-          fi
-          if grep -q '^data/ar/' changed.txt; then
-            echo "::notice::Menyentuh data/ar/: butuh label perlu-tinjauan-arab dan persetujuan penelaah Arab."
           fi
 
       - name: Batas 10 blok per pull request

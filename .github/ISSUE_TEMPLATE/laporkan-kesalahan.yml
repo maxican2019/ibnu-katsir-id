@@ -1,5 +1,5 @@
 name: Laporkan kesalahan
-description: Laporkan salah ketik, salah terjemah, atau kesalahan teks Arab pada sebuah blok
+description: Laporkan salah ketik, atau salah terjemah pada sebuah blok
 labels: [koreksi]
 body:
   - type: input
@@ -13,7 +13,7 @@ body:
     id: jenis
     attributes:
       label: Jenis kesalahan
-      options: [Salah ketik, Terjemahan, Teks Arab, Format]
+      options: [Salah ketik, Terjemahan, Format]
     validations:
       required: true
   - type: textarea
