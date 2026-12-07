@@ -18,7 +18,6 @@ button.alt{background:var(--card);color:var(--fg);border-color:var(--line)}butto
 .notice{background:var(--warn);color:var(--warnfg);padding:10px 12px;border-radius:8px;margin:16px 0;font-size:.88rem}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin-top:12px}
 .meta{color:var(--mut);font-size:.85rem;margin-bottom:8px}
-.ar{direction:rtl;font-size:1.35rem;line-height:2.1;white-space:pre-wrap;font-family:"Amiri","Noto Naskh Arabic","Traditional Arabic",serif}
 .id{white-space:pre-wrap;margin-top:12px}.err{color:#b3261e;margin-top:12px}
 details{margin-top:8px}summary{cursor:pointer;color:var(--mut)}
 a{color:var(--acc)}
@@ -57,19 +56,18 @@ function show(res) {
   const card = document.createElement('div'); card.className = 'card';
   const meta = document.createElement('div'); meta.className = 'meta';
   meta.textContent = `Blok ${b.id} · QS ${b.ayat} · juz ${Array.isArray(b.juz) ? b.juz.join('–') : b.juz} · tinjauan: ${b.review}`;
-  const ar = document.createElement('div'); ar.className = 'ar'; ar.lang = 'ar'; ar.textContent = b.ar.text;
   const idn = document.createElement('div'); idn.className = 'id';
   idn.textContent = b.indonesia.text + '\n\n(terjemahan AI, belum diverifikasi)';
   const det = document.createElement('details');
   const sm = document.createElement('summary'); sm.textContent = 'Koreksi';
   const lk = document.createElement('div');
-  for (const [k, label] of [['edit_id', 'Koreksi terjemahan'], ['edit_ar', 'Koreksi teks Arab']]) {
+  for (const [k, label] of [['edit_id', 'Koreksi terjemahan']]) {
     if (!b.links[k]) continue;
     const a = document.createElement('a'); a.href = b.links[k]; a.textContent = label; a.target = '_blank'; a.rel = 'noopener';
     lk.append(a, ' · ');
   }
   det.append(sm, lk);
-  card.append(meta, ar, idn, det); out.append(card);
+  card.append(meta, idn, det); out.append(card);
   $('prev').disabled = !b.links.prev; $('next').disabled = !b.links.next;
 }
 const fail = e => { $('out').innerHTML = ''; const d = document.createElement('div'); d.className = 'err';
@@ -77,7 +75,7 @@ const fail = e => { $('out').innerHTML = ''; const d = document.createElement('d
 
 async function load() {
   try {
-    const a = await get(`all/ayah/${$('surah').value}/${$('ayah').value}.json`);
+    const a = await get(`id/ayah/${$('surah').value}/${$('ayah').value}.json`);
     show(await get(a.block_url));
   } catch (e) { fail(e); }
 }

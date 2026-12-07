@@ -13,7 +13,7 @@ ap = argparse.ArgumentParser()
 ap.add_argument('--out', default=os.path.join(ROOT, 'dist'))
 ap.add_argument('--ayah', choices=['inline', 'pointer'], default='pointer',
                 help='inline: berkas ayat memuat teks blok; pointer: hanya id blok + tautan')
-ap.add_argument('--langs', default='ar,id,all')
+ap.add_argument('--langs', default='id', help='hanya `id`; teks Arab tidak disertakan')
 a = ap.parse_args()
 
 cfg = json.load(open(os.path.join(ROOT, 'config/project.json'), encoding='utf-8'))
@@ -51,9 +51,7 @@ def block_obj(b, lang):
     j1, j2 = juz_of(juz, s, x), juz_of(juz, es, ex)
     o = {'id': b['id'], 'surah': s, 'ayah_from': x, 'ayah_to': ex,
          'juz': j1 if j1 == j2 else [j1, j2], 'crosses_juz': j1 != j2, 'ayat': b['ayat']}
-    if lang in ('ar', 'all'):
-        o['ar'] = {'text': b['ar'], 'chars': len(b['ar'])}
-    if lang in ('id', 'all'):
+    if lang == 'id':
         i = b['idn']
         o['id_text'] = {'text': i['text'], 'status': i['status'], 'model': i['model'], 'updated': i['updated']}
         o['review'] = 'machine'
@@ -101,8 +99,6 @@ for lang in LANGS:
                       'page': f'{lang}/blocks/page-{(bid - 1) // PER + 1}.json'}
         if data[bid].get('idn'):
             o['links']['edit_id'] = f"{cfg['repo_url']}/blob/main/data/id/{data[bid]['idn']['file']}"
-        if data[bid].get('ar_file'):
-            o['links']['edit_ar'] = f"{cfg['repo_url']}/blob/main/data/ar/{data[bid]['ar_file']}"
         dump(f'{lang}/block/{bid}.json', {'block': o, 'notice': NOTICE})
     for n in range(1, 115):
         sm = surahs[n - 1]
@@ -134,7 +130,7 @@ stamp = os.environ.get('SOURCE_DATE_EPOCH')
 meta = {'name': cfg['name'], 'api_version': 'v1', 'data_version': VERSION,
         'generated_at': (datetime.datetime.fromtimestamp(int(stamp), datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ') if stamp else None),
         'edition': cfg['edition'], 'counts': {'blocks': TOTAL, 'ayah': 6236, 'surah': 114, 'juz': 30, 'per_page': PER, 'total_pages': total_pages},
-        'langs': LANGS, 'ayah_mode': a.ayah, 'repo_url': cfg['repo_url'],
+        'langs': LANGS, 'ayah_mode': a.ayah, 'repo_url': cfg['repo_url'], 'license': cfg.get('license'),
         'endpoints': {'surah_list': 'surah.json', 'juz_list': 'juz.json',
                       'surah': '{lang}/surah/{1-114}.json', 'ayah': '{lang}/ayah/{surah}/{ayah}.json',
                       'juz': '{lang}/juz/{1-30}.json', 'block': '{lang}/block/{1-%d}.json' % TOTAL,

@@ -1,12 +1,11 @@
 #!/usr/bin/env python3
 """Validasi data sumber. Keluar dengan kode 1 bila ada kesalahan.
-Pemakaian: python scripts/validate.py [--ar data/ar] [--id data/id] [--max 50]"""
+Pemakaian: python scripts/validate.py [--id data/id] [--max 50]"""
 import re, os, sys, argparse, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from mdlib import *
 
 ap = argparse.ArgumentParser()
-ap.add_argument('--ar', default=os.path.join(ROOT, 'data/ar'))
 ap.add_argument('--id', default=os.path.join(ROOT, 'data/id'))
 ap.add_argument('--max', type=int, default=50)
 ap.add_argument('--total', type=int, default=1911)
@@ -57,8 +56,6 @@ def check_dir(path, kind):
                 try: parse_ayat(at['ayat'])
                 except ValueError as ex: E(w, str(ex))
             if not text.strip(): E(w, 'teks kosong')
-            if kind == 'ar' and int(at.get('chars', -1)) != len(text):
-                E(w, f"chars={at.get('chars')} tetapi panjang teks {len(text)} (jalankan scripts/fix_chars.py)")
             if kind == 'id' and at.get('status') == 'pending': E(w, 'status pending')
             if not depth_ok(text, '[[', ']]', 2): E(w, 'kurung [[ ]] tidak seimbang')
             if not depth_ok(text, '﴿', '﴾', 1): E(w, 'kurung ayat ﴿ ﴾ tidak seimbang')
@@ -70,19 +67,13 @@ def check_dir(path, kind):
                     if mm: E(w, f"ejaan: '{mm.group()}' -> {msg}")
     return seen
 
-ar = check_dir(a.ar, 'ar'); idn = check_dir(a.id, 'id')
-for name, s in (('Arab', ar), ('Indonesia', idn)):
-    miss = sorted(set(range(1, a.total + 1)) - set(s))
-    if miss: E(name, f'blok hilang: {miss[:20]}{"..." if len(miss) > 20 else ""} (total {len(miss)})')
-# ayat Arab == ayat Indonesia
-arat = {int(at['id']): at['ayat'] for at, _, _, _ in parse_many(a.ar)}
-for at, _, p, ln in parse_many(a.id):
-    if 'ayat' in at and arat.get(int(at['id'])) not in (None, at['ayat']):
-        E(f"{os.path.basename(p)}:{ln}", f"ayat {at['ayat']} != Arab {arat[int(at['id'])]}")
+idn = check_dir(a.id, 'id')
+miss = sorted(set(range(1, a.total + 1)) - set(idn))
+if miss: E('Indonesia', f'blok hilang: {miss[:20]}{"..." if len(miss) > 20 else ""} (total {len(miss)})')
 
 if errs:
     print(f'GAGAL: {len(errs)} masalah')
     for e in errs[:a.max]: print(' -', e)
     if len(errs) > a.max: print(f' ... dan {len(errs) - a.max} lainnya')
     sys.exit(1)
-print(f'OK: {len(ar)} blok Arab, {len(idn)} blok Indonesia')
+print(f'OK: {len(idn)} blok Indonesia')

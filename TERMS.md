@@ -4,7 +4,7 @@ Data di repositori ini boleh dipakai ulang sesuai lisensi yang berlaku (lihat [L
 
 ## Penafian baku
 
-> Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting. Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data <data_version>.
+> Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting. Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Terjemahan Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data <data_version>.
 
 ## Kewajiban pengguna
 
@@ -15,4 +15,4 @@ Data di repositori ini boleh dipakai ulang sesuai lisensi yang berlaku (lihat [L
 
 Objek `notice` pada setiap respons API memuat teks penafian dan atribusi yang dapat Anda tampilkan apa adanya.
 
-> Catatan pemelihara: dokumen ini menunggu peninjauan hukum dan keputusan lisensi data.
+> Catatan pemelihara: terjemahan Indonesia berlisensi CC BY-SA 4.0 (lihat LICENSE-DATA.md). Syarat di dokumen ini adalah tambahan di atas lisensi tersebut dan belum ditinjau ahli hukum. Repositori ini tidak menyimpan atau menyajikan teks Arab (lihat docs/SUMBER-ARAB.md).

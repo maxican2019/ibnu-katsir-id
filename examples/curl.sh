@@ -6,8 +6,8 @@ echo "== Info dataset"
 curl -s "$BASE/meta.json" | head -c 600; echo
 
 echo "== Ayat 2:255 -> blok (dua langkah: ayat lalu blok)"
-curl -s "$BASE/all/ayah/2/255.json"; echo
-curl -s "$BASE/all/block/166.json" | head -c 400; echo " ..."
+curl -s "$BASE/id/ayah/2/255.json"; echo
+curl -s "$BASE/id/block/166.json" | head -c 400; echo " ..."
 
-echo "== Surat Al-Fatihah, terjemahan saja"
+echo "== Surat Al-Fatihah"
 curl -s "$BASE/id/surah/1.json" | head -c 400; echo " ..."

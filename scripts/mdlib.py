@@ -70,20 +70,15 @@ def juz_of(juz, s, a):
     return r
 
 
-def load_dataset(ar_dir=None, id_dir=None):
-    """Gabungkan data Arab dan Indonesia per id blok."""
-    ar_dir = ar_dir or os.path.join(ROOT, 'data/ar')
+def load_dataset(id_dir=None):
+    """Baca data terjemahan Indonesia per id blok (proyek ini tidak menyimpan teks Arab)."""
     id_dir = id_dir or os.path.join(ROOT, 'data/id')
     blocks = {}
-    for attrs, text, p, ln in parse_many(ar_dir):
-        bid = int(attrs['id'])
-        blocks[bid] = {'id': bid, 'ayat': attrs['ayat'], 'ar': text, 'ar_file': os.path.basename(p),
-                       'idn': None}
     for attrs, text, p, ln in parse_many(id_dir):
         bid = int(attrs['id'])
-        b = blocks.setdefault(bid, {'id': bid, 'ayat': attrs.get('ayat'), 'ar': None})
-        b['idn'] = {'text': text, 'status': attrs.get('status', 'done'),
-                    'model': attrs.get('model', 'manual'),
-                    'updated': (attrs['updated'].replace('T', ' ') if 'updated' in attrs else None),
-                    'file': os.path.basename(p)}
+        blocks[bid] = {'id': bid, 'ayat': attrs['ayat'],
+                       'idn': {'text': text, 'status': attrs.get('status', 'done'),
+                               'model': attrs.get('model', 'manual'),
+                               'updated': (attrs['updated'].replace('T', ' ') if 'updated' in attrs else None),
+                               'file': os.path.basename(p)}}
     return blocks

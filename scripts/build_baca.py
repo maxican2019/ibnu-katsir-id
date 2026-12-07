@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Bangun Markdown bacaan per surat (baca/) dari data/ar dan data/id.
+"""Bangun Markdown bacaan per surat (baca/) dari data/id (terjemahan; tanpa teks Arab).
 
   python scripts/build_baca.py [--out baca] [--max-kb 350]
 
@@ -39,14 +39,11 @@ def ayat_label(b):
 
 def render_block(b):
     out = [f"### Blok {b['id']} · {ayat_label(b)}", '']
-    out += ['<div dir="rtl" lang="ar">', '', b['ar'].strip(), '', '</div>', '']
     idn = b.get('idn')
     out += [idn['text'].strip() if idn else '_(terjemahan belum tersedia)_', '']
     links = []
     if idn:
         links.append(f"[Koreksi terjemahan]({REPO}/blob/main/data/id/{idn['file']})")
-    if b.get('ar_file'):
-        links.append(f"[Koreksi teks Arab]({REPO}/blob/main/data/ar/{b['ar_file']})")
     links.append(f"[Laporkan kesalahan]({REPO}/issues/new?title=Blok+{b['id']}")
     links[-1] += ')'
     note = ' · '.join(links)
@@ -114,7 +111,7 @@ for sm in surahs:
     toc.append((sm, [(f'{base}/index.md', blocks)]))
 
 lines = ['# Bacaan per surat', '', DISCLAIMER,
-         'Daftar 114 surat. Setiap berkas berisi teks Arab dan terjemahan Indonesia per blok, dengan tautan koreksi.', '',
+         'Daftar 114 surat. Setiap berkas berisi terjemahan Indonesia per blok, dengan tautan koreksi. Teks Arab tidak disertakan (lihat [docs/SUMBER-ARAB.md](../docs/SUMBER-ARAB.md)).', '',
          '| No | Surat | Blok | Berkas |', '| --- | --- | --- | --- |']
 for sm, ent in toc:
     bl = ent[0][1]

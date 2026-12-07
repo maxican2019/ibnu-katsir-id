@@ -15,7 +15,7 @@ def get(path):
         return json.load(r)
 
 
-def get_ayah(surah, ayah, lang='all'):
+def get_ayah(surah, ayah, lang='id'):
     a = get(f'{lang}/ayah/{surah}/{ayah}.json')
     b = get(a['block_url'])
     return b['block'], b['notice']

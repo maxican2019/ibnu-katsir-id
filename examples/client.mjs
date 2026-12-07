@@ -1,4 +1,5 @@
 // Klien contoh (Node 18+ dan browser). Jalankan: node examples/client.mjs 2 255
+// Hanya terjemahan; teks Arab: lihat docs/SUMBER-ARAB.md.
 // Penafian dan atribusi dari `notice` WAJIB ditampilkan bila isi dipublikasikan ulang.
 const BASE = (globalThis.process?.env?.BASE) || 'https://maxican2019.github.io/ibnu-katsir-id/api/v1/';
 
@@ -9,14 +10,14 @@ const get = async (path) => {
 };
 
 /** Ambil tafsir untuk satu ayat. Mengembalikan { blok, notice }. */
-export async function getAyah(surah, ayah, lang = 'all') {
+export async function getAyah(surah, ayah, lang = 'id') {
   const a = await get(`${lang}/ayah/${surah}/${ayah}.json`);
   const b = await get(a.block_url);
   return { blok: b.block, rentang: [a.ayah_from, a.ayah_to], notice: b.notice };
 }
 
-/** Ambil semua blok satu surat. */
-export const getSurah = (n, lang = 'all') => get(`${lang}/surah/${n}.json`);
+/** Ambil semua blok satu surat (terjemahan). */
+export const getSurah = (n, lang = 'id') => get(`${lang}/surah/${n}.json`);
 
 // CLI
 if (globalThis.process?.argv?.[1]?.endsWith('client.mjs')) {

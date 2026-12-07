@@ -1,8 +1,14 @@
 {
-  "name": "Tafsir Ibnu Katsir Terbuka (Arab + Indonesia)",
+  "name": "Tafsir Ibnu Katsir Terbuka (Terjemahan Indonesia)",
   "repo_url": "https://github.com/maxican2019/ibnu-katsir-id",
   "pages_url": "https://maxican2019.github.io/ibnu-katsir-id",
   "api_base_path": "api/v1",
   "per_page": 20,
-  "edition": "ar-tafsir-ibn-kathir"
+  "edition": "id-tafsir-ibn-kathir",
+  "license": {
+    "translation": "CC-BY-SA-4.0",
+    "translation_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "arabic": "tidak disertakan; lihat docs/SUMBER-ARAB.md",
+    "code": "MIT"
+  }
 }

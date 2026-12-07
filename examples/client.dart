@@ -12,7 +12,7 @@ Future<Map<String, dynamic>> _get(String path) async {
 }
 
 /// Ambil tafsir untuk satu ayat (dua permintaan: ayat lalu blok).
-Future<Map<String, dynamic>> getAyah(int surah, int ayah, {String lang = 'all'}) async {
+Future<Map<String, dynamic>> getAyah(int surah, int ayah, {String lang = 'id'}) async {
   final a = await _get('$lang/ayah/$surah/$ayah.json');
   return _get(a['block_url'] as String); // {block: {...}, notice: {...}}
 }

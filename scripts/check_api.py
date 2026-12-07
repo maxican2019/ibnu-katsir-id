@@ -11,6 +11,7 @@ def J(rel): return json.load(open(os.path.join(B, rel), encoding='utf-8'))
 
 meta = J('meta.json'); N = meta['counts']['blocks']; PAGES = meta['counts']['total_pages']
 need(N == 1911 and meta['counts']['ayah'] == 6236, 'jumlah di meta.json salah')
+need(meta['langs'] == ['id'], 'langs harus ["id"]')
 need(meta.get('notice', {}).get('disclaimer'), 'meta tanpa disclaimer')
 need(len(J('surah.json')['surahs']) == 114 and len(J('juz.json')['juz']) == 30, 'daftar surat/juz salah')
 
@@ -31,8 +32,8 @@ for lang in meta['langs']:
         need((pg['next'] is None) == (p == PAGES) and (pg['prev'] is None) == (p == 1), f'{lang} page {p} tautan')
         for b in pg['blocks']:
             seen.add(b['id'])
-            need('ar' in b if lang != 'id' else 'ar' not in b, f'{lang} blok {b["id"]} kolom ar')
-            need('indonesia' in b if lang != 'ar' else 'indonesia' not in b, f'{lang} blok {b["id"]} kolom indonesia')
+            need('ar' not in b, f'{lang} blok {b["id"]}: teks Arab tidak boleh ada')
+            need('indonesia' in b, f'{lang} blok {b["id"]} kolom indonesia')
     need(seen == set(range(1, N + 1)), f'{lang}: paging tidak mencakup semua blok')
     # surat: semua ayat tertutup
     for n in (1, 2, 36, 114):
