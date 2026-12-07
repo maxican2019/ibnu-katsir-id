@@ -1,0 +1,9 @@
+# Surat 13. Ar-Ra'd (الرعد)
+
+> **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+
+Surat ini dipecah menjadi 2 bagian agar tampil utuh di GitHub.
+
+- [Ayat 1–33](001-033.md) (blok 807–829)
+- [Ayat 34–43](034-043.md) (blok 830–835)
