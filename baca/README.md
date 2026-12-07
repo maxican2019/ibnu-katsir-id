@@ -1,9 +1,9 @@
 # Bacaan per surat
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Terjemahan Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
-Daftar 114 surat. Setiap berkas berisi teks Arab dan terjemahan Indonesia per blok, dengan tautan koreksi.
+Daftar 114 surat. Setiap berkas berisi terjemahan Indonesia per blok, dengan tautan koreksi. Teks Arab tidak disertakan (lihat [docs/SUMBER-ARAB.md](../docs/SUMBER-ARAB.md)).
 
 | No | Surat | Blok | Berkas |
 | --- | --- | --- | --- |
@@ -16,36 +16,36 @@ Daftar 114 surat. Setiap berkas berisi teks Arab dan terjemahan Indonesia per bl
 | 7 | Al-A'raf (الأعراف) | 438–538 | [007-al-araf/index.md](007-al-araf/index.md) |
 | 8 | Al-Anfal (الأنفال) | 539–575 | [008-al-anfal/index.md](008-al-anfal/index.md) |
 | 9 | At-Taubah (التوبة) | 576–654 | [009-at-taubah/index.md](009-at-taubah/index.md) |
-| 10 | Yunus (يونس) | 655–703 | [010-yunus/index.md](010-yunus/index.md) |
-| 11 | Hud (هود) | 704–758 | [011-hud/index.md](011-hud/index.md) |
-| 12 | Yusuf (يوسف) | 759–806 | [012-yusuf/index.md](012-yusuf/index.md) |
-| 13 | Ar-Ra'd (الرعد) | 807–835 | [013-ar-rad/index.md](013-ar-rad/index.md) |
-| 14 | Ibrahim (إبراهيم) | 836–859 | [014-ibrahim/index.md](014-ibrahim/index.md) |
+| 10 | Yunus (يونس) | 655–703 | [010-yunus.md](010-yunus.md) |
+| 11 | Hud (هود) | 704–758 | [011-hud.md](011-hud.md) |
+| 12 | Yusuf (يوسف) | 759–806 | [012-yusuf.md](012-yusuf.md) |
+| 13 | Ar-Ra'd (الرعد) | 807–835 | [013-ar-rad.md](013-ar-rad.md) |
+| 14 | Ibrahim (إبراهيم) | 836–859 | [014-ibrahim.md](014-ibrahim.md) |
 | 15 | Al-Hijr (الحجر) | 860–883 | [015-al-hijr.md](015-al-hijr.md) |
-| 16 | An-Nahl (النحل) | 884–938 | [016-an-nahl/index.md](016-an-nahl/index.md) |
+| 16 | An-Nahl (النحل) | 884–938 | [016-an-nahl.md](016-an-nahl.md) |
 | 17 | Al-Isra' (الإسراء) | 939–1001 | [017-al-isra/index.md](017-al-isra/index.md) |
-| 18 | Al-Kahf (الكهف) | 1002–1044 | [018-al-kahf/index.md](018-al-kahf/index.md) |
-| 19 | Maryam (مريم) | 1045–1075 | [019-maryam/index.md](019-maryam/index.md) |
-| 20 | Thaha (طه) | 1076–1107 | [020-thaha/index.md](020-thaha/index.md) |
-| 21 | Al-Anbiya' (الأنبياء) | 1108–1139 | [021-al-anbiya/index.md](021-al-anbiya/index.md) |
-| 22 | Al-Hajj (الحج) | 1140–1175 | [022-al-hajj/index.md](022-al-hajj/index.md) |
-| 23 | Al-Mu'minun (المؤمنون) | 1176–1199 | [023-al-muminun/index.md](023-al-muminun/index.md) |
+| 18 | Al-Kahf (الكهف) | 1002–1044 | [018-al-kahf.md](018-al-kahf.md) |
+| 19 | Maryam (مريم) | 1045–1075 | [019-maryam.md](019-maryam.md) |
+| 20 | Thaha (طه) | 1076–1107 | [020-thaha.md](020-thaha.md) |
+| 21 | Al-Anbiya' (الأنبياء) | 1108–1139 | [021-al-anbiya.md](021-al-anbiya.md) |
+| 22 | Al-Hajj (الحج) | 1140–1175 | [022-al-hajj.md](022-al-hajj.md) |
+| 23 | Al-Mu'minun (المؤمنون) | 1176–1199 | [023-al-muminun.md](023-al-muminun.md) |
 | 24 | An-Nur (النور) | 1200–1232 | [024-an-nur/index.md](024-an-nur/index.md) |
-| 25 | Al-Furqan (الفرقان) | 1233–1254 | [025-al-furqan/index.md](025-al-furqan/index.md) |
-| 26 | Asy-Syu'ara' (الشعراء) | 1255–1285 | [026-asy-syuara/index.md](026-asy-syuara/index.md) |
-| 27 | An-Naml (النمل) | 1286–1311 | [027-an-naml/index.md](027-an-naml/index.md) |
-| 28 | Al-Qashash (القصص) | 1312–1340 | [028-al-qashash/index.md](028-al-qashash/index.md) |
+| 25 | Al-Furqan (الفرقان) | 1233–1254 | [025-al-furqan.md](025-al-furqan.md) |
+| 26 | Asy-Syu'ara' (الشعراء) | 1255–1285 | [026-asy-syuara.md](026-asy-syuara.md) |
+| 27 | An-Naml (النمل) | 1286–1311 | [027-an-naml.md](027-an-naml.md) |
+| 28 | Al-Qashash (القصص) | 1312–1340 | [028-al-qashash.md](028-al-qashash.md) |
 | 29 | Al-'Ankabut (العنكبوت) | 1341–1364 | [029-al-ankabut.md](029-al-ankabut.md) |
 | 30 | Ar-Rum (الروم) | 1365–1384 | [030-ar-rum.md](030-ar-rum.md) |
 | 31 | Luqman (لقمان) | 1385–1399 | [031-luqman.md](031-luqman.md) |
 | 32 | As-Sajdah (السجدة) | 1400–1409 | [032-as-sajdah.md](032-as-sajdah.md) |
 | 33 | Al-Ahzab (الأحزاب) | 1410–1445 | [033-al-ahzab/index.md](033-al-ahzab/index.md) |
-| 34 | Saba' (سبأ) | 1446–1464 | [034-saba/index.md](034-saba/index.md) |
+| 34 | Saba' (سبأ) | 1446–1464 | [034-saba.md](034-saba.md) |
 | 35 | Fathir (فاطر) | 1465–1484 | [035-fathir.md](035-fathir.md) |
 | 36 | Yasin (يس) | 1485–1505 | [036-yasin.md](036-yasin.md) |
-| 37 | Ash-Shaffat (الصافات) | 1506–1526 | [037-ash-shaffat/index.md](037-ash-shaffat/index.md) |
+| 37 | Ash-Shaffat (الصافات) | 1506–1526 | [037-ash-shaffat.md](037-ash-shaffat.md) |
 | 38 | Shad (ص) | 1527–1542 | [038-shad.md](038-shad.md) |
-| 39 | Az-Zumar (الزمر) | 1543–1568 | [039-az-zumar/index.md](039-az-zumar/index.md) |
+| 39 | Az-Zumar (الزمر) | 1543–1568 | [039-az-zumar.md](039-az-zumar.md) |
 | 40 | Ghafir (غافر) | 1569–1591 | [040-ghafir.md](040-ghafir.md) |
 | 41 | Fushshilat (فصلت) | 1592–1605 | [041-fushshilat.md](041-fushshilat.md) |
 | 42 | Asy-Syura (الشورى) | 1606–1622 | [042-asy-syura.md](042-asy-syura.md) |
@@ -62,7 +62,7 @@ Daftar 114 surat. Setiap berkas berisi teks Arab dan terjemahan Indonesia per bl
 | 53 | An-Najm (النجم) | 1709–1716 | [053-an-najm.md](053-an-najm.md) |
 | 54 | Al-Qamar (القمر) | 1717–1724 | [054-al-qamar.md](054-al-qamar.md) |
 | 55 | Ar-Rahman (الرحمن) | 1725–1732 | [055-ar-rahman.md](055-ar-rahman.md) |
-| 56 | Al-Waqi'ah (الواقعة) | 1733–1741 | [056-al-waqiah/index.md](056-al-waqiah/index.md) |
+| 56 | Al-Waqi'ah (الواقعة) | 1733–1741 | [056-al-waqiah.md](056-al-waqiah.md) |
 | 57 | Al-Hadid (الحديد) | 1742–1752 | [057-al-hadid.md](057-al-hadid.md) |
 | 58 | Al-Mujadilah (المجادلة) | 1753–1760 | [058-al-mujadilah.md](058-al-mujadilah.md) |
 | 59 | Al-Hasyr (الحشر) | 1761–1766 | [059-al-hasyr.md](059-al-hasyr.md) |
