@@ -31,7 +31,7 @@ Basis URL (setelah situs terbit): `https://maxican2019.github.io/ibnu-katsir-id/
 `{lang}` bisa `ar` (Arab), `id` (Indonesia), atau `all` (keduanya). Contoh:
 
 ```bash
-curl https://<pengguna>.github.io/<repo>/api/v1/id/surah/1.json
+curl https://maxican2019.github.io/ibnu-katsir-id/api/v1/id/surah/1.json
 ```
 
 Dokumentasi lengkap, bentuk respons, dan contoh kode ada di [API.md](API.md). Setiap respons memuat objek `notice` (penafian dan atribusi) yang **wajib** ikut ditampilkan bila Anda mempublikasikan ulang isinya.
