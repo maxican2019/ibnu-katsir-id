@@ -1,7 +1,7 @@
 # Surat 55. Ar-Rahman (الرحمن)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1725 · QS 55:1-13
@@ -158,7 +158,7 @@ Firman-Nya, “Maka nikmat Tuhanmu yang manakah yang kamu berdua dustakan?” Ma
 
 Imam Ahmad berkata: Yahya bin Ishaq telah menceritakan kepada kami, Ibnu Lahi‘ah telah menceritakan kepada kami, dari Abu Al-Aswad, dari ‘Urwah, dari Asma binti Abu Bakr, ia berkata: Aku mendengar Rasulullah ﷺ membaca ayat ini ketika beliau sedang salat menghadap ke arah rukun (Ka‘bah), sebelum beliau diperintahkan untuk menyampaikan dakwah secara terang-terangan, sementara orang-orang musyrik mendengarkan, “Maka nikmat Tuhanmu yang manakah yang kamu berdua dustakan?” [[Al-Musnad (6/349).]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part173_blok1721-1730.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part173_blok1721-1730.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1725)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part173_blok1721-1730.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part173_blok1721-1730.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1725)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -276,7 +276,7 @@ Firman-Nya, “Dan milik-Nyalah kapal-kapal yang berlayar,” maksudnya kapal-ka
 
 Ibnu Abi Hatim berkata: Ayahku telah menceritakan kepada kami, Musa bin Isma‘il telah menceritakan kepada kami, Hammad bin Salamah telah menceritakan kepada kami, Al-‘Arrar bin Suwaid telah menceritakan kepada kami, dari ‘Umairah bin Sa‘d, ia berkata: Aku pernah bersama Ali bin Abi Thalib radhiyallahu ‘anhu di tepi Sungai Efrat ketika sebuah kapal datang dengan layarnya terkembang. Ali membentangkan kedua tangannya, lalu berkata, “Allah ‘Azza wa Jalla berfirman, ‘Dan milik-Nyalah kapal-kapal yang berlayar di laut laksana gunung-gunung.’ Demi Zat yang menjadikan kapal itu berlayar di laut dengan segala keluasan airnya, aku tidak membunuh Utsman dan tidak pula ikut bersekongkol dalam pembunuhannya.”
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part173_blok1721-1730.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part173_blok1721-1730.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1726)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part173_blok1721-1730.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part173_blok1721-1730.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1726)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -362,7 +362,7 @@ Al-Bazzar berkata: Muhammad bin Al-Mutsanna telah menceritakan kepada kami, Muha
 
 Kemudian Ibnu Jarir berkata: Abu Kuraib telah menceritakan kepada kami, ‘Ubaidullah bin Musa telah menceritakan kepada kami, dari Abu Hamzah Ats-Tsumali, dari Sa‘id bin Jubair, dari Ibnu Abbas, bahwa Allah menciptakan Lauh Mahfuz dari mutiara putih. Kedua sisinya terbuat dari batu yakut merah. Penanya adalah cahaya dan tulisannya pun cahaya. Lebarnya sejauh jarak antara langit dan bumi. Setiap hari Dia memandangnya sebanyak tiga ratus enam puluh kali. Pada setiap pandangan, Dia menciptakan, menghidupkan, mematikan, memuliakan, menghinakan, dan melakukan apa saja yang Dia kehendaki. [[Tafsir Ath-Thabari (27/79).]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part173_blok1721-1730.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part173_blok1721-1730.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1727)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part173_blok1721-1730.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part173_blok1721-1730.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1727)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -461,7 +461,7 @@ Mujahid berkata, “*Nuhas* adalah tembaga kuning yang dilebur, lalu dituangkan 
 
 Makna semua pendapat tersebut adalah bahwa seandainya kalian berusaha melarikan diri pada hari kiamat, para malaikat dan para penjaga neraka akan mengembalikan kalian dengan mengirimkan nyala api dan tembaga cair kepada kalian agar kalian kembali. Karena itu, Dia berfirman, “Sehingga kalian tidak dapat menyelamatkan diri. Maka nikmat Tuhanmu yang manakah yang kamu berdua dustakan?”
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part173_blok1721-1730.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part173_blok1721-1730.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1728)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part173_blok1721-1730.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part173_blok1721-1730.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1728)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -593,7 +593,7 @@ Dari Al-Qurazhi juga diriwayatkan pendapat lain, bahwa *hamim an* berarti air ya
 
 Ketika hukuman bagi orang-orang berdosa yang durhaka dan kenikmatan bagi orang-orang bertakwa merupakan bagian dari karunia, rahmat, keadilan, dan kelembutan Allah terhadap makhluk-Nya, sementara peringatan-Nya tentang azab dan siksa-Nya dapat mencegah mereka dari kesyirikan, kemaksiatan, dan perbuatan lain yang mereka lakukan, Dia menyebut hal itu sebagai karunia bagi seluruh makhluk-Nya. Karena itu, Dia berfirman, “Maka nikmat Tuhanmu yang manakah yang kamu berdua dustakan?”
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part173_blok1721-1730.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part173_blok1721-1730.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1729)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part173_blok1721-1730.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part173_blok1721-1730.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1729)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -707,7 +707,7 @@ Ibrahim bin Al-Hakam bin Aban meriwayatkan dari ayahnya, dari ‘Ikrimah, dari I
 
 Ibnu Abbas berkata, “Tidak ada sesuatu pun di dunia yang menyerupai apa yang ada di akhirat selain nama-namanya.” Maksudnya, terdapat perbedaan yang sangat besar dan perbedaan yang nyata dalam tingkat keutamaan di antara keduanya.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part173_blok1721-1730.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part173_blok1721-1730.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1730)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part173_blok1721-1730.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part173_blok1721-1730.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1730)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -827,7 +827,7 @@ Kemudian At-Tirmidzi berkata: “Hadis ini gharib. Kami tidak mengetahuinya kecu
 
 Al-Baghawi juga meriwayatkan melalui hadis Ali bin Hujr, dari Ismail bin Ja'far, dari Muhammad bin Abi Harmalah—bekas budak Huwaitib bin Abdul Uzza—dari Atha bin Yasar, dari Abu Darda, bahwa ia mendengar Rasulullah ﷺ menyampaikan khutbah di atas mimbar sambil membaca: “Dan bagi orang yang takut akan saat menghadap Tuhannya ada dua surga.” Aku bertanya: “Meskipun ia berzina dan mencuri, wahai Rasulullah?” Rasulullah ﷺ menjawab: “Dan bagi orang yang takut akan saat menghadap Tuhannya ada dua surga.” Aku bertanya untuk kedua kalinya: “Meskipun ia berzina dan mencuri, wahai Rasulullah?” Rasulullah ﷺ menjawab: “Dan bagi orang yang takut akan saat menghadap Tuhannya ada dua surga.” Aku bertanya untuk ketiga kalinya: “Meskipun ia berzina dan mencuri, wahai Rasulullah?” Beliau menjawab: “Ya, meskipun Abu Darda tidak menyukainya.” [[Ma'alim At-Tanzil karya Al-Baghawi (7/452).]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part174_blok1731-1740.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part174_blok1731-1740.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1731)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part174_blok1731-1740.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part174_blok1731-1740.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1731)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -1047,7 +1047,7 @@ Menurutku, kedua makna tersebut saling berdekatan—dan Allah lebih mengetahui�
 
 Akhir penafsiran Surah Ar-Rahman. Segala puji dan karunia hanya milik Allah [[Tambahan dari naskah M dan A.]].
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part174_blok1731-1740.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part174_blok1731-1740.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1732)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part174_blok1731-1740.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part174_blok1731-1740.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1732)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 

@@ -1,7 +1,7 @@
 # Surat 62. Al-Jumu'ah (الجمعة)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1778 · QS 62:1-4
@@ -90,7 +90,7 @@ Firman Allah Ta'ala: ﴿Dan Dialah Yang Mahaperkasa lagi Mahabijaksana﴾, yakni
 
 Firman Allah Ta'ala: ﴿Itulah karunia Allah yang diberikan-Nya kepada siapa yang Dia kehendaki. Allah memiliki karunia yang sangat besar﴾. Maksudnya adalah kenabian agung yang Allah berikan kepada Muhammad ﷺ dan keistimewaan yang Dia berikan kepada umat beliau dengan diutusnya beliau kepada mereka.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part178_blok1771-1780.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part178_blok1771-1780.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1778)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part178_blok1771-1780.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part178_blok1771-1780.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1778)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -134,7 +134,7 @@ Firman Allah Ta'ala: ﴿Katakanlah, “Sesungguhnya kematian yang kalian hindari
 
 Dalam Al-Mu'jam karya Ath-Thabarani, melalui hadis Mu'adz Muhammad bin Muhammad Al-Hudzali, dari Yunus, dari Al-Hasan, dari Samurah, secara marfu', disebutkan: “Perumpamaan orang yang melarikan diri dari kematian adalah seperti seekor rubah yang ditagih utang oleh bumi. Ia berlari hingga ketika kelelahan dan terengah-engah, ia masuk ke dalam lubangnya. Bumi pun berkata kepadanya: ‘Wahai rubah, bayarlah utangku!’ Lalu ia keluar dengan napas tersengal-sengal. Demikianlah keadaannya hingga lehernya putus, lalu ia mati.” [[Al-Mu'jam Al-Kabir (7/222). Al-Uqaili meriwayatkannya dalam Adh-Dhu'afa' (4/200), dan melalui jalurnya Ibnu Al-Jauzi meriwayatkannya dalam Al-Ilal Al-Mutanahiyah (2/405). Ibnu Al-Jauzi berkata: “Hadis ini tidak sahih dari Rasulullah ﷺ. Mu'adz keliru dalam hadisnya dan tidak ada yang mengikutinya dalam memarfu'kannya. Yang benar, hadis ini mauquf pada Samurah.”]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part178_blok1771-1780.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part178_blok1771-1780.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1779)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part178_blok1771-1780.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part178_blok1771-1780.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1779)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -282,7 +282,7 @@ Firman Allah Ta'ala: ﴿Dan ingatlah Allah sebanyak-banyaknya agar kalian berunt
 
 Mujahid berkata: Seorang hamba belum termasuk orang-orang yang banyak mengingat Allah sampai ia mengingat Allah ketika berdiri, duduk, dan berbaring.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part178_blok1771-1780.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part178_blok1771-1780.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1780)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part178_blok1771-1780.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part178_blok1771-1780.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1780)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -330,7 +330,7 @@ Akan tetapi, ada satu hal yang perlu diketahui, yaitu bahwa dikatakan kisah ini 
 
 Firman-Nya: “Katakanlah, ‘Apa yang ada di sisi Allah,’” yakni pahala yang ada di sisi Allah di negeri akhirat, “lebih baik daripada permainan dan perdagangan. Dan Allah adalah sebaik-baik pemberi rezeki,” yakni bagi orang yang bertawakal kepada-Nya dan mencari rezeki pada waktunya.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part179_blok1781-1790.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part179_blok1781-1790.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1781)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part179_blok1781-1790.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part179_blok1781-1790.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1781)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 

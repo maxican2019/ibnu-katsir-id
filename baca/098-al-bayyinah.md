@@ -1,7 +1,7 @@
 # Surat 98. Al-Bayyinah (البينة)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1894 · QS 98:1-5
@@ -118,7 +118,7 @@ Firman-Nya: ﴿Padahal mereka tidak diperintahkan kecuali agar menyembah Allah d
 
 Banyak imam seperti Az-Zuhri dan Asy-Syafi'i berdalil dengan ayat yang mulia ini bahwa amal-amal termasuk dalam iman. Karena itu Dia berfirman: ﴿Padahal mereka tidak diperintahkan kecuali agar menyembah Allah dengan memurnikan ketaatan kepada-Nya dalam (menjalankan) agama dengan lurus, dan agar mendirikan shalat dan menunaikan zakat; dan yang demikian itulah agama yang lurus﴾.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part190_blok1891-1900.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part190_blok1891-1900.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1894)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part190_blok1891-1900.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part190_blok1891-1900.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1894)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -166,7 +166,7 @@ Al-Imam Ahmad berkata: Telah menceritakan kepada kami Ishaq bin 'Isa, telah menc
 
 Akhir tafsir Surah "Lam Yakun" [[Dalam M: "آخر تفسيرها" (akhir tafsirnya).]].
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part190_blok1891-1900.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part190_blok1891-1900.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1895)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part190_blok1891-1900.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part190_blok1891-1900.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1895)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 

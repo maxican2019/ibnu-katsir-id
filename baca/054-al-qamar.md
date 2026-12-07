@@ -1,7 +1,7 @@
 # Surat 54. Al-Qamar (القمر)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1717 · QS 54:1-5
@@ -252,7 +252,7 @@ Firman-Nya, “Dan sungguh, telah datang kepada mereka berita-berita.” Maksudn
 
 Firman-Nya, “(Al-Qur'an itu) adalah hikmah yang sempurna.” Maksudnya, dalam petunjuk yang Allah berikan kepada orang yang Dia beri petunjuk dan kesesatan yang Dia tetapkan bagi orang yang Dia sesatkan. “Maka tidak berguna lagi peringatan-peringatan itu.” Maksudnya, apakah gunanya peringatan bagi orang yang Allah tetapkan sebagai orang celaka dan Allah tutup hatinya? Siapakah yang dapat memberinya petunjuk setelah Allah? Ayat ini seperti firman-Nya, “Katakanlah, ‘Allah mempunyai hujah yang jelas dan sempurna. Jika Dia menghendaki, niscaya Dia memberi petunjuk kepada kalian semua.’” (Al-An‘am: 149). Demikian pula firman-Nya, “Tanda-tanda kebesaran Allah dan para pemberi peringatan tidak berguna bagi kaum yang tidak beriman.” (Yunus: 101).
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part172_blok1711-1720.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part172_blok1711-1720.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1717)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part172_blok1711-1720.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part172_blok1711-1720.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1717)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -270,7 +270,7 @@ Allah Ta'ala berfirman, “Maka berpalinglah engkau, wahai Muhammad, dari mereka
 
 “Dengan pandangan tertunduk.” Maksudnya, pandangan mata mereka hina dan tertunduk. “Mereka keluar dari kuburan,” yaitu kubur-kubur mereka, “seakan-akan mereka belalang yang beterbangan.” Maksudnya, dalam keadaan mereka menyebar dan bergegas menuju tempat perhitungan amal untuk memenuhi panggilan penyeru, mereka seperti belalang yang beterbangan di angkasa. Karena itu, Dia berfirman, “Dengan cepat,” yakni bergegas, “menuju penyeru,” tanpa menyelisihi dan tanpa berlambat-lambat. “Orang-orang kafir berkata, ‘Ini adalah hari yang sulit.’” Maksudnya, hari yang sangat dahsyat, muram, dan mengerikan. “Maka itulah hari yang sulit, bagi orang-orang kafir tidak mudah.” (Al-Muddatstsir: 9–10).
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part172_blok1711-1720.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part172_blok1711-1720.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1718)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part172_blok1711-1720.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part172_blok1711-1720.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1718)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -398,7 +398,7 @@ Ibnu Abi Hatim berkata: Ayahku telah menceritakan kepada kami, Al-Hasan bin Rafi
 
 Al-Bukhari juga menyebutkan riwayat ini dengan bentuk penegasan dari Muthar Al-Warraq. [[Dalam naskah A tertulis “atas”.]] Ibnu Jarir juga meriwayatkannya. [[Tafsir Ath-Thabari (27/57).]] Riwayat serupa juga dinukil dari Qatadah.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part172_blok1711-1720.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part172_blok1711-1720.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1719)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part172_blok1711-1720.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part172_blok1711-1720.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1719)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -422,7 +422,7 @@ Allah Ta'ala mengabarkan tentang kaum ‘Ad, kaum Nabi Hud, bahwa mereka juga me
 
 Firman-Nya, “Yang mencabut manusia seakan-akan mereka batang-batang pohon kurma yang tumbang.” Angin itu datang kepada salah seorang dari mereka, lalu mengangkatnya hingga menghilang dari pandangan. Kemudian angin membalikkan tubuhnya dengan kepala di bawah sehingga ia jatuh ke tanah. Kepalanya pun hancur, sementara jasadnya tertinggal tanpa kepala. Karena itu, Allah berfirman, “Seakan-akan mereka batang-batang pohon kurma yang tumbang. Maka betapa dahsyat azab-Ku dan peringatan-peringatan-Ku! Dan sungguh, telah Kami mudahkan Al-Qur'an untuk pelajaran. Maka adakah orang yang mau mengambil pelajaran?”
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part172_blok1711-1720.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part172_blok1711-1720.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1720)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part172_blok1711-1720.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part172_blok1711-1720.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1720)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -474,7 +474,7 @@ Ibnu Zaid berkata: Orang-orang Arab dahulu membuat pagar untuk unta dan ternak m
 
 Sa‘id bin Jubair berkata mengenai firman-Nya, “Seperti rumput kering yang dikumpulkan oleh orang yang membuat kandang,” maksudnya adalah tanah yang berhamburan dari dinding. Pendapat ini ganjil, sedangkan pendapat pertama lebih kuat. Allah lebih mengetahui.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part173_blok1721-1730.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part173_blok1721-1730.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1721)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part173_blok1721-1730.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part173_blok1721-1730.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1721)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -504,7 +504,7 @@ Ada pula yang mengatakan bahwa mereka sama sekali tidak lagi memiliki mata. Mere
 
 Allah Ta'ala berfirman, “Dan sungguh, pada pagi hari mereka ditimpa azab yang menetap.” Maksudnya, mereka tidak mempunyai jalan untuk menghindarinya dan tidak dapat melepaskan diri darinya. “Maka rasakanlah azab-Ku dan peringatan-peringatan-Ku! Dan sungguh, telah Kami mudahkan Al-Qur'an untuk pelajaran. Maka adakah orang yang mau mengambil pelajaran?”
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part173_blok1721-1730.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part173_blok1721-1730.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1722)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part173_blok1721-1730.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part173_blok1721-1730.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1722)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -544,7 +544,7 @@ Ibnu Abi Hatim berkata: Ayahku telah menceritakan kepada kami, Abu Ar-Rabi‘ Az
 
 Al-Bukhari berkata: Ibrahim bin Musa telah menceritakan kepada kami, Hisyam bin Yusuf telah menceritakan kepada kami, bahwa Ibnu Juraij mengabarkan kepada mereka: Yusuf bin Mahak telah mengabarkan kepadaku. Ia berkata: Aku sedang berada di sisi Aisyah Ummul Mukminin. Ia berkata, “Ayat ini turun kepada Muhammad ﷺ di Mekah, ketika aku masih seorang gadis yang sedang bermain: ‘Bahkan, hari kiamat itulah waktu yang dijanjikan kepada mereka, dan hari kiamat itu lebih dahsyat dan lebih pahit.’” Al-Bukhari meriwayatkannya secara ringkas di sini. [[Shahih Al-Bukhari, no. 4876.]] Ia juga meriwayatkannya secara panjang lebar dalam bab Keutamaan Al-Qur'an. [[Shahih Al-Bukhari, no. 4993.]] Muslim tidak meriwayatkannya.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part173_blok1721-1730.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part173_blok1721-1730.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1723)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part173_blok1721-1730.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part173_blok1721-1730.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1723)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -755,7 +755,7 @@ Muslim dan An-Nasa'i meriwayatkannya secara tersendiri melalui hadis Sufyan bin 
 
 Inilah akhir tafsir Surah “Telah Dekat Saatnya”. Segala puji dan karunia hanyalah milik Allah. Dengan pertolongan-Nya diperoleh taufik dan perlindungan.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part173_blok1721-1730.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part173_blok1721-1730.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1724)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part173_blok1721-1730.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part173_blok1721-1730.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1724)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 

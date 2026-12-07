@@ -1,7 +1,7 @@
 # Surat 61. Ash-Shaff (الصف)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1773 · QS 61:1-4
@@ -146,7 +146,7 @@ Qatadah berkata: ﴿Seakan-akan mereka seperti bangunan yang tersusun kokoh﴾. 
 
 Ibnu Jarir berkata: Telah menceritakan kepadaku Sa'id bin Amr As-Sakuni, telah menceritakan kepada kami Baqiyyah bin Al-Walid, dari Abu Bakar bin Abi Maryam, dari Yahya bin Jabir Ath-Tha'i, dari Abu Bahriyah, [[Dalam naskah A tertulis: “Dari Abu Yahya, dengan sanad tersebut”.]] ia berkata: Mereka dahulu tidak menyukai berperang di atas kuda dan lebih menyukai berperang di atas tanah, berdasarkan firman Allah Yang Mahaperkasa lagi Mahaagung: ﴿Sesungguhnya Allah mencintai orang-orang yang berperang di jalan-Nya dalam barisan yang teratur, seakan-akan mereka seperti bangunan yang tersusun kokoh﴾. Ia berkata: Abu Bahriyah biasa mengatakan: “Jika kalian melihatku menoleh di dalam barisan, maka berlututlah di dekat daguku.” [[Tafsir Ath-Thabari (28/57).]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part178_blok1771-1780.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part178_blok1771-1780.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1773)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part178_blok1771-1780.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part178_blok1771-1780.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1773)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -230,7 +230,7 @@ Kisah ini juga diriwayatkan dari Ja'far dan Ummu Salamah, semoga Allah meridai k
 
 Firman Allah Ta'ala: ﴿Maka ketika dia datang kepada mereka dengan membawa bukti-bukti yang nyata, mereka berkata, “Ini adalah sihir yang nyata”﴾. Ibnu Juraij dan Ibnu Jarir berkata: Firman-Nya: ﴿Ketika dia datang kepada mereka﴾, yakni Ahmad, orang yang telah diberitakan kedatangannya pada masa-masa terdahulu dan namanya telah disebut dengan pujian pada generasi-generasi sebelumnya. Ketika urusannya tampak dan ia datang membawa bukti-bukti yang nyata, orang-orang kafir dan orang-orang yang menentangnya berkata: ﴿Ini adalah sihir yang nyata﴾.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part178_blok1771-1780.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part178_blok1771-1780.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1774)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part178_blok1771-1780.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part178_blok1771-1780.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1774)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -250,7 +250,7 @@ Allah Ta'ala berfirman: ﴿Siapakah yang lebih zalim daripada orang yang mengada
 
 Kemudian Allah berfirman: ﴿Mereka hendak memadamkan cahaya Allah dengan mulut mereka﴾, yakni mereka berusaha [[Dalam naskah A tertulis: “yakni mereka membantah”.]] menolak kebenaran dengan kebatilan. Perumpamaan mereka dalam hal itu seperti orang yang hendak memadamkan sinar matahari dengan mulutnya. Sebagaimana hal itu mustahil, demikian pula usaha mereka mustahil. [[Dalam naskah M dan A tertulis: “demikian pula hal itu”.]] Karena itu, Allah berfirman: ﴿Dan Allah tetap menyempurnakan cahaya-Nya, meskipun orang-orang kafir tidak menyukainya. Dialah yang mengutus Rasul-Nya dengan membawa petunjuk dan agama yang benar agar Dia memenangkannya atas semua agama, meskipun orang-orang musyrik tidak menyukainya﴾. Pembahasan mengenai kedua ayat ini telah dikemukakan sebelumnya dalam Surah Bara'ah secara memadai. Segala puji dan karunia adalah milik Allah. [[Dalam naskah A tertulis: “Allah lebih mengetahui”.]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part178_blok1771-1780.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part178_blok1771-1780.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1775)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part178_blok1771-1780.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part178_blok1771-1780.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1775)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -274,7 +274,7 @@ Kemudian Allah berfirman: ﴿Niscaya Allah mengampuni dosa-dosa kalian﴾, yakni
 
 Kemudian Allah berfirman: ﴿Dan ada lagi karunia lain yang kalian sukai﴾, yakni Aku akan menambahkan kepada kalian karunia lain di atas semua itu, yang kalian sukai, yaitu: ﴿Pertolongan dari Allah dan kemenangan yang dekat﴾. Maksudnya, apabila kalian berperang di jalan-Nya dan menolong agama-Nya, Allah akan menjamin pertolongan bagi kalian. Allah Ta'ala berfirman: ﴿Wahai orang-orang yang beriman, jika kalian menolong agama Allah, niscaya Dia akan menolong kalian dan meneguhkan kedudukan kalian﴾ [Muhammad: 7]. Allah Ta'ala juga berfirman: ﴿Allah pasti menolong orang yang menolong agama-Nya. Sesungguhnya Allah benar-benar Mahakuat lagi Mahaperkasa﴾ [Al-Hajj: 40]. Firman-Nya: ﴿Dan kemenangan yang dekat﴾, yakni kemenangan yang segera datang. Tambahan ini merupakan kebaikan dunia yang disambungkan dengan kenikmatan akhirat bagi orang yang menaati Allah dan Rasul-Nya serta menolong Allah dan agama-Nya. Karena itu, Allah berfirman: ﴿Dan sampaikanlah kabar gembira kepada orang-orang yang beriman﴾.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part178_blok1771-1780.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part178_blok1771-1780.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1776)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part178_blok1771-1780.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part178_blok1771-1780.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1776)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -310,7 +310,7 @@ Inilah redaksi yang terdapat dalam kitab Ibnu Jarir ketika menafsirkan ayat yang
 
 Umat Muhammad ﷺ senantiasa memperoleh kemenangan di atas kebenaran hingga datang ketetapan Allah, dan mereka tetap berada dalam keadaan demikian. Orang-orang terakhir dari mereka akan memerangi Dajjal bersama Al-Masih Isa putra Maryam, alaihis salam, sebagaimana disebutkan dalam hadis-hadis sahih. [[Tambahan dari naskah M dan A.]] Allah lebih mengetahui.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part178_blok1771-1780.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part178_blok1771-1780.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1777)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part178_blok1771-1780.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part178_blok1771-1780.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1777)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 

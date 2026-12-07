@@ -1,7 +1,7 @@
 # Surat 87. Al-A'la (الأعلى)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1874 · QS 87:1-13
@@ -186,7 +186,7 @@ Muslim juga meriwayatkannya dalam hadits Bisyr bin Al-Mufadhdhal [[Dalam A: "Al-
 
 Allah telah berfirman mengabarkan tentang penghuni neraka: ﴿Mereka berseru: Hai Malik, biarlah Tuhanmu membunuh kami saja. Dia menjawab: Kamu akan tetap tinggal (di neraka ini)﴾ [Az-Zukhruf: 77] dan Dia Ta'ala berfirman: ﴿Mereka tidak dibinasakan sehingga mereka mati dan tidak (pula) diringankan dari mereka azabnya﴾ [Fathir: 36] dan ayat-ayat lain dalam makna ini.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part188_blok1871-1880.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part188_blok1871-1880.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1874)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part188_blok1871-1880.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part188_blok1871-1880.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1874)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -290,7 +290,7 @@ Ini adalah pilihan yang baik lagi kuat. Dan telah diriwayatkan dari Qatadah dan 
 
 Akhir tafsir surah "Sabbih" dan segala puji dan anugerah bagi Allah.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part188_blok1871-1880.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part188_blok1871-1880.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1875)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part188_blok1871-1880.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part188_blok1871-1880.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1875)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 

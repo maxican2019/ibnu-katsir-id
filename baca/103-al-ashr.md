@@ -1,7 +1,7 @@
 # Surat 103. Al-'Ashr (العصر)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1900 · QS 103:1-3
@@ -58,7 +58,7 @@ Malik berkata, dari Zaid bin Aslam: Ia adalah sore hari ('asyi), tetapi yang mas
 
 Maka Allah Ta'ala bersumpah dengannya bahwa manusia benar-benar berada dalam kerugian (khusr), yakni dalam kerugian dan kebinasaan, ﴿kecuali orang-orang yang beriman dan beramal saleh﴾. Maka Dia mengecualikan dari jenis manusia dari kerugian itu orang-orang yang beriman dengan hati mereka dan beramal saleh dengan anggota tubuh mereka, ﴿dan saling menasihati untuk kebenaran﴾ yaitu menunaikan ketaatan dan meninggalkan hal-hal yang diharamkan, ﴿dan saling menasihati untuk kesabaran﴾ atas musibah dan takdir, serta atas gangguan orang yang menyakiti dari mereka yang mereka perintahkan kepada yang makruf dan mereka cegah dari yang mungkar. Akhir tafsir Surah "Al-'Ashr", walhamdulillah wal minnah.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part190_blok1891-1900.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part190_blok1891-1900.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1900)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part190_blok1891-1900.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part190_blok1891-1900.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1900)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 

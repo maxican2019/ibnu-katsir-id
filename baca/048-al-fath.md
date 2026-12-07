@@ -1,7 +1,7 @@
 # Surat 48. Al-Fath (الفتح)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1669 · QS 48:1-3
@@ -110,7 +110,7 @@ Firman-Nya: “Agar Allah memberikan ampunan kepadamu atas dosamu yang telah lal
 
 “Dan agar Allah menolongmu dengan pertolongan yang kuat,” yakni karena ketundukanmu kepada perintah Allah, Allah akan mengangkat derajatmu dan menolongmu menghadapi musuh-musuhmu. Sebagaimana disebutkan dalam hadis sahih: “Allah tidak menambah bagi seorang hamba yang memaafkan kecuali kemuliaan, dan tidaklah seseorang merendahkan diri karena Allah melainkan Allah akan mengangkat derajatnya.” [[Diriwayatkan oleh Muslim dalam Shahih-nya nomor (2588), dari hadis Abu Hurairah radhiyallahu ‘anhu.]] Dari Umar bin Al-Khaththab [radhiyallahu ‘anhu] [[Tambahan dari naskah T.]] diriwayatkan bahwa ia berkata, “Tidaklah engkau membalas seseorang yang bermaksiat kepada Allah dalam urusanmu—baik di dunia maupun di akhirat—dengan sesuatu yang lebih baik daripada engkau menaati Allah dalam urusannya.”
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part167_blok1661-1670.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part167_blok1661-1670.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1669)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part167_blok1661-1670.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part167_blok1661-1670.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1669)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -154,7 +154,7 @@ Firman-Nya: “Dan agar Dia mengazab orang-orang munafik laki-laki dan perempuan
 
 Kemudian Allah berfirman untuk menegaskan kekuasaan-Nya dalam membalas musuh-musuh-Nya—musuh-musuh Islam dari kalangan orang kafir dan munafik—: “Dan milik Allah-lah bala tentara langit dan bumi. Allah Mahaperkasa lagi Mahabijaksana.”
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part167_blok1661-1670.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part167_blok1661-1670.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1670)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part167_blok1661-1670.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part167_blok1661-1670.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1670)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -350,7 +350,7 @@ Di dalam Shahih Muslim juga terdapat riwayat dari Qutaibah, dari Al-Laits, dari 
 
 Karena itu, Allah Ta'ala memuji mereka dengan firman-Nya: “Sesungguhnya orang-orang yang berjanji setia kepadamu, sesungguhnya mereka berjanji setia kepada Allah. Tangan Allah di atas tangan mereka. Maka barang siapa melanggar janji, sesungguhnya dia melanggar janji itu atas kerugian dirinya sendiri. Dan barang siapa menepati janji yang telah dibuatnya dengan Allah, Dia akan memberinya pahala yang besar.” [Al-Fath: 10]. Demikian pula firman-Nya dalam ayat yang lain: “Sungguh, Allah telah meridai orang-orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Dia mengetahui apa yang ada dalam hati mereka, lalu Dia menurunkan ketenangan kepada mereka dan memberi balasan kepada mereka dengan kemenangan yang dekat.” [Al-Fath: 18].
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part168_blok1671-1680.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part168_blok1671-1680.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1671)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part168_blok1671-1680.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part168_blok1671-1680.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1671)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -378,7 +378,7 @@ Kemudian Allah berfirman: “Dan barang siapa tidak beriman kepada Allah dan Ras
 
 Kemudian Allah Ta'ala menjelaskan bahwa Dialah Penguasa, Pemilik, dan Pengatur urusan seluruh penghuni langit dan bumi: “Dia mengampuni siapa yang Dia kehendaki dan mengazab siapa yang Dia kehendaki. Dan Allah Maha Pengampun lagi Maha Penyayang,” yakni bagi orang yang bertobat kepada-Nya, kembali kepada-Nya, dan tunduk di hadapan-Nya.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part168_blok1671-1680.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part168_blok1671-1680.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1672)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part168_blok1671-1680.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part168_blok1671-1680.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1672)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -414,7 +414,7 @@ Ibnu Juraij berkata mengenai firman-Nya: “Mereka ingin mengubah firman Allah,�
 
 “Katakanlah, ‘Kamu sekali-kali tidak boleh mengikuti kami. Demikianlah yang telah difirmankan Allah sejak semula.’” Maksudnya, Allah telah menjanjikan harta rampasan itu kepada para peserta Hudaibiyah sebelum kalian meminta untuk ikut bersama mereka [[Dalam naskah T dan M tertulis: “sebelum mereka meminta kepada kalian”.]]. “Mereka akan berkata, ‘Sebenarnya kamu dengki kepada kami,’” yakni karena tidak ingin kami ikut memperoleh bagian dari harta rampasan. “Sebenarnya mereka tidak mengerti, kecuali sedikit.” Maksudnya, persoalannya tidak seperti yang mereka sangka, tetapi mereka tidak memiliki pemahaman yang benar [[Dalam naskah T dan A tertulis: “karena mereka adalah musuh kalian”.]].
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part168_blok1671-1680.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part168_blok1671-1680.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1673)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part168_blok1671-1680.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part168_blok1671-1680.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1673)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -486,7 +486,7 @@ Kemudian Allah menyebutkan alasan-alasan yang membolehkan seseorang meninggalkan
 
 Kemudian Allah Ta'ala memberikan dorongan untuk berjihad serta menaati Allah dan Rasul-Nya: “Barang siapa menaati Allah dan Rasul-Nya, niscaya Dia akan memasukkannya ke dalam surga-surga yang di bawahnya mengalir sungai-sungai. Dan barang siapa berpaling,” yakni mundur dari jihad dan memilih menyibukkan diri dengan urusan penghidupan, “niscaya Dia akan mengazabnya dengan azab yang pedih,” di dunia berupa kehinaan dan di akhirat berupa api neraka.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part168_blok1671-1680.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part168_blok1671-1680.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1674)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part168_blok1671-1680.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part168_blok1671-1680.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1674)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -518,7 +518,7 @@ Firman-Nya: “Dia mengetahui apa yang ada dalam hati mereka,” yakni kejujuran
 
 Ibnu Abi Hatim berkata [[Dalam naskah T tertulis: “meriwayatkan”.]]: Ahmad bin Muhammad bin Yahya bin Sa‘id Al-Qaththan telah menceritakan kepada kami, Ubaidullah bin Musa telah menceritakan kepada kami, Musa telah mengabarkan kepada kami, Musa—yakni Ibnu Ubaidah—telah mengabarkan kepada kami, Iyas [[Dalam naskah T tertulis: “dari Aban”.]] bin Salamah telah menceritakan kepadaku, dari ayahnya, ia berkata: Ketika kami sedang beristirahat, tiba-tiba penyeru Rasulullah ﷺ berseru, “Wahai manusia, berbaiatlah, berbaiatlah! Ruhul Qudus telah turun.” Kami pun bergegas menuju Rasulullah ﷺ yang sedang berada di bawah pohon samurah, lalu kami berbaiat kepada beliau. Itulah maksud firman Allah Ta'ala: “Sungguh, Allah telah meridai orang-orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon.” [[Dalam naskah T dan M tertulis: “Itulah firman Allah Ta'ala”.]] [Perawi] [[Tambahan dari naskah T dan M.]] berkata: Beliau membaiat Utsman dengan menepukkan salah satu tangannya ke tangan yang lain. Orang-orang berkata, “Selamat bagi Ibnu Affan! Ia dapat tawaf mengelilingi Baitullah, sedangkan kami berada di sini.” [[Dalam naskah T dan M tertulis: “dan disebutkan”.]] Rasulullah ﷺ bersabda, “Seandainya ia tinggal selama sekian tahun, ia tidak akan tawaf hingga aku sendiri tawaf.” [[Ath-Thabarani meriwayatkannya dalam Al-Mu‘jam Al-Kabir (1/90), melalui jalur Ubaidullah bin Musa. Al-Haitsami berkata dalam Al-Majma‘ (9/84): “Di dalam sanadnya terdapat Musa bin Ubaidah, dan ia perawi yang lemah.”]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part168_blok1671-1680.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part168_blok1671-1680.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1675)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part168_blok1671-1680.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part168_blok1671-1680.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1675)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -624,7 +624,7 @@ Ibnu Ishaq berkata: Seseorang yang tidak kuragukan telah menceritakan kepadaku, 
 
 Qatadah berkata: Pernah diceritakan kepada kami bahwa seorang laki-laki bernama Ibnu Zunaim muncul di atas celah gunung di Hudaibiyah. Orang-orang musyrik memanahnya dengan sebuah anak panah hingga ia terbunuh. Rasulullah ﷺ mengirim pasukan berkuda. Mereka datang membawa dua belas penunggang kuda dari kalangan orang kafir. Beliau bertanya kepada mereka, “Apakah kalian mempunyai perjanjian denganku? Apakah kalian mempunyai jaminan perlindungan dariku?” Mereka menjawab, “Tidak.” Beliau pun membebaskan mereka. Mengenai peristiwa itu Allah menurunkan: “Dialah yang menahan tangan mereka dari kamu dan menahan tangan kamu dari mereka,” hingga akhir ayat.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part168_blok1671-1680.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part168_blok1671-1680.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1676)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part168_blok1671-1680.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part168_blok1671-1680.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1676)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -764,7 +764,7 @@ Qatadah berkata mengenai firman-Nya: “Dan mewajibkan mereka tetap berpegang pa
 
 “Dan Allah Maha Mengetahui segala sesuatu.” Maksudnya, Dia Maha Mengetahui siapa yang berhak mendapatkan kebaikan dan siapa yang berhak mendapatkan keburukan.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part168_blok1671-1680.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part168_blok1671-1680.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1677)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part168_blok1671-1680.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part168_blok1671-1680.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1677)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -923,7 +923,7 @@ Firman-Nya: “Maka Allah mengetahui apa yang tidak kamu ketahui, lalu Dia membe
 
 Kemudian Allah Ta'ala berfirman, memberikan kabar gembira kepada kaum mukminin tentang pertolongan kepada Rasul-Nya—semoga salawat [[Tambahan dari naskah T.]] dan salam Allah tercurah kepadanya—atas musuhnya dan atas seluruh penduduk bumi: “Dialah yang mengutus Rasul-Nya dengan membawa petunjuk dan agama yang benar.” Maksudnya, dengan ilmu yang bermanfaat dan amal saleh. Sesungguhnya syariat mencakup dua perkara, yaitu ilmu dan amal. Ilmu syariat adalah benar dan amal syariat diterima. Berita-beritanya adalah kebenaran, sedangkan ketetapan-ketetapannya adalah keadilan. “Agar Dia memenangkannya atas semua agama.” Maksudnya, atas para penganut seluruh agama dari segenap penduduk bumi, baik orang Arab maupun non-Arab, penganut agama-agama [[Dalam naskah A tertulis: “kaum muslimin”.]] maupun kaum musyrik. “Dan cukuplah Allah sebagai saksi.” Maksudnya, bahwa Dia adalah Rasul-Nya dan Dia pula yang menolongnya.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part168_blok1671-1680.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part168_blok1671-1680.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1678)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part168_blok1671-1680.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part168_blok1671-1680.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1678)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -1023,7 +1023,7 @@ Muslim berkata dalam kitab Shahih-nya: Yahya bin Yahya telah menceritakan kepada
 
 Akhir tafsir Surah Al-Fath. Segala puji dan karunia adalah milik Allah.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part168_blok1671-1680.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part168_blok1671-1680.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1679)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part168_blok1671-1680.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part168_blok1671-1680.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1679)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 

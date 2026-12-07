@@ -1,7 +1,7 @@
 # Surat 45. Al-Jatsiyah (الجاثية)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1642 · QS 45:1-5
@@ -42,7 +42,7 @@ Firman-Nya: ﴿dan pengisaran angin﴾ yakni: dari selatan dan utara [[Dalam T d
 
 Dan Dia berfirman pada awalnya: ﴿benar-benar terdapat tanda-tanda (kekuasaan Allah) bagi orang-orang yang beriman﴾ [[Dalam T dan A: "bagi kaum yang beriman" dan itu keliru.]], kemudian ﴿yang meyakini﴾, kemudian ﴿yang berakal﴾, dan itu adalah peningkatan dari keadaan yang mulia kepada yang lebih mulia dan lebih tinggi. Ayat-ayat ini serupa dengan ayat dalam "Surah Al-Baqarah", yaitu firman-Nya: ﴿Sesungguhnya dalam penciptaan langit dan bumi, silih bergantinya malam dan siang, bahtera yang berlayar di laut membawa apa yang berguna bagi manusia, dan apa yang Allah turunkan dari langit berupa air, lalu dengan air itu Dia hidupkan bumi sesudah matinya dan Dia sebarkan di bumi itu segala jenis hewan, dan pengisaran angin dan awan yang dikendalikan antara langit dan bumi; sungguh (terdapat) tanda-tanda (keesaan dan kebesaran Allah) bagi kaum yang memikirkan﴾ [Al-Baqarah: 164]. Dan Ibnu Abi Hatim di sini telah mengemukakan dari Wahb bin Munabbih sebuah atsar yang panjang lagi gharib tentang penciptaan manusia dari empat unsur campuran (akhlath).
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part165_blok1641-1650.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part165_blok1641-1650.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1642)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part165_blok1641-1650.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part165_blok1641-1650.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1642)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -74,7 +74,7 @@ Kemudian Dia menafsirkan azab yang akan diperolehnya pada hari kembalinya [[Dala
 
 Kemudian Allah Ta'ala berfirman: ﴿Ini (Al-Qur'an) adalah petunjuk﴾ maksudnya Al-Qur'an, ﴿dan orang-orang yang kafir terhadap ayat-ayat Rabb mereka, bagi mereka azab, yaitu siksaan yang pedih﴾ yaitu yang menyakitkan [[Dalam A: "yang menggelisahkan".]] lagi memedihkan.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part165_blok1641-1650.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part165_blok1641-1650.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1643)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part165_blok1641-1650.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part165_blok1641-1650.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1643)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -126,7 +126,7 @@ Dan Mujahid berkata [tentang firman-Nya] [[Tambahan dari A.]] ﴿yang tiada taku
 
 Firman-Nya: ﴿karena Dia akan membalas suatu kaum terhadap apa yang telah mereka kerjakan﴾ yakni: apabila mereka (orang mukmin) berlapang dada [[Dalam A: "yakni berlapang dadalah".]] kepada mereka di dunia, sesungguhnya Allah akan membalas mereka dengan amal-amal buruk mereka di akhirat; karena itu Dia berfirman: ﴿Barang siapa yang mengerjakan amal yang saleh maka (pahalanya) untuk dirinya sendiri, dan barang siapa yang berbuat jahat maka (dosanya) atas dirinya sendiri, kemudian kepada Rabb-mulah kamu dikembalikan﴾ yakni: kalian kembali kepada-Nya pada hari kiamat, lalu amal-amal kalian dihadapkan [kepada-Nya] [[Tambahan dari T, M, dan A.]], maka Dia membalas kalian atas amal-amal kalian, yang baik maupun yang buruk.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part165_blok1641-1650.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part165_blok1641-1650.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1644)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part165_blok1641-1650.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part165_blok1641-1650.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1644)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -150,7 +150,7 @@ Allah Ta'ala menyebutkan nikmat yang Dia anugerahkan kepada Bani Israil berupa d
 
 Kemudian Dia berfirman: ﴿Al-Qur'an ini adalah pedoman bagi manusia﴾ maksudnya: Al-Qur'an, ﴿petunjuk dan rahmat bagi kaum yang meyakini﴾
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part165_blok1641-1650.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part165_blok1641-1650.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1645)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part165_blok1641-1650.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part165_blok1641-1650.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1645)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -210,7 +210,7 @@ Salah satunya [[Dalam A: "salah satu dari keduanya".]] Allah membiarkannya sesat
 
 ﴿dan Allah telah mengunci pendengaran dan hatinya serta meletakkan tutupan atas penglihatannya﴾ yakni: ia tidak mendengar apa yang bermanfaat baginya, tidak memahami sesuatu pun yang dengannya ia mendapat petunjuk, dan tidak melihat hujjah yang dengannya ia mendapat penerangan; karena itu Dia berfirman: ﴿Maka siapakah yang memberinya petunjuk sesudah Allah (membiarkannya sesat)? Maka mengapa kamu tidak mengambil pelajaran?﴾ seperti firman-Nya: ﴿Barang siapa yang Allah sesatkan, maka tidak ada baginya seorang pemberi petunjuk pun [[Dalam T dan M: "Dan barang siapa yang Allah sesatkan maka tidak ada baginya seorang pemberi petunjuk pun" dan itu keliru.]], dan Allah membiarkan mereka terombang-ambing dalam kesesatan mereka﴾ [Al-A'raf: 186].
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part165_blok1641-1650.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part165_blok1641-1650.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1646)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part165_blok1641-1650.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part165_blok1641-1650.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1646)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -270,7 +270,7 @@ Firman-Nya Ta'ala [[Dalam T: "dan Dia berfirman".]]: ﴿Dan apabila dibacakan ke
 
 Allah Ta'ala berfirman: ﴿Katakanlah: Allah-lah yang menghidupkan kamu﴾ yakni: sebagaimana kalian menyaksikan, Dia mengeluarkan kalian dari ketiadaan kepada keberadaan, ﴿Bagaimana kamu kafir kepada Allah, padahal kamu tadinya mati, lalu Dia menghidupkan kamu, kemudian Dia mematikan kamu lalu menghidupkan kamu kembali﴾ [Al-Baqarah: 28] yakni: Dzat yang mampu atas permulaan, pasti lebih mampu dan lebih pantas atas pengulangan.. ﴿Dan Dialah yang menciptakan (manusia) dari permulaan, kemudian mengembalikannya (kepada kehidupannya), dan itu lebih mudah bagi-Nya﴾ [Ar-Rum: 27], ﴿kemudian mengumpulkan kamu pada hari kiamat yang tidak ada keraguan padanya﴾ yakni: Dia hanya mengumpulkan kalian untuk hari kiamat, tidak mengembalikan kalian di dunia sampai kalian berkata: ﴿Datangkanlah nenek moyang kami jika kamu adalah orang-orang yang benar﴾, ﴿(Ingatlah) hari (ketika) Dia mengumpulkan kamu pada hari pengumpulan﴾ [At-Taghabun: 9] [[Dalam T: "hari keputusan" dan itu keliru.]], ﴿Sampai hari apakah ditangguhkan (kecelakaan itu)? Sampai hari keputusan﴾ [Al-Mursalat: 12, 13], ﴿Dan Kami tiadalah mengundurkannya melainkan sampai waktu yang tertentu﴾ [Hud: 104]. Dan Dia berfirman di sini: ﴿kemudian mengumpulkan kamu pada hari kiamat yang tidak ada keraguan padanya﴾ yakni: tidak ada kesangsian padanya, ﴿akan tetapi kebanyakan manusia tidak mengetahui﴾ yakni: karena itu mereka mengingkari hari kembali dan menganggap jauh bangkitnya jasad-jasad. Allah Ta'ala berfirman: ﴿Sesungguhnya mereka memandang siksaan itu jauh (mustahil), sedangkan Kami memandangnya dekat (pasti terjadi)﴾ [Al-Ma'arij: 6, 7] yakni: mereka memandang terjadinya itu jauh, sedangkan orang-orang mukmin memandangnya mudah lagi dekat.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part165_blok1641-1650.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part165_blok1641-1650.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1647)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part165_blok1641-1650.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part165_blok1641-1650.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1647)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -334,7 +334,7 @@ Firman-Nya: ﴿Sesungguhnya Kami telah menyuruh mencatat apa yang telah kamu ker
 
 Ibnu 'Abbas dan lainnya berkata: Para malaikat mencatat amal-amal hamba, kemudian naik membawanya ke langit, lalu mereka mencocokkan (dengan) para malaikat yang ada di diwan amal terhadap apa yang ada di tangan mereka, dari apa yang telah ditampakkan kepada mereka dari Lauh Mahfuzh pada setiap Lailatul Qadr, dari apa yang telah dicatat [[Dalam A: "dari apa yang telah dicatat (bentuk lain)".]] Allah sejak azali atas para hamba sebelum Dia menciptakan mereka, maka tidak bertambah satu huruf pun dan tidak berkurang satu huruf pun. Kemudian ia membaca: ﴿Sesungguhnya Kami telah menyuruh mencatat apa yang telah kamu kerjakan﴾.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part165_blok1641-1650.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part165_blok1641-1650.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1648)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part165_blok1641-1650.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part165_blok1641-1650.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1648)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -390,7 +390,7 @@ Firman-Nya: ﴿dan Dialah Yang Maha Perkasa﴾ yakni: yang tidak dikalahkan dan 
 
 Akhir tafsir Surah Al-Jatsiyah [walillahil hamd wal minnah] [[Tambahan dari T, M, dan A.]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part165_blok1641-1650.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part165_blok1641-1650.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1649)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part165_blok1641-1650.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part165_blok1641-1650.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1649)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 

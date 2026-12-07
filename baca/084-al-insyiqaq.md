@@ -1,7 +1,7 @@
 # Surat 84. Al-Insyiqaq (الانشقاق)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1868 · QS 84:1-15
@@ -126,7 +126,7 @@ Ath-Thabrani telah meriwayatkan dari Tsauban—maula Rasulullah ﷺ—bahwa ia b
 
 Dan firman-Nya: ﴿Dan adapun orang yang catatannya diberikan dari belakang punggungnya﴾ yaitu: dengan tangan kirinya dari belakang punggungnya, tangannya dipelintir ke belakang dan catatannya diberikan dengan tangan itu demikian, ﴿maka dia akan berteriak: "Celakalah aku!"﴾ yaitu: kerugian dan kebinasaan, ﴿dan dia akan masuk ke dalam api yang menyala-nyala (neraka). Sesungguhnya dia dahulu (di dunia) bergembira di kalangan keluarganya (yang sama-sama kafir)﴾ yaitu: bergembira tanpa memikirkan akibat, dan tidak takut terhadap apa yang ada di hadapannya, maka kegembiraan yang sedikit itu diikuti oleh kesedihan yang panjang, ﴿Sesungguhnya dia mengira bahwa dia sekali-kali tidak akan kembali (kepada Tuhannya)﴾ yaitu: ia dahulu meyakini bahwa ia tidak akan kembali kepada Allah dan Dia tidak akan mengembalikannya setelah kematiannya. Dikatakan oleh Ibnu 'Abbas, Qatadah, dan selain keduanya. Dan Al-Haur: adalah kembali. Allah berfirman: ﴿Bukan demikian, sesungguhnya Tuhannya selalu melihatnya﴾ maksudnya: Bahkan Allah pasti akan mengembalikannya sebagaimana Dia memulainya, dan membalasnya atas amal-amalnya yang baik dan yang buruk, karena Dia ﴿selalu melihatnya﴾ yaitu: Maha Mengetahui lagi Maha Teliti.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part187_blok1861-1870.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part187_blok1861-1870.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1868)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part187_blok1861-1870.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part187_blok1861-1870.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1868)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -338,7 +338,7 @@ Pendapat lain dari sebagian mereka ini telah diingkari oleh lebih dari satu oran
 
 Akhir tafsir surah "Al-Insyiqaq" walillahil hamd.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part187_blok1861-1870.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part187_blok1861-1870.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1869)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part187_blok1861-1870.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part187_blok1861-1870.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1869)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 

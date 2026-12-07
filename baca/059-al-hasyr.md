@@ -1,7 +1,7 @@
 # Surat 59. Al-Hasyr (الحشر)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1761 · QS 59:1-5
@@ -424,7 +424,7 @@ Ibnu Ishaq—rahimahullah—telah menyebutkan banyak syair di sini. Di dalamnya 
 
 Ibnu Ishaq berkata: Peristiwa Bani an-Nadhir terjadi setelah Perang Uhud dan setelah peristiwa Bi'r Ma‘unah. Al-Bukhari meriwayatkan dari az-Zuhri, dari Urwah, bahwa ia berkata: Peristiwa Bani an-Nadhir terjadi enam bulan setelah Perang Badar. [[Shahih al-Bukhari (7/329), “Fath”.]] .
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part177_blok1761-1770.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part177_blok1761-1770.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1761)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part177_blok1761-1770.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part177_blok1761-1770.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1761)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -520,7 +520,7 @@ Allah Ta'ala menjelaskan tentang apa yang dimaksud dengan fai', bagaimana sifatn
 
 "Firman-Nya: ﴿Dan bertakwalah kepada Allah. Sesungguhnya Allah sangat keras hukuman-Nya﴾. Maksudnya, bertakwalah kepada-Nya dengan melaksanakan perintah-perintah-Nya dan meninggalkan segala larangan-Nya. Sesungguhnya Dia sangat keras hukuman-Nya terhadap orang yang mendurhakai-Nya, menentang dan menolak perintah-Nya, serta melakukan apa yang telah Dia larang dan cegah."
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part177_blok1761-1770.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part177_blok1761-1770.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1762)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part177_blok1761-1770.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part177_blok1761-1770.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1762)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -680,7 +680,7 @@ Allah Ta'ala menjelaskan keadaan orang-orang fakir yang berhak menerima harta fa
 
 "Ibnu Jarir berkata: Ibnu Abdul A‘la telah menceritakan kepada kami; Ibnu Tsaur telah menceritakan kepada kami, dari Ma‘mar, dari Ayyub, dari Ikrimah bin Khalid, dari Malik bin Aus bin al-Hadatsan, ia berkata: Umar bin al-Khaththab membaca: ﴿Sesungguhnya zakat-zakat itu hanyalah untuk orang-orang fakir dan orang-orang miskin﴾ hingga firman-Nya: ﴿lagi Mahabijaksana﴾ [at-Taubah: 60]. Kemudian ia berkata, “Ayat ini berlaku untuk golongan mereka.” Lalu ia membaca: ﴿Ketahuilah, sesungguhnya apa saja yang kamu peroleh sebagai rampasan perang, maka seperlimanya untuk Allah, Rasul, kerabat Rasul, [anak-anak yatim, dan orang-orang miskin]﴾ [[Tambahan dari naskah M.]] [al-Anfal: 41]. Kemudian ia berkata, “Ayat ini berlaku untuk golongan mereka.” Setelah itu ia membaca: ﴿Harta rampasan (fai') apa saja yang diberikan Allah kepada Rasul-Nya dari penduduk beberapa negeri﴾ hingga bagian tentang orang-orang fakir, ﴿dan orang-orang yang telah menempati kota (Madinah) dan beriman﴾ serta ﴿orang-orang yang datang sesudah mereka﴾. Kemudian ia berkata, “Ayat ini mencakup seluruh kaum muslimin secara umum. Tidak ada seorang pun kecuali memiliki hak di dalamnya [[Dalam naskah A: “bagian di dalamnya”.]].” Lalu ia berkata, “Jika aku hidup, pasti seorang penggembala—yaitu seorang dari Busr al-Himyar—akan datang untuk memperoleh bagiannya dari harta itu, padahal keningnya tidak pernah bercucuran keringat karenanya.”
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part177_blok1761-1770.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part177_blok1761-1770.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1763)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part177_blok1761-1770.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part177_blok1761-1770.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1763)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -756,7 +756,7 @@ Allah Ta'ala mengabarkan tentang orang-orang munafik seperti Abdullah bin Ubay d
 
 "Firman-Nya: ﴿Maka kesudahan bagi keduanya adalah bahwa keduanya masuk neraka dan kekal di dalamnya﴾. Maksudnya, kesudahan orang yang memerintahkan kekafiran dan orang yang melakukannya adalah keduanya masuk ke dalam neraka Jahanam dan kekal di dalamnya [[Dalam naskah M: “dan tempat kembali keduanya”.]]. ﴿Dan demikian itulah balasan bagi orang-orang zalim﴾, yakni balasan bagi setiap orang yang zalim."
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part177_blok1761-1770.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part177_blok1761-1770.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1764)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part177_blok1761-1770.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part177_blok1761-1770.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1764)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -816,7 +816,7 @@ Imam Ahmad berkata: Muhammad bin Ja‘far telah menceritakan kepada kami; Syu‘
 
 "Firman-Nya: ﴿Tidak sama penghuni neraka dengan penghuni surga. Penghuni surga﴾, maksudnya [[Dalam naskah M terdapat bagian kosong.]] kedua golongan ini tidak sama menurut keputusan Allah pada hari Kiamat, sebagaimana firman-Nya: ﴿Apakah orang-orang yang melakukan kejahatan mengira bahwa Kami akan menjadikan mereka seperti orang-orang yang beriman dan mengerjakan kebajikan, sama antara kehidupan dan kematian mereka? Alangkah buruknya apa yang mereka tetapkan itu﴾ [al-Jatsiyah: 21]. Allah juga berfirman: ﴿Tidak sama orang yang buta dengan orang yang melihat, dan orang-orang yang beriman serta mengerjakan kebajikan tidak sama dengan orang yang berbuat kejahatan﴾ hingga akhir ayat [Ghafir: 58]. Allah juga berfirman: ﴿Apakah pantas Kami menganggap orang-orang yang beriman dan mengerjakan kebajikan sama dengan orang-orang yang berbuat kerusakan di bumi? Atau apakah pantas Kami menganggap orang-orang yang bertakwa sama dengan orang-orang yang jahat?﴾ [Shad: 28]. Masih banyak ayat lain yang menunjukkan bahwa Allah, subhanahu, memuliakan orang-orang yang berbakti dan menghinakan orang-orang durhaka. Karena itu Allah berfirman di sini: ﴿Penghuni surga itulah orang-orang yang memperoleh kemenangan﴾, yakni orang-orang yang selamat dan terbebas dari azab Allah, azza wa jalla.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part177_blok1761-1770.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part177_blok1761-1770.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1765)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part177_blok1761-1770.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part177_blok1761-1770.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1765)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -980,7 +980,7 @@ Allah Ta'ala berfirman untuk mengagungkan kedudukan Al-Qur'an dan menjelaskan be
 
 "At-Tirmidzi meriwayatkannya dari Mahmud bin Ghailan, dari Abu Ahmad az-Zubairi, dengan sanad tersebut [[Musnad (5/26) dan Sunan at-Tirmidzi no. (2922).]]. At-Tirmidzi berkata: Hadis ini gharib; kami tidak mengetahuinya kecuali melalui jalur ini."
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part177_blok1761-1770.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part177_blok1761-1770.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1766)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part177_blok1761-1770.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part177_blok1761-1770.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1766)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 

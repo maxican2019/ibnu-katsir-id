@@ -1,7 +1,7 @@
 # Surat 67. Al-Mulk (الملك)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1800 · QS 67:1-5
@@ -122,7 +122,7 @@ Firman-Nya, ﴿Dan Kami sediakan bagi mereka azab neraka yang menyala-nyala.﴾ 
 
 Qatadah berkata, "Bintang-bintang ini diciptakan untuk tiga tujuan: Allah menciptakannya sebagai hiasan bagi langit, sebagai alat untuk melempari setan-setan, dan sebagai tanda-tanda yang menjadi petunjuk. Barang siapa menafsirkan bintang-bintang itu untuk tujuan selain ketiga hal tersebut, sungguh ia telah berbicara berdasarkan pendapatnya sendiri, keliru dalam menentukan bagiannya, menyia-nyiakan jatahnya, dan membebani diri dengan sesuatu yang tidak diketahuinya." Riwayat ini diriwayatkan oleh Ibnu Jarir dan Ibnu Abi Hatim.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part180_blok1791-1800.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part180_blok1791-1800.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1800)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part180_blok1791-1800.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part180_blok1791-1800.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1800)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -154,7 +154,7 @@ Firman-Nya: ﴿Hampir-hampir neraka itu terpecah-pecah karena marah.﴾ Maksudny
 
 Imam Ahmad berkata: Muhammad bin Ja‘far telah menceritakan kepada kami, Syu‘bah telah menceritakan kepada kami, dari ‘Amr bin Murrah, dari Abu Al-Bakhtari Ath-Tha'i, ia berkata: Seseorang yang mendengar langsung dari Rasulullah ﷺ telah mengabarkan kepadaku bahwa beliau bersabda, “Manusia tidak akan binasa sampai mereka diberi kesempatan untuk menyampaikan alasan dari diri mereka sendiri.” [[Al-Musnad (4/260).]] Dalam hadis lain disebutkan, “Tidak seorang pun masuk neraka kecuali ia mengetahui bahwa neraka lebih pantas baginya daripada surga.” [[Dalam Al-Musnad (2/541), dari hadis Abu Hurairah secara marfu‘ disebutkan: “Tidak seorang pun masuk neraka kecuali diperlihatkan kepadanya tempat duduknya di surga.” Hadis ini terdapat dalam kitab Shahih.]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part181_blok1801-1810.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part181_blok1801-1810.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1801)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part181_blok1801-1810.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part181_blok1801-1810.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1801)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -206,7 +206,7 @@ Ibnu ‘Abbas, Mujahid, Qatadah, dan As-Suddi berkata: ﴿Penjuru-penjurunya﴾ 
 
 Ibnu Abi Hatim berkata: Ayahku telah menceritakan kepada kami, ‘Amr bin Hakam Al-Azdi telah menceritakan kepada kami, Syu‘bah telah menceritakan kepada kami, dari Qatadah, dari Yunus bin Jubair, dari Basyir bin Ka‘b: Bahwa ia membaca ayat ini: ﴿Maka berjalanlah di segala penjuru bumi.﴾ Lalu ia berkata kepada seorang perempuan yang menjadi ibu dari anaknya, “Jika engkau mengetahui makna ﴿penjuru-penjurunya﴾, maka engkau merdeka.” Perempuan itu menjawab, “Maksudnya adalah gunung-gunung.” Kemudian Basyir bertanya kepada Abu Ad-Darda, dan Abu Ad-Darda menjawab, “Maksudnya adalah gunung-gunung.”
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part181_blok1801-1810.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part181_blok1801-1810.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1802)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part181_blok1801-1810.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part181_blok1801-1810.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1802)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -234,7 +234,7 @@ Kemudian Allah berfirman: ﴿Sungguh, orang-orang sebelum mereka pun telah mendu
 
 Kemudian Allah Ta'ala berfirman: ﴿Tidakkah mereka memperhatikan burung-burung yang berada di atas mereka, yang mengembangkan dan mengatupkan sayapnya?﴾ Maksudnya, terkadang burung-burung itu membentangkan sayapnya di udara, dan terkadang melipat satu sayap serta membentangkan sayap yang lain. ﴿Tidak ada yang menahannya﴾ maksudnya, di angkasa, ﴿selain Ar-Rahman.﴾ Maksudnya, dengan udara yang Dia tundukkan bagi burung-burung itu, sebagai rahmat dan kelembutan-Nya. ﴿Sungguh, Dia Maha Melihat segala sesuatu.﴾ Maksudnya, Dia mengetahui segala sesuatu yang dapat memperbaiki keadaan setiap makhluk ciptaan-Nya. Ayat ini serupa dengan firman-Nya: ﴿Tidakkah mereka memperhatikan burung-burung yang dimudahkan terbang di angkasa? Tidak ada yang menahannya selain Allah. Sungguh, pada yang demikian itu terdapat tanda-tanda bagi kaum yang beriman.﴾ [An-Nahl: 79].
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part181_blok1801-1810.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part181_blok1801-1810.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1803)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part181_blok1801-1810.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part181_blok1801-1810.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1803)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -286,7 +286,7 @@ Kemudian Allah mengabarkan tentang orang-orang kafir yang mengingkari kebangkita
 
 Allah Ta'ala berfirman: ﴿Ketika mereka melihat azab itu sudah dekat, wajah orang-orang kafir menjadi muram.﴾ Maksudnya, ketika Kiamat terjadi dan orang-orang kafir menyaksikannya, serta mereka melihat bahwa perkara itu ternyata sudah dekat—sebab segala sesuatu yang akan datang pasti datang, sekalipun waktunya terasa panjang—maka ketika apa yang dahulu mereka dustakan benar-benar terjadi, mereka merasa sangat buruk dan susah karena mengetahui keburukan yang menanti mereka di sana. Perkara itu pun meliputi mereka, dan datang kepada mereka ketetapan Allah yang tidak pernah terlintas dalam pikiran ataupun perhitungan mereka. Allah berfirman: ﴿Dan jelaslah bagi mereka azab dari Allah yang dahulu tidak pernah mereka perkirakan. Jelaslah bagi mereka keburukan-keburukan dari apa yang telah mereka kerjakan, dan mereka pun diliputi oleh apa yang dahulu mereka perolok-olokkan.﴾ [Az-Zumar: 47–48]. Karena itu, dikatakan kepada mereka sebagai celaan dan teguran: ﴿Inilah yang dahulu kalian minta agar disegerakan.﴾ Maksudnya, kalian dahulu meminta agar hal itu segera terjadi.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part181_blok1801-1810.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part181_blok1801-1810.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1804)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part181_blok1801-1810.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part181_blok1801-1810.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1804)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -314,7 +314,7 @@ Kemudian Allah berfirman: ﴿Katakanlah, “Terangkanlah kepadaku, jika air kali
 
 [Inilah akhir tafsir Surah “Tabarak”. Segala puji bagi Allah.] [[Tambahan dari naskah M; dalam naskah A: “Inilah akhir tafsir Surah Al-Mulk. Segala puji, sanjungan yang baik, dan pujian yang indah bagi Allah.”]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part181_blok1801-1810.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part181_blok1801-1810.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1805)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part181_blok1801-1810.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part181_blok1801-1810.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1805)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 

@@ -1,7 +1,7 @@
 # Surat 51. Adz-Dzariyat (الذاريات)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1696 · QS 51:1-14
@@ -146,7 +146,7 @@ Kelompok ulama lainnya, termasuk Mujahid, Ikrimah, Ibrahim An-Nakha‘i, Zaid bi
 
 “Rasakanlah azabmu,” Mujahid berkata, “Yakni pembakaran kalian.” Ulama lainnya berkata, “Yakni azab kalian.” “Inilah yang dahulu kamu minta agar disegerakan,” maksudnya, perkataan itu ditujukan kepada mereka sebagai celaan, teguran, penghinaan, dan perendahan.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part170_blok1691-1700.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part170_blok1691-1700.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1696)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part170_blok1691-1700.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part170_blok1691-1700.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1696)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -318,7 +318,7 @@ Musaddad meriwayatkan dari Ibnu Abi Adi, dari Auf, dari Al-Hasan Al-Bashri, ia b
 
 Ibnu Jarir meriwayatkannya dari Bundar, dari Ibnu Abi Adi, dari Auf, dari Al-Hasan, lalu menyebutkannya sebagai riwayat mursal. [[Tafsir Ath-Thabari (26/127).]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part170_blok1691-1700.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part170_blok1691-1700.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1697)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part170_blok1691-1700.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part170_blok1691-1700.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1697)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -386,7 +386,7 @@ Ibnu Abbas berkata, “Ia menampar wajahnya karena terheran-heran, sebagaimana k
 
 “Mereka berkata, ‘Demikianlah Tuhanmu berfirman. Sungguh, Dialah Yang Mahabijaksana lagi Maha Mengetahui.’” [[Dalam naskah M tertulis: “Yang Maha Mengetahui lagi Mahabijaksana”, dan itu merupakan kekeliruan.]] Maksudnya, Dia mengetahui kemuliaan yang pantas kalian terima dan Mahabijaksana dalam perkataan serta perbuatan-Nya.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part170_blok1691-1700.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part170_blok1691-1700.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1698)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part170_blok1691-1700.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part170_blok1691-1700.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1698)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -426,7 +426,7 @@ Allah berfirman di sini, “Dia (Ibrahim) bertanya, ‘Apakah urusan kalian, wah
 
 “Dan Kami tinggalkan padanya suatu tanda bagi orang-orang yang takut kepada azab yang pedih.” Maksudnya, Kami menjadikannya sebagai pelajaran karena azab, hukuman, dan batu-batu dari sijjil yang Kami timpakan kepada mereka. Kami juga menjadikan tempat tinggal mereka sebagai danau yang busuk dan menjijikkan. Dalam hal itu terdapat pelajaran bagi orang-orang beriman, “bagi orang-orang yang takut kepada azab yang pedih.”
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part170_blok1691-1700.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part170_blok1691-1700.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1699)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part170_blok1691-1700.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part170_blok1691-1700.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1699)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -496,7 +496,7 @@ Demikian pula firman-Nya di sini, “Dan (juga) pada kaum Tsamud, ketika dikatak
 
 “Dan (Kami juga telah membinasakan) kaum Nuh sebelum itu,” maksudnya, Kami telah membinasakan kaum Nuh sebelum orang-orang ini. “Sesungguhnya mereka adalah kaum yang fasik.” Seluruh kisah ini telah disebutkan secara terperinci di banyak tempat dalam berbagai surah.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part170_blok1691-1700.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part170_blok1691-1700.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1700)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part170_blok1691-1700.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part170_blok1691-1700.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1700)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -528,7 +528,7 @@ Allah Ta'ala berfirman untuk mengingatkan tentang penciptaan alam atas dan alam 
 
 “Dan janganlah kalian menjadikan tuhan yang lain bersama Allah,” yakni, janganlah kalian mempersekutukan-Nya dengan sesuatu pun. “Sesungguhnya aku bagi kalian adalah pemberi peringatan yang nyata dari-Nya.”
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part171_blok1701-1710.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part171_blok1701-1710.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1701)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part171_blok1701-1710.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part171_blok1701-1710.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1701)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -618,7 +618,7 @@ Mengenai firman-Nya, “Sesungguhnya bagi orang-orang yang zalim ada bagian,” 
 
 Akhir Tafsir Surah Az-Zariyat.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part171_blok1701-1710.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part171_blok1701-1710.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1702)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part171_blok1701-1710.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part171_blok1701-1710.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1702)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 

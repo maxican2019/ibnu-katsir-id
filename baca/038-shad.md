@@ -1,7 +1,7 @@
 # Surat 38. Shad (ص)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1527 · QS 38:1-3
@@ -140,7 +140,7 @@ Sebagian ulama membolehkan kata itu dibaca jar karena *latta*, lalu mereka melan
 
  dengan membaca kata “saat” dalam keadaan jar. Para ahli bahasa mengatakan bahwa *nawsh* berarti menunda atau mundur, sedangkan *bawsh* berarti mendahului atau maju. Karena itu, Allah Ta'ala berfirman: ﴿padahal bukan lagi saat untuk melarikan diri﴾, yakni saat itu bukanlah waktu untuk melarikan diri atau pergi.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part153_blok1521-1530.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part153_blok1521-1530.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1527)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part153_blok1521-1530.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part153_blok1521-1530.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1527)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -236,7 +236,7 @@ Adh-Dhahhak berkata, “Hendaklah mereka naik ke langit ketujuh.”
 
 Kemudian Allah berfirman: ﴿Suatu pasukan di sana yang berkelompok-kelompok pasti akan dikalahkan﴾. Maksudnya, pasukan yang mendustakan ini, yang berada dalam kesombongan dan permusuhan, pasti akan dikalahkan, ditundukkan, dan dihinakan, sebagaimana orang-orang yang mendustakan dari golongan-golongan sebelum mereka telah dihinakan. Ayat ini serupa dengan firman-Nya: ﴿Atau apakah mereka berkata, “Kami adalah golongan yang bersatu dan pasti menang”? Golongan itu pasti akan dikalahkan dan mereka akan mundur ke belakang﴾. Hal itu terjadi pada Perang Badar. ﴿Bahkan, hari Kiamat itulah waktu yang dijanjikan kepada mereka. Hari Kiamat itu lebih dahsyat dan lebih pahit﴾ [Al-Qamar: 44–46].
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part153_blok1521-1530.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part153_blok1521-1530.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1528)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part153_blok1521-1530.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part153_blok1521-1530.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1528)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -288,7 +288,7 @@ Ibnu Jarir berkata, “Mereka meminta agar apa yang menjadi hak mereka, baik ber
 
 Ketika perkataan mereka ini dilontarkan dengan nada mengejek dan menganggap mustahil, Allah Ta'ala berfirman kepada Rasul-Nya ﷺ, memerintahkannya agar bersabar menghadapi gangguan mereka dan memberi kabar gembira kepadanya bahwa kesudahan yang baik, pertolongan, dan kemenangan akan menjadi miliknya berkat kesabarannya. [[Dalam naskah A tertulis: “dan pertolongan”.]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part153_blok1521-1530.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part153_blok1521-1530.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1529)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part153_blok1521-1530.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part153_blok1521-1530.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1529)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -418,7 +418,7 @@ Ibnu Abi Hatim meriwayatkan [[Dalam naskah T tertulis: “dan meriwayatkan”.]]
 
 Asy-Sya‘bi juga berkata, “Kemampuan menyelesaikan perkara adalah ucapan ‘amma ba‘du'.”
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part153_blok1521-1530.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part153_blok1521-1530.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1530)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part153_blok1521-1530.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part153_blok1521-1530.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1530)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -522,7 +522,7 @@ Imam Ahmad berkata: Telah menceritakan kepada kami Yahya bin Adam, telah menceri
 
 Ibnu Abi Hatim berkata [[Dalam naskah T: "dan meriwayatkan".]]: Telah menceritakan kepada kami Abu Zur'ah, telah menceritakan kepada kami Abdullah bin Abi Ziyad, telah menceritakan kepada kami Sayyar, telah menceritakan kepada kami Ja'far bin Sulaiman. Aku mendengar Malik bin Dinar mengenai firman-Nya: ﴿Dan sesungguhnya dia mempunyai kedudukan yang dekat di sisi Kami dan tempat kembali yang baik﴾. Ia berkata: "Pada hari kiamat, Daud akan ditempatkan di dekat kaki Arasy. Kemudian dikatakan kepadanya: 'Wahai Daud, pujilah Aku pada hari ini dengan suara merdu dan indah yang dahulu engkau gunakan untuk memuji-Ku di dunia.' Ia menjawab, 'Bagaimana mungkin, sedangkan suara itu telah dicabut dariku?' Allah berfirman, 'Sesungguhnya pada hari ini Aku akan mengembalikannya kepadamu.'" Ia berkata: Daud pun mengangkat suaranya hingga membuat para penghuni surga terpukau.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part154_blok1531-1540.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part154_blok1531-1540.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1531)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part154_blok1531-1540.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part154_blok1531-1540.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1531)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -554,7 +554,7 @@ As-Suddi berkata: "Bagi mereka azab yang berat karena mereka meninggalkan amal u
 
 Pendapat inilah yang lebih sesuai dengan makna lahiriah ayat. Allah lebih mengetahui.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part154_blok1531-1540.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part154_blok1531-1540.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1532)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part154_blok1531-1540.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part154_blok1531-1540.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1532)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -578,7 +578,7 @@ Kemudian Allah Ta'ala menjelaskan bahwa termasuk keadilan dan hikmah-Nya ialah D
 
 Al-Hasan al-Bashri berkata: "Demi Allah, menghayati Al-Qur'an bukanlah dengan menghafal huruf-hurufnya tetapi menyia-nyiakan batas-batas hukumnya. Bahkan, seseorang di antara mereka berkata, 'Aku telah membaca seluruh [[Tambahan kata "seluruh" dari naskah T, S, dan A.]] Al-Qur'an,' padahal pengaruh Al-Qur'an tidak tampak pada akhlak maupun amalnya." Diriwayatkan oleh Ibnu Abi Hatim.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part154_blok1531-1540.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part154_blok1531-1540.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1533)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part154_blok1531-1540.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part154_blok1531-1540.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1533)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -658,7 +658,7 @@ Ali bin Abi Thalhah meriwayatkan dari Ibnu Abbas: "Ia mulai mengusap surai kuda-
 
 Imam Ahmad berkata [[Dalam naskah T: "dan meriwayatkan".]]: Ismail telah menceritakan kepada kami, Sulaiman bin al-Mughirah telah menceritakan kepada kami dari Humaid bin Hilal [[Dalam naskah T: "Imam Ahmad meriwayatkan dengan sanadnya".]] dari Abu Qatadah dan Abu ad-Dahma'—keduanya sering bepergian menuju Baitullah—keduanya berkata: Kami mendatangi seorang laki-laki dari kalangan Badui. Orang Badui itu berkata: Rasulullah ﷺ memegang tanganku lalu mengajariku sebagian dari apa yang telah diajarkan Allah Ta'ala kepadanya. Beliau bersabda: "Sesungguhnya engkau tidak akan meninggalkan sesuatu karena takut kepada Allah Yang Mahaperkasa lagi Mahaagung, melainkan Allah akan memberimu sesuatu yang lebih baik darinya." [[Musnad (5/78). Al-Haitsami berkata dalam Majma' az-Zawa'id (10/296): "Para perawinya adalah para perawi kitab sahih." ]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part154_blok1531-1540.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part154_blok1531-1540.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1534)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part154_blok1531-1540.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part154_blok1531-1540.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1534)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -806,7 +806,7 @@ Firman-Nya: ﴿dan setan-setan, semuanya ahli bangunan dan penyelam﴾, yakni di
 
 Firman-Nya: ﴿Inilah pemberian Kami; maka berikanlah atau tahanlah tanpa perhitungan﴾, yakni inilah kerajaan yang sempurna dan kekuasaan yang utuh yang telah Kami berikan kepadamu, sebagaimana yang engkau minta kepada Kami. Berikanlah kepada siapa pun yang engkau kehendaki dan tahanlah pemberian dari siapa pun yang engkau kehendaki. Engkau tidak akan dimintai perhitungan. Maksudnya, apa pun yang engkau lakukan dibolehkan bagimu; putuskanlah dengan cara yang engkau kehendaki, maka keputusanmu itu benar. Telah terbukti dalam dua kitab sahih [[Dalam naskah A: "kitab sahih".]] bahwa Rasulullah ﷺ ketika diberi pilihan antara menjadi seorang hamba sekaligus rasul—yaitu orang yang melakukan apa yang diperintahkan kepadanya dan hanya membagikan kepada manusia apa yang diperintahkan Allah kepadanya—atau menjadi seorang raja sekaligus nabi yang memberi kepada siapa saja yang dikehendakinya dan menahan pemberian dari siapa saja yang dikehendakinya tanpa perhitungan dan tanpa dosa, beliau memilih kedudukan pertama setelah meminta pertimbangan Jibril. Jibril berkata kepadanya, "Bersikaplah tawaduk." Maka beliau memilih kedudukan pertama karena kedudukan itu lebih tinggi nilainya di sisi Allah dan lebih mulia tingkatannya di akhirat. Meskipun kedudukan kedua, yaitu kenabian yang disertai kerajaan, juga merupakan kedudukan yang agung di dunia dan akhirat. Karena itu, ketika Allah Tabaraka wa Ta'ala menyebutkan apa yang Dia berikan kepada Sulaiman di dunia, Dia mengingatkan bahwa Sulaiman juga mempunyai bagian yang sangat besar di sisi Allah pada hari kiamat. Dia berfirman: ﴿Dan sesungguhnya dia mempunyai kedudukan yang dekat di sisi Kami dan tempat kembali yang baik﴾, yakni di negeri akhirat.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part154_blok1531-1540.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part154_blok1531-1540.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1535)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part154_blok1531-1540.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part154_blok1531-1540.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1535)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -858,7 +858,7 @@ Firman-Nya: ﴿Ambillah seikat rumput dengan tanganmu, lalu pukullah dengannya d
 
 Banyak ahli fikih telah berdalil dengan ayat yang mulia ini untuk menetapkan sejumlah hukum mengenai sumpah dan persoalan lainnya. Mereka mengambil hukum sesuai dengan kandungannya [[Dalam naskah T dan S: "dan mereka mengambilnya".]]. Namun, kelompok ahli fikih lainnya melarang hal tersebut. Mereka berkata: "Tidak terbukti bahwa kafarat telah disyariatkan dalam syariat Ayyub semoga keselamatan tercurah kepadanya. Karena itulah hal tersebut diberi keringanan baginya. Allah telah mencukupkan umat ini dengan kafarat." [[Tambahan dari naskah T dan A.]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part154_blok1531-1540.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part154_blok1531-1540.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1536)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part154_blok1531-1540.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part154_blok1531-1540.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1536)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -934,7 +934,7 @@ Firman-Nya: ﴿Ini adalah suatu peringatan﴾, yakni bagian ini memuat peringata
 
 As-Suddi berkata: "Maksudnya adalah Al-Qur'an."
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part154_blok1531-1540.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part154_blok1531-1540.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1537)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part154_blok1531-1540.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part154_blok1531-1540.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1537)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -986,7 +986,7 @@ Maksudnya, apa pun yang mereka minta, mereka akan mendapatkannya dan hadir di ha
 
 Kemudian Allah memberitahukan bahwa surga itu tidak pernah kosong, tidak berakhir, tidak lenyap, dan tidak habis. Dia berfirman: ﴿Sesungguhnya inilah rezeki Kami yang tidak ada habisnya﴾. Sebagaimana firman-Nya: ﴿Apa yang ada di sisimu akan lenyap, sedangkan apa yang ada di sisi Allah adalah kekal.﴾ [An-Nahl: 96]. Juga firman-Nya: ﴿sebagai pemberian yang tidak akan terputus.﴾ [Hud: 108]. Dan firman-Nya: ﴿Bagi mereka pahala yang tidak ada putus-putusnya.﴾ [Fushshilat: 8], yakni tidak terputus. Serta firman-Nya: ﴿Buah-buahannya selalu tersedia dan naungannya demikianlah kesudahan bagi orang-orang yang bertakwa, sedangkan kesudahan bagi orang-orang kafir adalah neraka.﴾ [Ar-Ra'd: 35]. Ayat-ayat mengenai hal ini sangat banyak.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part154_blok1531-1540.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part154_blok1531-1540.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1538)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part154_blok1531-1540.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part154_blok1531-1540.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1538)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -1038,7 +1038,7 @@ Mujahid berkata [[Dalam naskah T: "dan ia berkata".]]: "Ini adalah perkataan Abu
 
 Firman-Nya: ﴿Sesungguhnya yang demikian itu benar-benar terjadi, yaitu pertengkaran para penghuni neraka﴾, maksudnya, apa yang telah Kami beritahukan kepadamu, wahai Muhammad, mengenai pertengkaran sebagian penghuni neraka dengan sebagian lainnya dan laknat sebagian mereka terhadap sebagian lainnya, benar-benar terjadi, tidak ada keraguan dan kebimbangan di dalamnya.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part154_blok1531-1540.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part154_blok1531-1540.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1539)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part154_blok1531-1540.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part154_blok1531-1540.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1539)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -1078,7 +1078,7 @@ Adapun hadis yang diriwayatkan oleh Imam Ahmad, ketika ia berkata: Abu Sa'id, ma
 
 Hadis yang sama persis ini juga diriwayatkan oleh At-Tirmidzi melalui hadis "Jahdham bin Abdullah al-Yamami" dengan sanad tersebut. Ia berkata: "Hasan sahih." [[Sunan At-Tirmidzi nomor (3235). Ia berkata: "Aku bertanya kepada Muhammad bin Ismail—maksudnya mengenai hadis ini—lalu ia berkata: 'Hasan sahih.'"]] Perselisihan yang disebutkan dalam hadis ini bukanlah perselisihan yang disebutkan dalam Al-Qur'an [[Dalam naskah T: "yang disebutkan dalam ayat yang mulia di dalam Al-Qur'an".]], sebab perselisihan dalam hadis ini telah dijelaskan. Adapun perselisihan yang terdapat dalam Al-Qur'an akan dijelaskan setelah ini, yaitu firman Allah Ta'ala:
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part154_blok1531-1540.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part154_blok1531-1540.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1540)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part154_blok1531-1540.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part154_blok1531-1540.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1540)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -1114,7 +1114,7 @@ As-Suddi berkata: Itu merupakan sumpah yang Allah gunakan untuk bersumpah.
 
 Aku katakan: Ayat yang mulia ini serupa dengan firman Allah Ta'ala, "Tetapi telah tetap ketetapan dari-Ku, 'Aku pasti akan memenuhi Jahanam dengan jin dan manusia semuanya.'" [As-Sajdah: 13], dan juga seperti firman-Nya, "Dia berfirman, 'Pergilah! Barang siapa di antara mereka yang mengikutimu, maka sesungguhnya Jahanam adalah balasanmu, sebagai balasan yang cukup.'" [Al-Isra': 63].
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part155_blok1541-1550.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part155_blok1541-1550.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1541)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part155_blok1541-1550.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part155_blok1541-1550.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1541)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -1154,7 +1154,7 @@ Qatadah berkata mengenai firman Allah Ta'ala, "Dan sungguh, kalian pasti akan me
 
 Akhir tafsir Surah "Shad". Segala puji dan karunia adalah milik Allah.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part155_blok1541-1550.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part155_blok1541-1550.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1542)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part155_blok1541-1550.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part155_blok1541-1550.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1542)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 

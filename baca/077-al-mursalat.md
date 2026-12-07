@@ -1,7 +1,7 @@
 # Surat 77. Al-Mursalat (المرسلات)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1845 · QS 77:1-15
@@ -114,7 +114,7 @@ Kemudian Allah berfirman: ﴿Untuk hari apakah mereka ditangguhkan? Untuk hari k
 
 Kemudian Allah mengagungkan kedudukan hari itu dengan berfirman: ﴿Dan tahukah engkau apakah hari keputusan itu? Celakalah pada hari itu bagi orang-orang yang mendustakan.﴾ Maksudnya, kebinasaan bagi mereka akibat azab Allah kelak. Sebelumnya telah kami kemukakan dalam hadis bahwa *wail* adalah sebuah lembah di neraka Jahanam. Namun, riwayat itu tidak sahih.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part185_blok1841-1850.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part185_blok1841-1850.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1845)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part185_blok1841-1850.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part185_blok1841-1850.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1845)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -166,7 +166,7 @@ Kemudian Dia berfirman: ﴿Bukankah Kami menjadikan bumi sebagai tempat berkumpu
 
 ﴿Celakalah pada hari itu bagi orang-orang yang mendustakan.﴾ Maksudnya, kebinasaan bagi orang yang memperhatikan makhluk-makhluk ini, yang menunjukkan keagungan Penciptanya, tetapi setelah itu tetap berlanjut dalam pendustaan dan kekafirannya.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part185_blok1841-1850.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part185_blok1841-1850.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1846)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part185_blok1841-1850.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part185_blok1841-1850.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1846)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -230,7 +230,7 @@ Firman-Nya: ﴿Maka jika kalian mempunyai tipu daya, lakukanlah tipu daya terhad
 
 Ibnu Abi Hatim berkata: Telah menceritakan kepada kami Ali bin Al-Mundzir Ath-Thariqi Al-Audi, telah menceritakan kepada kami Muhammad bin Fudhail, telah menceritakan kepada kami Hushain bin Abdurrahman, dari [[Dalam naskah M: "Ibnu".]] Hassan bin Abi Al-Mukharriq, dari Abu Abdillah Al-Jadali, ia berkata: Aku mendatangi Baitulmaqdis. Ternyata Ubadah bin Ash-Shamit, Abdullah bin Amr, dan Ka'b Al-Ahbar sedang berbincang-bincang di Baitulmaqdis. Ubadah berkata: Apabila hari Kiamat tiba, Allah mengumpulkan orang-orang terdahulu dan orang-orang kemudian di satu tanah lapang. Pandangan dapat menjangkau mereka dan penyeru dapat memperdengarkan suaranya kepada mereka. Allah berfirman: ﴿Inilah hari keputusan. Kami telah mengumpulkan kalian dan orang-orang terdahulu. Maka jika kalian mempunyai tipu daya, lakukanlah tipu daya terhadap-Ku.﴾ Pada hari ini tidak ada seorang penguasa zalim yang keras kepala dan tidak pula setan yang durhaka dapat lolos dari-Ku. Abdullah bin Amr berkata [[Dalam naskah M: "Umar".]]: Kami mendapat kabar bahwa pada hari itu muncul satu leher dari neraka. Leher itu bergerak hingga ketika berada di tengah-tengah manusia, ia berseru: "Wahai manusia, sesungguhnya aku diutus untuk menghadapi tiga golongan. Aku lebih mengenal mereka daripada seorang ayah mengenal anaknya dan daripada seorang saudara mengenal saudaranya. Tidak ada penghalang yang dapat menyembunyikan mereka dariku dan tidak ada sesuatu pun yang tersembunyi dariku: orang yang menjadikan sesembahan lain bersama Allah, setiap penguasa zalim yang keras kepala, dan setiap setan yang durhaka." Lalu leher itu melingkupi mereka dan melemparkan mereka ke dalam neraka empat puluh tahun sebelum penghitungan amal [[Diriwayatkan pula oleh Ibnu Abi Syaibah dalam Al-Mushannaf (13/170), dari Muhammad bin Fudhail dengan redaksi yang serupa.]].
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part185_blok1841-1850.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part185_blok1841-1850.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1847)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part185_blok1841-1850.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part185_blok1841-1850.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1847)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -286,7 +286,7 @@ Hadis ini telah dikemukakan sebelumnya dalam Surah "Al-Qiyamah" [[Takhrij hadis 
 
 Akhir tafsir Surah "Al-Mursalat" [Segala puji dan karunia hanyalah milik Allah] [[Tambahan dari naskah M dan A.]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part185_blok1841-1850.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part185_blok1841-1850.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1848)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part185_blok1841-1850.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part185_blok1841-1850.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1848)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 

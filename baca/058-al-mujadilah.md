@@ -1,7 +1,7 @@
 # Surat 58. Al-Mujadilah (المجادلة)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1753 · QS 58:1
@@ -58,7 +58,7 @@ Sanad riwayat ini terputus antara Abu Yazid dan Umar bin al-Khaththab. Riwayat i
 
 Yang benar adalah: Khaulah, istri Aus bin ash-Shamit.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part176_blok1751-1760.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part176_blok1751-1760.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1753)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part176_blok1751-1760.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part176_blok1751-1760.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1753)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -234,7 +234,7 @@ Firman-Nya: ﴿Itulah batas-batas Allah﴾, maksudnya larangan-larangan-Nya. Mak
 
 Firman-Nya: ﴿Dan bagi orang-orang kafir ada azab yang pedih﴾, maksudnya orang-orang yang tidak beriman dan tidak menjalankan hukum-hukum syariat ini. Janganlah kalian mengira bahwa mereka akan selamat dari bencana. Tidak! Perkaranya tidak seperti yang mereka sangka. Bahkan, mereka akan mendapatkan azab yang pedih, yakni di dunia dan di akhirat.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part176_blok1751-1760.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part176_blok1751-1760.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1754)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part176_blok1751-1760.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part176_blok1751-1760.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1754)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -266,7 +266,7 @@ Maksudnya, tidak ada pembicaraan rahasia tiga orang, ﴿melainkan Dia adalah yan
 
 Kemudian Allah berfirman: ﴿Kemudian Dia memberitahukan kepada mereka apa yang telah mereka kerjakan pada hari Kiamat. Sesungguhnya Allah Maha Mengetahui segala sesuatu.﴾ Imam Ahmad berkata: Allah membuka ayat ini dengan ilmu dan menutupnya juga dengan ilmu.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part176_blok1751-1760.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part176_blok1751-1760.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1755)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part176_blok1751-1760.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part176_blok1751-1760.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1755)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -358,7 +358,7 @@ Sunnah juga memuat larangan mengadakan pembicaraan rahasia apabila hal itu menya
 
 Abdurrazzaq berkata: Ma'mar telah mengabarkan kepada kami, dari Ayyub, dari Nafi', dari Ibnu Umar, ia berkata: Rasulullah ﷺ bersabda, “Apabila kalian bertiga, janganlah dua orang berbisik-bisik tanpa melibatkan orang ketiga kecuali dengan izinnya, karena hal itu akan membuatnya bersedih.” Hanya Muslim yang meriwayatkannya, dari Abu ar-Rabi' dan Abu Kamil; keduanya dari Hammad bin Zaid, dari Ayyub, dengan sanad tersebut. [[Sahih Muslim no. 2183.]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part176_blok1751-1760.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part176_blok1751-1760.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1756)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part176_blok1751-1760.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part176_blok1751-1760.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1756)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -470,7 +470,7 @@ Imam Ahmad berkata: Abu Kamil telah menceritakan kepada kami, Ibrahim telah menc
 
 Demikian pula Muslim meriwayatkannya melalui beberapa jalur lain dari az-Zuhri dengan sanad tersebut. [[Riwayat lain datang melalui jalur Hammad bin Salamah, dari Humaid, dari al-Hasan bin Muslim: Umar mengangkat Ibnu Abdul Harits sebagai pejabat di Makkah, lalu disebutkan riwayat yang semakna. Abu Ya'la meriwayatkannya dalam Musnad (1/185), tetapi sanadnya terputus. Riwayat lainnya melalui jalur al-A'masy, dari Habib bin Abi Tsabit, bahwa Abdurrahman bin Abi Laila berkata: Aku keluar bersama Umar. Kami bertemu dengan gubernur Makkah, Nafi' bin Alqamah, lalu disebutkan hadis yang semakna dengan riwayat sebelumnya. Abu Ya'la meriwayatkannya dalam Musnad (1/186).]] Aku telah membahas keutamaan ilmu dan para pemiliknya serta hadis-hadis yang diriwayatkan mengenai hal itu secara lengkap dalam penjelasan “Kitab al-'Ilm” dari Sahih al-Bukhari. Segala puji dan karunia hanyalah milik Allah.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part176_blok1751-1760.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part176_blok1751-1760.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1757)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part176_blok1751-1760.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part176_blok1751-1760.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1757)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -542,7 +542,7 @@ Sa'id [bin Abi Arubah] [[Tambahan dari naskah M dan A.]] meriwayatkan dari Qatad
 
 Ma'mar meriwayatkan dari Qatadah mengenai firman-Nya: ﴿Apabila kalian hendak berbicara rahasia dengan Rasul, hendaklah kalian memberikan sedekah sebelum pembicaraan rahasia kalian itu﴾: Ketentuan ini telah dihapuskan. Ketentuan itu hanya berlaku selama sesaat pada siang hari. Demikian pula Abdurrazzaq meriwayatkan: Ma'mar telah mengabarkan kepada kami, dari Ayyub, dari Mujahid, bahwa Ali berkata, “Tidak ada seorang pun yang mengamalkannya selain aku sampai ketentuan itu dihapuskan.” Aku kira ia juga berkata, “Ketentuan itu hanya berlaku selama sesaat.”
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part176_blok1751-1760.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part176_blok1751-1760.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1758)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part176_blok1751-1760.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part176_blok1751-1760.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1758)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -602,7 +602,7 @@ Ahmad bin Yunus telah menceritakan kepada kami, Zaidah telah menceritakan kepada
 
 Kemudian Allah Ta'ala berfirman: ﴿Mereka itulah golongan setan﴾, yakni orang-orang yang telah dikuasai setan sehingga dibuat lupa mengingat Allah. Kemudian Allah Ta'ala berfirman: ﴿Ketahuilah, sesungguhnya golongan setan itulah orang-orang yang merugi.﴾
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part176_blok1751-1760.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part176_blok1751-1760.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1759)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part176_blok1751-1760.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part176_blok1751-1760.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1759)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -690,7 +690,7 @@ Ibnu Abi Hatim berkata: Harun bin Humaid al-Wasithi telah menceritakan kepada ka
 
 Nu'aim bin Hammad berkata: Muhammad bin Tsaur telah menceritakan kepada kami, dari Yunus, dari al-Hasan, ia berkata: Rasulullah ﷺ bersabda, “Ya Allah, janganlah Engkau menjadikan orang yang fasik atau pendosa memiliki jasa atau kebaikan terhadap diriku. Sesungguhnya aku mendapati dalam wahyu yang Engkau turunkan kepadaku: ﴿Engkau tidak akan mendapati suatu kaum yang beriman kepada Allah dan hari akhir saling berkasih sayang dengan orang-orang yang menentang Allah dan Rasul-Nya.﴾” Sufyan berkata: Mereka berpendapat bahwa ayat itu turun berkenaan dengan orang yang bergaul dengan penguasa. Abu Ahmad al-'Askari juga meriwayatkannya.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part176_blok1751-1760.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part176_blok1751-1760.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1760)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part176_blok1751-1760.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part176_blok1751-1760.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1760)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 

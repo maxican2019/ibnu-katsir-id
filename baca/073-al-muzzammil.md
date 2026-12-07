@@ -1,7 +1,7 @@
 # Surat 73. Al-Muzzammil (المزمل)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1831 · QS 73:1-9
@@ -190,7 +190,7 @@ Ibnu Jarir memilih pendapat bahwa perkataan itu berat dari kedua sisi sekaligus,
 
 Firman-Nya: ﴿Sesungguhnya bangun pada waktu malam itu lebih kuat kesesuaiannya dan lebih tepat bacaannya.﴾ Abu Ishaq meriwayatkan dari Sa'id bin Jubair, dari Ibnu Abbas: Kata *nasya'a* berarti "bangkit" dalam bahasa Habasyah.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part184_blok1831-1840.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part184_blok1831-1840.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1831)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part184_blok1831-1840.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part184_blok1831-1840.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1831)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -258,7 +258,7 @@ Firman-Nya: ﴿Langit terbelah karenanya.﴾ Al-Hasan dan Qatadah berkata: Yakni
 
 Firman Allah Ta'ala: ﴿Janji-Nya pasti terlaksana.﴾ Maksudnya, janji mengenai hari itu pasti terlaksana, yakni pasti terjadi dan tidak dapat dielakkan.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part184_blok1831-1840.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part184_blok1831-1840.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1832)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part184_blok1831-1840.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part184_blok1831-1840.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1832)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -358,7 +358,7 @@ Kemudian Allah Ta'ala berfirman: ﴿Dan mohonlah ampunan kepada Allah. Sesungguh
 
 Akhir Tafsir Surah Al-Muzzammil. Segala puji hanya bagi Allah.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part184_blok1831-1840.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part184_blok1831-1840.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1833)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part184_blok1831-1840.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part184_blok1831-1840.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1833)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 

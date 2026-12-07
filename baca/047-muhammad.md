@@ -1,7 +1,7 @@
 # Surat 47. Muhammad (محمد)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1659 · QS 47:1-3
@@ -46,7 +46,7 @@ Firman-Nya, ﴿وَهُوَ الْحَقُّ مِنْ رَبِّهِمْ﴾ (dan
 
 Kemudian Allah Ta'ala berfirman, ﴿ذَلِكَ بِأَنَّ الَّذِينَ كَفَرُوا اتَّبَعُوا الْبَاطِلَ﴾ (Yang demikian itu karena orang-orang kafir mengikuti kebatilan). Maksudnya, Kami menggugurkan amal-amal orang kafir, mengampuni kesalahan orang-orang yang berbuat baik, dan memperbaiki urusan mereka karena orang-orang kafir mengikuti kebatilan, yaitu memilih kebatilan daripada kebenaran. ﴿وَأَنَّ الَّذِينَ آمَنُوا اتَّبَعُوا الْحَقَّ مِنْ رَبِّهِمْ كَذَلِكَ يَضْرِبُ اللَّهُ لِلنَّاسِ أَمْثَالَهُمْ﴾ (Sedangkan orang-orang yang beriman mengikuti kebenaran dari Tuhan mereka. Demikianlah Allah membuat perumpamaan-perumpamaan bagi manusia). Maksudnya, Allah menjelaskan kesudahan amal-amal mereka dan apa yang akan mereka alami ketika kembali kepada-Nya.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part166_blok1651-1660.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part166_blok1651-1660.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1659)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part166_blok1651-1660.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part166_blok1651-1660.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1659)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -192,7 +192,7 @@ Kemudian Allah Ta'ala berfirman, ﴿وَالَّذِينَ كَفَرُوا فَ
 
 Firman-Nya, ﴿وَأَضَلَّ أَعْمَالَهُمْ﴾ (dan Dia menjadikan amal-amal mereka sia-sia), maksudnya, Allah menggugurkan dan membatalkan amal-amal mereka. Karena itu, Dia berfirman, ﴿ذَلِكَ بِأَنَّهُمْ كَرِهُوا مَا أَنْزَلَ اللَّهُ﴾ (Yang demikian itu karena mereka membenci apa yang diturunkan Allah), maksudnya, mereka tidak menghendaki dan tidak menyukainya. ﴿فَأَحْبَطَ أَعْمَالَهُمْ﴾ (maka Allah menghapus segala amal mereka).
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part166_blok1651-1660.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part166_blok1651-1660.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1660)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part166_blok1651-1660.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part166_blok1651-1660.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1660)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -240,7 +240,7 @@ Firman-Nya: “Dari negerimu yang telah mengusirmu,” yakni orang-orang yang me
 
 Ibnu Abi Hatim berkata: Ayahku telah menyebutkan kepadaku, dari Muhammad bin Abdul A‘la, dari Al-Mu‘tamir bin Sulaiman, dari ayahnya, dari Hanasy [[Dalam naskah T tertulis: “Ibnu Abi Hatim meriwayatkan dengan sanadnya”.]], dari Ikrimah, dari Ibnu Abbas, bahwa ketika Nabi ﷺ keluar dari Makkah menuju gua—perawi tampaknya mengatakan bahwa beliau menoleh ke Makkah [[Dalam naskah T dan M tertulis: “dan beliau berputar menghadapnya”.]]—beliau bersabda, “Engkau adalah negeri Allah yang paling dicintai Allah, dan engkau adalah negeri Allah yang paling aku cintai. Seandainya orang-orang musyrik tidak mengusirku, niscaya aku tidak akan keluar darimu.” [[Diriwayatkan oleh Ath-Thabari dalam tafsirnya (26/31).]] Musuh yang paling memusuhi ialah orang yang melanggar kehormatan Allah di tanah haram-Nya, membunuh orang yang bukan pembunuhnya, atau membunuh karena dendam masa jahiliah. Maka Allah menurunkan kepada Nabi-Nya ﷺ: “Betapa banyak negeri yang lebih kuat daripada negerimu yang telah mengusirmu; Kami telah membinasakan mereka, sehingga tidak ada seorang penolong pun bagi mereka.”
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part167_blok1661-1670.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part167_blok1661-1670.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1661)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part167_blok1661-1670.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part167_blok1661-1670.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1661)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -332,7 +332,7 @@ Firman-Nya: “Serta ampunan dari Tuhan mereka,” yakni, selain semua kenikmata
 
 Firman-Nya: “Apakah sama dengan orang yang kekal di dalam neraka?” Maksudnya, apakah orang-orang yang telah kami sebutkan kedudukan mereka di surga itu sama dengan orang yang kekal di dalam neraka? Mereka tidak sama. Yakni, orang yang berada di tingkatan-tingkatan tinggi tidak sama dengan orang yang berada di tingkatan-tingkatan rendah. “Dan mereka diberi minuman air yang mendidih,” yakni air yang sangat panas, yang tidak sanggup ditahan. “Sehingga air itu memotong usus-usus mereka,” yakni memotong usus dan isi perut mereka. Kita berlindung kepada Allah dari hal itu.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part167_blok1661-1670.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part167_blok1661-1670.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1662)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part167_blok1661-1670.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part167_blok1661-1670.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1662)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -420,7 +420,7 @@ As-Suddi berkata, “Tempat kamu berusaha” adalah di dunia, sedangkan “tempa
 
 Pendapat pertama lebih tepat dan lebih jelas. Allah lebih mengetahui.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part167_blok1661-1670.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part167_blok1661-1670.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1663)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part167_blok1661-1670.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part167_blok1661-1670.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1663)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -512,7 +512,7 @@ Ath-Thabarani berkata: Ali bin Abdul Aziz telah menceritakan kepada kami, Muhamm
 
 Melalui sanad tersebut, Rasulullah ﷺ juga bersabda, “Apabila perkataan telah tampak, amal perbuatan disimpan, lisan-lisan saling bersatu, hati-hati saling membenci, dan setiap orang yang mempunyai hubungan kekerabatan memutus hubungan dengan kerabatnya, pada saat itulah Allah melaknat mereka, menjadikan mereka tuli, dan membutakan penglihatan mereka.” [[Al-Mu‘jam Al-Kabir (6/263). Pembahasan mengenai hadis ini sama seperti pembahasan hadis sebelumnya.]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part167_blok1661-1670.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part167_blok1661-1670.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1664)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part167_blok1661-1670.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part167_blok1661-1670.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1664)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -540,7 +540,7 @@ Kemudian Allah Ta'ala berfirman: “Sesungguhnya orang-orang yang kembali ke bel
 
 Kemudian Allah berfirman: “Bagaimanakah keadaan mereka ketika para malaikat mencabut nyawa mereka sambil memukul wajah dan punggung mereka?” Maksudnya, bagaimana keadaan mereka ketika para malaikat datang untuk mencabut roh mereka, sementara roh-roh itu menolak keluar dari jasad mereka, lalu para malaikat mengeluarkannya dengan paksa, keras, dan disertai pukulan. Hal ini seperti firman-Nya: “Sekiranya engkau melihat ketika para malaikat mencabut nyawa orang-orang kafir sambil memukul wajah dan punggung mereka,” hingga akhir ayat [Al-Anfal: 50]. Allah juga berfirman: “Dan sekiranya engkau melihat ketika orang-orang zalim berada dalam kesakitan sakaratul maut, sedangkan para malaikat mengulurkan tangan mereka,” yakni untuk memukul, “seraya berkata, ‘Keluarkanlah nyawa kalian! Pada hari ini kalian dibalas dengan azab yang menghinakan, karena kalian mengatakan terhadap Allah sesuatu yang tidak benar dan karena kalian menyombongkan diri terhadap ayat-ayat-Nya.’” [Al-An‘am: 93]. Karena itulah Allah berfirman di sini: “Yang demikian itu karena mereka mengikuti apa yang menimbulkan kemurkaan Allah dan membenci keridaan-Nya, maka Allah menghapus segala amal mereka.”
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part167_blok1661-1670.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part167_blok1661-1670.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1665)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part167_blok1661-1670.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part167_blok1661-1670.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1665)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -576,7 +576,7 @@ Waki‘ telah menceritakan kepada kami, Sufyan telah menceritakan kepada kami, d
 
 Firman-Nya: “Dan sungguh, Kami benar-benar akan menguji kalian,” yakni Kami akan menguji kalian dengan berbagai perintah dan larangan, “sehingga Kami mengetahui siapa di antara kalian yang berjihad dan siapa yang bersabar, serta Kami menguji berita-berita tentang kalian.” Pengetahuan Allah Ta'ala yang telah ada sebelumnya tentang segala sesuatu yang akan terjadi sama sekali tidak mengandung keraguan. Maksudnya ialah hingga Kami mengetahui terjadinya hal itu. Karena itu, Ibnu Abbas mengatakan mengenai ayat-ayat semacam ini, “Melainkan agar Kami mengetahui,” yakni agar Kami melihatnya.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part167_blok1661-1670.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part167_blok1661-1670.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1666)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part167_blok1661-1670.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part167_blok1661-1670.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1666)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -616,7 +616,7 @@ Kemudian Allah berfirman kepada hamba-hamba-Nya yang beriman: “Maka janganlah 
 
 Firman-Nya: “Dan Allah bersama kalian,” di dalamnya terdapat kabar gembira yang besar berupa pertolongan dan kemenangan atas musuh-musuh. “Dan Dia tidak akan mengurangi pahala amal-amal kalian,” yakni Allah tidak akan menghapus, membatalkan, atau mengambil amal-amal itu dari kalian. Bahkan, Dia akan menyempurnakan pahala amal-amal tersebut bagi kalian dan tidak akan menguranginya sedikit pun.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part167_blok1661-1670.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part167_blok1661-1670.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1667)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part167_blok1661-1670.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part167_blok1661-1670.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1667)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -668,7 +668,7 @@ Abdullah bin Ja‘far bin Najih juga meriwayatkannya dari Al-‘Ala', dari ayahn
 
 Akhir tafsir Surah Al-Qital
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part167_blok1661-1670.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part167_blok1661-1670.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1668)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part167_blok1661-1670.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part167_blok1661-1670.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1668)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 

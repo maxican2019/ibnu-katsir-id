@@ -1,7 +1,7 @@
 # Surat 43. Az-Zukhruf (الزخرف)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1623 · QS 43:1-8
@@ -78,7 +78,7 @@ Firman-Nya: ﴿Maka telah Kami binasakan orang-orang yang lebih besar kekuatanny
 
 Firman-Nya: ﴿dan telah berlalu perumpamaan umat-umat masa dahulu﴾. Mujahid berkata: Maksudnya sunnah (ketetapan) mereka. Qatadah berkata: Hukuman mereka. Selain keduanya berkata: Pelajaran bagi mereka, yakni: Kami menjadikan mereka pelajaran bagi para pendusta sesudah mereka, bahwa akan menimpa mereka apa yang menimpa umat-umat itu, seperti firman-Nya di akhir surah ini: ﴿Maka Kami jadikan mereka sebagai pelajaran dan contoh bagi orang-orang yang kemudian﴾ [Az-Zukhruf: 56]. Dan seperti firman-Nya: ﴿Sebagai sunnatullah yang telah berlaku terhadap hamba-hamba-Nya﴾ [Ghafir: 85], dan Dia berfirman: ﴿Dan kamu sekali-kali tidak akan mendapati perubahan pada sunnatullah﴾ [Al-Ahzab: 62].
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part163_blok1621-1630.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part163_blok1621-1630.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1623)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part163_blok1621-1630.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part163_blok1621-1630.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1623)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -178,7 +178,7 @@ Hadits lain yang semakna:
 
 Ahmad berkata: Telah menceritakan kepada kami 'Attab, telah mengabarkan kepada kami 'Abdullah (dalam jalur lain) dan 'Ali bin Ishaq, telah mengabarkan kepada kami 'Abdullah -yakni Ibnul Mubarak- telah mengabarkan kepada kami Usamah bin Zaid, telah mengabarkan kepadaku Muhammad bin Hamzah; bahwa ia mendengar ayahnya berkata: Aku mendengar Rasulullah ﷺ bersabda: "Di atas punggung setiap unta ada setan, maka jika kalian menungganginya, sebutlah nama Allah 'Azza wa Jalla, kemudian janganlah kalian mengabaikan kebutuhan-kebutuhan kalian." [[Al-Musnad (3/494). Al-Haitsami berkata dalam Al-Majma' (10/131): "Para perawinya adalah para perawi Shahih selain Muhammad bin Hamzah, dan ia tsiqah."]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part163_blok1621-1630.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part163_blok1621-1630.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1624)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part163_blok1621-1630.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part163_blok1621-1630.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1624)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -250,7 +250,7 @@ Dan Dia berfirman dalam ayat ini -setelah menyebutkan hujjah mereka ini-: ﴿Mer
 
 Mujahid berkata tentang firman-Nya: ﴿Mereka tidak mempunyai pengetahuan sedikit pun tentang itu, mereka tidak lain hanyalah berdusta﴾ yakni [[Dalam T dan M: "maksudnya".]]: mereka tidak mengetahui kekuasaan Allah atas hal itu.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part163_blok1621-1630.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part163_blok1621-1630.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1625)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part163_blok1621-1630.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part163_blok1621-1630.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1625)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -290,7 +290,7 @@ Kemudian Allah Ta'ala berfirman: ﴿(Rasul itu) berkata﴾ yakni: wahai Muhammad
 
 Allah Ta'ala berfirman: ﴿Maka Kami binasakan mereka﴾ yakni: umat-umat pendusta itu dengan berbagai macam azab, sebagaimana Dia Ta'ala merincinya dalam kisah-kisah mereka, ﴿maka perhatikanlah bagaimana kesudahan orang-orang yang mendustakan (rasul-rasul)?﴾ yakni: bagaimana mereka binasa dan lenyap, dan bagaimana Allah menyelamatkan orang-orang mukmin?
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part163_blok1621-1630.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part163_blok1621-1630.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1626)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part163_blok1621-1630.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part163_blok1621-1630.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1626)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -386,7 +386,7 @@ Kemudian Dia berfirman: ﴿Dan kehidupan akhirat itu di sisi Rabb-mu adalah bagi
 
 Dan dalam Ash-Shahihain serta kitab lainnya juga: bahwa Rasulullah ﷺ bersabda: "Janganlah kalian minum dari bejana emas dan perak, dan janganlah makan di piring-piringnya, karena itu untuk mereka di dunia dan untuk kita di akhirat." Allah Ta'ala hanya memberikannya kepada mereka di dunia karena kehinaannya, sebagaimana diriwayatkan oleh At-Tirmidzi dan Ibnu Majah dari jalur Abu Hazim, dari Sahl bin Sa'd, ia berkata: Rasulullah ﷺ bersabda: "Seandainya dunia di sisi Allah senilai sayap nyamuk, niscaya Dia tidak memberi orang kafir seteguk air pun darinya selama-lamanya." At-Tirmidzi berkata: Hasan shahih. [[Sunan At-Tirmidzi no. (2320) dan Sunan Ibnu Majah no. (4110).]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part163_blok1621-1630.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part163_blok1621-1630.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1627)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part163_blok1621-1630.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part163_blok1621-1630.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1627)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -490,7 +490,7 @@ Firman-Nya: ﴿Dan tanyakanlah kepada rasul-rasul Kami yang telah Kami utus sebe
 
 'Abdurrahman bin Zaid bin Aslam berkata: Tanyakanlah kepada mereka pada malam Isra', karena para nabi dikumpulkan untuk beliau. Ibnu Jarir memilih pendapat yang pertama, [wallahu a'lam] [[Tambahan dari A.]].
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part163_blok1621-1630.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part163_blok1621-1630.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1628)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part163_blok1621-1630.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part163_blok1621-1630.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1628)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -506,7 +506,7 @@ _Terjemahan: claude, status done; tinjauan: machine._
 
 Allah Ta'ala berfirman, mengabarkan tentang hamba-Nya dan rasul-Nya, Musa 'alaihis salam, bahwa Dia mengutusnya kepada Fir'aun dan para pembesarnya dari kalangan amir, menteri, pemimpin, pengikut, dan rakyat, baik dari kaum Qibthi maupun Bani Israil, menyeru mereka kepada beribadah kepada Allah semata, tiada sekutu bagi-Nya, dan melarang mereka dari beribadah kepada selain-Nya; dan bahwa Dia mengutus bersamanya tanda-tanda yang besar, seperti tangannya dan tongkatnya, serta apa yang Dia kirimkan bersamanya berupa topan, belalang, kutu, katak, dan darah, serta berkurangnya tanaman, jiwa, dan buah-buahan; namun dengan semua itu mereka menyombongkan diri dari mengikutinya dan tunduk kepadanya, mereka mendustakannya, mengejeknya, dan menertawakan orang yang datang kepada mereka dengannya. ﴿Dan tidaklah Kami perlihatkan kepada mereka sesuatu mukjizat melainkan mukjizat itu lebih besar dari mukjizat-mukjizat yang sebelumnya﴾, dan bersama itu mereka tidak kembali dari kesesatan, kebodohan, dan kebingungan mereka. Dan setiap kali datang kepada mereka salah satu dari tanda-tanda ini, mereka merendahkan diri kepada Musa 'alaihis salam dan bersikap halus kepadanya dalam ucapan, dengan mengatakan: ﴿Hai ahli sihir﴾ yakni: orang yang berilmu, demikian dikatakan oleh Ibnu Jarir. Para ulama pada zaman mereka adalah para penyihir, dan sihir pada zaman mereka tidaklah tercela, maka ucapan ini bukan dari mereka dalam rangka merendahkan; karena keadaan mereka adalah keadaan terdesak yang tidak sesuai dengan itu, tetapi itu hanyalah pengagungan menurut sangkaan mereka. Maka setiap kali mereka berjanji kepada Musa [alaihis salam] [[Tambahan dari T.]] jika ia menyingkapkan (bencana) ini dari mereka, mereka akan beriman dan mengirim Bani Israil bersamanya, dan setiap kali pula mereka mengingkari apa yang telah mereka janjikan. Ini seperti firman-Nya [Ta'ala] [[Tambahan dari T.]]: ﴿Maka Kami kirimkan kepada mereka (bencana) taufan, belalang, kutu, katak, dan darah sebagai bukti-bukti yang jelas, tetapi mereka tetap menyombongkan diri dan mereka adalah kaum yang berdosa. Dan tatkala mereka ditimpa azab (yang telah diterangkan itu), mereka pun berkata: Hai Musa [[Dalam T dan M: "Hai ahli sihir" dan itu keliru.]], mohonkanlah untuk kami kepada Rabb-mu dengan (perantaraan) kenabian yang diketahui Allah ada pada sisimu. Sesungguhnya jika kamu dapat menghilangkan azab itu dari kami, pasti kami akan beriman kepadamu dan akan kami biarkan Bani Israil pergi bersamamu. Maka setelah Kami hilangkan azab itu dari mereka hingga batas waktu yang mereka sampai kepadanya, tiba-tiba mereka mengingkari janjinya﴾ [Al-A'raf: 133-135].
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part163_blok1621-1630.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part163_blok1621-1630.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1629)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part163_blok1621-1630.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part163_blok1621-1630.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1629)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -582,7 +582,7 @@ Firman-Nya: ﴿Dan Kami jadikan mereka sebagai pelajaran dan contoh bagi orang-o
 
 Ia dan Mujahid berkata: ﴿wa matsalan﴾ yakni: pelajaran bagi orang-orang sesudah mereka.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part163_blok1621-1630.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part163_blok1621-1630.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1630)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part163_blok1621-1630.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part163_blok1621-1630.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1630)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -722,7 +722,7 @@ Firman-Nya: ﴿Karena itu bertakwalah kepada Allah﴾ yakni: [dalam] [[Tambahan 
 
 Firman-Nya: ﴿Maka berselisihlah golongan-golongan (yang ada) di antara mereka﴾ yakni: berselisihlah kelompok-kelompok dan mereka menjadi golongan-golongan tentangnya; di antara mereka ada yang mengakui bahwa ia adalah hamba Allah dan rasul-Nya -dan itulah yang benar-, di antara mereka ada yang mengklaim bahwa ia adalah anak Allah, dan di antara mereka ada yang mengatakan bahwa ia adalah Allah -Maha Tinggi Allah dari ucapan mereka dengan ketinggian yang besar-, karena itu Dia berfirman: ﴿Maka kecelakaanlah bagi orang-orang yang zalim, yaitu azab hari yang pedih (kiamat)﴾
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part164_blok1631-1640.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part164_blok1631-1640.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1631)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part164_blok1631-1640.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part164_blok1631-1640.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1631)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -810,7 +810,7 @@ Ibnu Abi Hatim berkata: Telah menceritakan kepada kami Al-Fadhl bin Syadzan Al-M
 
 Firman-Nya: ﴿Di dalam surga itu ada buah-buahan yang banyak untukmu yang sebagiannya kamu makan﴾ yakni: dari segala macam, ﴿yang sebagiannya kamu makan﴾ yakni: apa pun yang kalian pilih dan kalian inginkan. Dan ketika [Allah Ta'ala] [[Tambahan dari T.]] menyebutkan makanan dan minuman, Dia menyebutkan sesudahnya buah-buahan agar sempurna [nikmat] [[Tambahan dari T.]] dan kebahagiaan ini.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part164_blok1631-1640.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part164_blok1631-1640.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1632)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part164_blok1631-1640.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part164_blok1631-1640.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1632)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -854,7 +854,7 @@ Kemudian Allah Ta'ala berfirman: ﴿Bahkan mereka telah menetapkan satu tipu day
 
 Dan apa yang dikatakan Mujahid ini sebagaimana firman-Nya Ta'ala: ﴿Mereka pun membuat tipu daya dan Kami pun membuat tipu daya, sedang mereka tidak menyadari﴾ [An-Naml: 50], dan itu karena orang-orang musyrik berusaha menolak kebenaran dengan kebatilan melalui berbagai tipu daya dan makar yang mereka tempuh, maka Allah membalas tipu daya mereka dan mengembalikan akibat buruk hal itu kepada mereka; karena itu Dia berfirman: ﴿Ataukah mereka mengira bahwa Kami tidak mendengar rahasia dan bisikan-bisikan mereka?﴾ yakni: rahasia mereka dan yang mereka tampakkan, ﴿Sebenarnya (Kami mendengar), dan utusan-utusan (malaikat-malaikat) Kami selalu mencatat di sisi mereka﴾ yakni: Kami mengetahui apa yang mereka lakukan, dan para malaikat pun mencatat amal-amal mereka, yang kecil maupun yang besar.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part164_blok1631-1640.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part164_blok1631-1640.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1633)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part164_blok1631-1640.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part164_blok1631-1640.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1633)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -982,7 +982,7 @@ Firman-Nya: ﴿Maka berpalinglah dari mereka﴾ yakni: orang-orang musyrik, ﴿d
 
 Akhir tafsir Surah Az-Zukhruf
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part164_blok1631-1640.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part164_blok1631-1640.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1634)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part164_blok1631-1640.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part164_blok1631-1640.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1634)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 

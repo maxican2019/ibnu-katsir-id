@@ -1,7 +1,7 @@
 # Surat 15. Al-Hijr (الحجر)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 860 · QS 15:1-3
@@ -98,7 +98,7 @@ Hadis keempat [[Dalam naskah T: "Dan ia berkata mengenai hadis keempat".]]: Ibnu
 
 Firman-Nya: "Biarkanlah mereka makan dan bersenang-senang." Ini merupakan ancaman keras dan peringatan yang tegas bagi mereka, seperti firman Allah Ta'ala: "Katakanlah, 'Bersenang-senanglah kamu, sesungguhnya tempat kembalimu adalah neraka.'" [Ibrahim: 30], dan firman-Nya: "Makan dan bersenang-senanglah kamu sebentar; sesungguhnya kamu adalah orang-orang yang berdosa." [Al-Mursalat: 46]. Karena itu, Allah berfirman: "Dan dilalaikan oleh angan-angan." Maksudnya, angan-angan itu melalaikan mereka dari bertobat dan kembali kepada Allah. "Kelak mereka akan mengetahui." Maksudnya, mereka akan mengetahui akibat dari urusan mereka.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part086_blok0851-0860.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part086_blok0851-0860.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+860)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part086_blok0851-0860.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part086_blok0851-0860.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+860)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -114,7 +114,7 @@ _Terjemahan: manual, status done; tinjauan: machine._
 
 Allah Ta'ala berfirman: Dia tidak membinasakan suatu negeri kecuali setelah hujah ditegakkan atas negeri itu dan batas waktunya telah berakhir. Dia tidak menangguhkan suatu umat yang waktu kebinasaannya telah tiba [[Dalam naskah T: "waktu kebinasaan mereka".]] dari waktu yang telah ditetapkan baginya, dan mereka pun tidak dapat memajukan waktu itu dari masa yang telah ditentukan. Ayat ini merupakan peringatan bagi penduduk Makkah dan petunjuk bagi mereka agar meninggalkan kesyirikan, pembangkangan, serta penyimpangan yang sedang mereka lakukan, yang menyebabkan mereka pantas dibinasakan.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part087_blok0861-0870.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part087_blok0861-0870.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+861)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part087_blok0861-0870.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part087_blok0861-0870.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+861)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -146,7 +146,7 @@ Kemudian Allah Ta'ala menegaskan bahwa Dialah yang menurunkan Adz-Dzikr, yaitu A
 
 Sebagian ulama mengembalikan kata ganti dalam firman Allah Ta'ala, "Dan sesungguhnya Kamilah yang menjaganya," kepada Nabi ﷺ, seperti firman-Nya: "Dan Allah memeliharamu dari (gangguan) manusia." [Al-Ma'idah: 67]. Namun, makna pertama lebih tepat dan lebih sesuai dengan konteks ayat. [Allah lebih mengetahui.] [[Tambahan dari naskah A.]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part087_blok0861-0870.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part087_blok0861-0870.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+862)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part087_blok0861-0870.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part087_blok0861-0870.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+862)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -178,7 +178,7 @@ Anas dan Al-Hasan Al-Bashri berkata mengenai firman-Nya: "Demikianlah, Kami mema
 
 Firman-Nya: "Sungguh, telah berlalu sunnah (ketetapan) orang-orang terdahulu." Maksudnya, telah diketahui apa yang Allah Ta'ala lakukan terhadap orang-orang yang mendustakan rasul-rasul-Nya, berupa kebinasaan dan kehancuran, serta bagaimana Allah menyelamatkan para nabi dan para pengikut mereka di dunia dan akhirat.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part087_blok0861-0870.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part087_blok0861-0870.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+863)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part087_blok0861-0870.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part087_blok0861-0870.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+863)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -214,7 +214,7 @@ Al-Kalbi berkata: Pandangan kami telah menjadi buta.
 
 Ibnu Zaid berkata mengenai firman-Nya: "Pandangan kami telah tertutup." Maksudnya, seperti keadaan orang mabuk [[Dalam naskah A: "mabuk".]] yang tidak mampu berpikir.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part087_blok0861-0870.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part087_blok0861-0870.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+864)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part087_blok0861-0870.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part087_blok0861-0870.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+864)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -286,7 +286,7 @@ Ibnu Jarir berkata: Mereka adalah para budak laki-laki, budak perempuan, hewan-h
 
 Maksudnya, Allah Ta'ala mengingatkan manusia tentang karunia-Nya berupa kemudahan yang diberikan kepada mereka dalam memperoleh penghasilan, berbagai macam sarana, serta beragam mata pencaharian. Dia juga menundukkan bagi mereka hewan-hewan yang mereka tunggangi, hewan ternak yang mereka makan, serta para budak laki-laki dan perempuan yang mereka pekerjakan. Rezeki mereka berasal dari Pencipta mereka, bukan dari diri mereka sendiri. Manusia hanyalah memperoleh manfaat, sedangkan yang menjamin rezeki adalah Allah Ta'ala.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part087_blok0861-0870.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part087_blok0861-0870.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+865)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part087_blok0861-0870.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part087_blok0861-0870.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+865)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -422,7 +422,7 @@ Hadis ini mengandung kemungkaran yang sangat kuat. Abdurrazzaq meriwayatkannya d
 
 Demikian pula Ibnu Jarir meriwayatkan dari Muhammad bin Abi Ma'syar, dari ayahnya, bahwa ia mendengar Aun bin Abdullah berdiskusi dengan Muhammad bin Ka'b mengenai firman-Nya: "Dan sungguh, Kami mengetahui orang-orang yang terdahulu di antara kamu dan Kami mengetahui pula orang-orang yang kemudian." Mereka membahas bahwa ayat itu berkaitan dengan barisan-barisan salat. Muhammad bin Ka'b berkata: Bukan demikian. "Orang-orang yang terdahulu di antara kamu" adalah orang yang telah meninggal dan orang yang terbunuh, sedangkan "orang-orang yang kemudian" adalah mereka yang akan diciptakan setelah itu. "Dan sesungguhnya Tuhanmu, Dialah yang akan mengumpulkan mereka. Sungguh, Dia Mahabijaksana lagi Maha Mengetahui." Aun bin Abdullah berkata, "Semoga Allah memberimu taufik dan membalasmu dengan kebaikan." [[Tafsir Ath-Thabari (14/16).]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part087_blok0861-0870.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part087_blok0861-0870.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+866)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part087_blok0861-0870.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part087_blok0861-0870.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+866)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -490,7 +490,7 @@ Diriwayatkan dari Ibnu Abbas bahwa jin diciptakan dari nyala api; dalam riwayat 
 
 Amr bin Dinar berkata: Jin diciptakan dari api matahari. Dalam hadis sahih disebutkan: "Malaikat diciptakan dari cahaya, jin diciptakan dari nyala api, dan anak Adam diciptakan dari sesuatu yang telah dijelaskan kepada kalian." [[Shahih Muslim no. 2996, dari hadis Aisyah radhiyallahu 'anha.]] Maksud ayat ini adalah mengingatkan tentang kemuliaan Adam 'alaihis salam, keunggulan unsur penciptaannya, dan kemurnian asal-usulnya [[Dalam naskah T: "kemurnian tempat asalnya".]].
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part087_blok0861-0870.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part087_blok0861-0870.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+867)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part087_blok0861-0870.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part087_blok0861-0870.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+867)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -514,7 +514,7 @@ Ibnu Jarir meriwayatkan di sini sebuah atsar yang ganjil dan mengherankan, melal
 
 Kebenaran riwayat ini dari Ibnu Abbas masih jauh untuk dapat dipastikan. Yang tampak, riwayat ini termasuk kisah Israiliyat. Allah lebih mengetahui.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part087_blok0861-0870.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part087_blok0861-0870.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+868)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part087_blok0861-0870.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part087_blok0861-0870.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+868)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -538,7 +538,7 @@ Diriwayatkan dari Sa'id bin Jubair bahwa ia berkata: Ketika Allah melaknat Iblis
 
 Ketika Iblis menyadari bahwa kemurkaan Allah benar-benar telah ditetapkan dan tidak dapat ditolak, karena kedengkiannya yang sempurna terhadap Adam dan keturunannya, ia meminta penangguhan sampai hari Kiamat, yaitu hari kebangkitan. Permintaan itu dikabulkan sebagai bentuk penundaan dan pembiaran terhadapnya. Setelah memastikan bahwa dirinya mendapat penangguhan tersebut, Allah pun mencelanya:
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part087_blok0861-0870.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part087_blok0861-0870.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+869)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part087_blok0861-0870.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part087_blok0861-0870.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+869)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -634,7 +634,7 @@ Kemudian At-Tirmidzi berkata: Kami tidak mengenal hadis ini kecuali melalui riwa
 
 Ibnu Abi Hatim berkata: Ayahku telah menceritakan kepada kami; Abbas bin Al-Walid Al-Khallal telah menceritakan kepada kami; Zaid—yakni Ibnu Yahya—telah menceritakan kepada kami; Sa'id bin Basyir telah menceritakan kepada kami, dari Qatadah, dari Abu Nadhrah, dari Samurah bin Jundub, dari Nabi ﷺ mengenai firman-Nya: "Setiap pintu (telah ditetapkan) untuk golongan tertentu dari mereka." Beliau bersabda: "Di antara penghuni neraka ada yang apinya mencapai kedua mata kakinya. Ada pula yang apinya mencapai pinggangnya, dan ada yang apinya mencapai tulang-tulang selangkanya. Mereka menempati tingkatan-tingkatan sesuai dengan amal perbuatan mereka. Itulah makna firman-Nya: 'Setiap pintu (telah ditetapkan) untuk golongan tertentu dari mereka.'" [[As-Suyuthi menyebutkannya secara panjang lebar dalam Ad-Durr Al-Mantsur (5/82). Asal hadis ini terdapat dalam Shahih Muslim no. 2845, tanpa penyebutan ayat, sampai sabda beliau: "Apinya mencapai pinggangnya.".]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part087_blok0861-0870.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part087_blok0861-0870.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+870)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part087_blok0861-0870.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part087_blok0861-0870.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+870)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -766,7 +766,7 @@ Ibnu Jarir berkata: Al-Mutsanna menceritakan kepadaku, Ishaq menceritakan kepada
 
 Sa'id meriwayatkan dari Qatadah mengenai firman Allah Ta'ala: ﴿Beritahukanlah kepada hamba-hamba-Ku bahwa sesungguhnya Akulah Yang Maha Pengampun lagi Maha Penyayang﴾. Qatadah berkata: Telah sampai kepada kami bahwa Rasulullah ﷺ bersabda: “Seandainya seorang hamba mengetahui kadar ampunan Allah, niscaya ia tidak akan menahan diri dari perbuatan haram. Dan seandainya ia mengetahui kadar hukuman-Nya, niscaya ia akan membinasakan dirinya sendiri.” [[Diriwayatkan oleh ath-Thabari dalam tafsirnya (14/27) dan Ibnu Abi ad-Dunya dalam Husn azh-Zhann Billah nomor (64), melalui jalur Sa'id dengan riwayat mursal. Riwayat serupa juga diriwayatkan secara bersambung dari Ibnu Umar dan Abu Sa'id al-Khudri. Adapun hadis Ibnu Umar, diriwayatkan oleh Ibnu Abi ad-Dunya dalam Husn azh-Zhann Billah nomor (63), melalui jalur Musa, dari Athiyyah, dari Ibnu Umar secara marfu': “Seandainya kalian mengetahui kadar rahmat Allah Azza wa Jalla, tentu kalian akan bersandar kepadanya dan tidak melakukan suatu amal pun. Dan seandainya kalian mengetahui kadar kemurkaan-Nya, tentu tidak ada sesuatu pun yang bermanfaat bagi kalian.” Adapun hadis Abu Sa'id, diriwayatkan oleh al-Bazzar dalam Musnad-nya dengan lafaz: “Seandainya kalian mengetahui kadar rahmat Allah, tentu kalian akan bersandar kepadanya”—aku kira ia berkata: “kepadanya.” Al-Haitsami berkata dalam al-Majma' (10/384): “Sanadnya hasan.”]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part088_blok0871-0880.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part088_blok0871-0880.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+871)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part088_blok0871-0880.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part088_blok0871-0880.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+871)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -794,7 +794,7 @@ Allah telah menyebutkan sebab ketakutannya terhadap mereka, yaitu ketika ia meli
 
 Kemudian Ibrahim berkata dengan penuh keheranan karena usianya yang telah lanjut dan usia istrinya yang juga telah lanjut, sekaligus untuk memastikan janji tersebut: ﴿Apakah kalian memberiku kabar gembira padahal usia tua telah menyentuhku? Maka dengan cara apakah kalian memberiku kabar gembira?﴾ Mereka pun menjawab dengan menegaskan kabar gembira yang telah mereka sampaikan kepadanya, sebagai penegasan dan kabar gembira setelah kabar gembira: ﴿Mereka berkata, “Kami menyampaikan kabar gembira kepadamu dengan benar, maka janganlah engkau termasuk orang-orang yang berputus asa.”﴾ Sebagian orang membaca: “al-qanithin” [[Dalam naskah T dan A tertulis: “al-muqanthin”.]] sebagai ganti “al-qanithin”. Ibrahim menjawab bahwa dirinya bukanlah orang yang berputus asa. Akan tetapi, ia berharap kepada Allah agar dikaruniai seorang anak, meskipun usianya telah lanjut dan istrinya telah tua. Sebab, ia mengetahui kekuasaan dan rahmat Allah yang jauh melampaui hal tersebut.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part088_blok0871-0880.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part088_blok0871-0880.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+872)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part088_blok0871-0880.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part088_blok0871-0880.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+872)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -810,7 +810,7 @@ _Terjemahan: manual, status done; tinjauan: machine._
 
 Allah Ta'ala mengabarkan tentang Ibrahim, semoga keselamatan tercurah kepadanya. Ketika rasa takut telah hilang darinya dan kabar gembira telah datang kepadanya, ia mulai bertanya kepada mereka tentang tujuan kedatangan mereka. Mereka menjawab: ﴿Sesungguhnya kami diutus kepada kaum yang berdosa﴾, yang mereka maksud adalah kaum Luth. Mereka memberitahukan kepadanya bahwa mereka akan menyelamatkan keluarga Luth dari tengah-tengah mereka, kecuali istrinya, sebab ia termasuk orang-orang yang akan dibinasakan. Karena itu mereka berkata: ﴿Kecuali istrinya. Kami telah menetapkan bahwa sesungguhnya dia termasuk orang-orang yang tertinggal dan dibinasakan﴾, yakni orang-orang yang tetap tinggal dan dibinasakan.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part088_blok0871-0880.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part088_blok0871-0880.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+873)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part088_blok0871-0880.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part088_blok0871-0880.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+873)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -834,7 +834,7 @@ Allah Ta'ala mengabarkan tentang Luth ketika para malaikat datang kepadanya dala
 
 Firman-Nya: ﴿Dan sesungguhnya kami benar-benar orang-orang yang berkata benar﴾ merupakan penegasan atas berita yang mereka sampaikan kepadanya mengenai keselamatannya dan kebinasaan kaumnya. [Allah Maha Mengetahui.] [[Tambahan dari naskah A.]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part088_blok0871-0880.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part088_blok0871-0880.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+874)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part088_blok0871-0880.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part088_blok0871-0880.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+874)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -866,7 +866,7 @@ Firman-Nya: ﴿Dan janganlah seorang pun di antara kalian menoleh ke belakang﴾
 
 ﴿Dan Kami telah menetapkan kepadanya keputusan itu﴾, yakni Kami telah menyampaikan keputusan tersebut kepadanya, yaitu ﴿bahwa akar kaum itu akan diputus pada waktu pagi﴾, yakni pada waktu pagi, sebagaimana firman-Nya dalam ayat lain: ﴿Sesungguhnya waktu yang dijanjikan kepada mereka adalah pagi hari. Bukankah pagi itu sudah dekat?﴾ [Hud: 81].
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part088_blok0871-0880.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part088_blok0871-0880.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+875)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part088_blok0871-0880.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part088_blok0871-0880.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+875)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -902,7 +902,7 @@ Qatadah berkata: ﴿Dalam kemabukan mereka﴾, maksudnya dalam kesesatan mereka.
 
 Ali bin Abi Thalhah meriwayatkan dari Ibnu Abbas: ﴿Demi umurmu﴾ maksudnya demi hidupmu. ﴿Sesungguhnya mereka terombang-ambing dalam kemabukan mereka﴾, Ibnu Abbas berkata: Mereka kebingungan. [[Dalam naskah T dan A tertulis: “terus-menerus melampaui batas”.]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part088_blok0871-0880.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part088_blok0871-0880.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+876)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part088_blok0871-0880.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part088_blok0871-0880.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+876)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -978,7 +978,7 @@ As-Suddi berkata: Dalam kitab yang jelas. Maksudnya seperti firman-Nya: ﴿Segal
 
 Firman-Nya: ﴿Sesungguhnya pada yang demikian itu benar-benar terdapat tanda bagi orang-orang yang beriman﴾. Maksudnya, apa yang Kami lakukan terhadap kaum Luth berupa kebinasaan dan kehancuran, serta penyelamatan Luth dan keluarganya, merupakan bukti yang jelas dan nyata [[Dalam naskah A tertulis: “yang agung”.]] bagi orang-orang yang beriman kepada Allah dan rasul-rasul-Nya.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part088_blok0871-0880.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part088_blok0871-0880.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+877)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part088_blok0871-0880.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part088_blok0871-0880.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+877)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -1006,7 +1006,7 @@ Kezaliman mereka berupa perbuatan syirik kepada Allah, tindakan merampok di jala
 
 Ibnu Abbas, Mujahid, dan adh-Dhahhak berkata: Maksudnya adalah jalan yang tampak jelas. Karena itu, ketika Syu'aib memperingatkan kaumnya, ia berkata dalam peringatannya kepada mereka: ﴿Dan kaum Luth tidaklah jauh dari kalian﴾.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part088_blok0871-0880.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part088_blok0871-0880.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+878)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part088_blok0871-0880.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part088_blok0871-0880.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+878)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -1038,7 +1038,7 @@ Allah Ta'ala menyebutkan bahwa mereka ﴿memahat gunung-gunung menjadi rumah-rum
 
 Firman-Nya: ﴿Lalu mereka dibinasakan oleh suara yang menggelegar pada waktu pagi﴾, yakni pada pagi hari keempat. ﴿Maka tidak berguna bagi mereka apa yang telah mereka usahakan﴾, maksudnya, berbagai hasil tanaman dan buah-buahan yang mereka manfaatkan. Mereka enggan memberikan airnya kepada unta betina tersebut hingga akhirnya mereka menyembelihnya, agar unta itu tidak mempersempit jatah air mereka. Namun, harta benda itu tidak dapat melindungi mereka dan tidak pula memberi manfaat kepada mereka ketika ketetapan Tuhanmu datang.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part088_blok0871-0880.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part088_blok0871-0880.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+879)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part088_blok0871-0880.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part088_blok0871-0880.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+879)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -1070,7 +1070,7 @@ Mujahid, Qatadah, dan ulama lainnya berkata: Perintah ini berlaku sebelum diperi
 
 Firman-Nya: ﴿Sesungguhnya Tuhanmu, Dialah Yang Maha Pencipta lagi Maha Mengetahui﴾ merupakan penegasan tentang hari kebangkitan dan bahwa Allah Ta'ala mampu menghadirkan hari Kiamat. Dia adalah Maha Pencipta, yang tidak dilemahkan oleh penciptaan apa pun yang Dia kehendaki. Dia juga Maha Mengetahui bagian-bagian tubuh yang telah hancur [[Dalam naskah T dan A tertulis: “yang dihancurkan”.]] dan tercerai-berai [[Dalam naskah T dan A tertulis: “dan mencerai-beraikan”.]] di seluruh penjuru bumi. Sebagaimana firman Allah Ta'ala: ﴿Bukankah Tuhan yang telah menciptakan langit dan bumi berkuasa untuk menciptakan kembali yang serupa dengan mereka? Benar, dan Dialah Maha Pencipta lagi Maha Mengetahui. Sesungguhnya urusan-Nya apabila Dia menghendaki sesuatu hanyalah berkata kepadanya, “Jadilah!” Maka jadilah sesuatu itu. Maka Mahasuci Allah yang di tangan-Nya kekuasaan atas segala sesuatu dan kepada-Nya kalian dikembalikan﴾ [Yasin: 81–83].
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part088_blok0871-0880.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part088_blok0871-0880.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+880)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part088_blok0871-0880.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part088_blok0871-0880.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+880)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -1180,7 +1180,7 @@ Al-Aufi meriwayatkan dari Ibnu Abbas mengenai firman-Nya, ﴿لَا تَمُدّ
 
 Mujahid berkata mengenai firman-Nya, ﴿إِلَى مَا مَتَّعْنَا بِهِ أَزْوَاجًا مِنْهُمْ﴾: Yang dimaksud adalah orang-orang kaya.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part089_blok0881-0890.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part089_blok0881-0890.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+881)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part089_blok0881-0890.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part089_blok0881-0890.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+881)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -1290,7 +1290,7 @@ Ibnu Abi Hatim berkata: Ayahku telah menceritakan kepada kami, Ahmad bin Abi Al-
 
 Ali bin Abi Thalhah meriwayatkan dari Ibnu Abbas mengenai firman-Nya, “Maka demi Tuhanmu, Kami pasti akan menanyai mereka semua tentang apa yang telah mereka kerjakan.” Kemudian Allah berfirman, “Pada hari itu manusia dan jin tidak ditanya tentang dosanya” [Ar-Rahman: 39]. Ibnu Abbas berkata: Allah tidak bertanya kepada mereka, “Apakah kalian telah melakukan ini?” karena Dia lebih mengetahui hal itu daripada mereka. Akan tetapi, Dia berfirman, “Mengapa kalian melakukan ini dan itu?”
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part089_blok0881-0890.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part089_blok0881-0890.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+882)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part089_blok0881-0890.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part089_blok0881-0890.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+882)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -1430,7 +1430,7 @@ Ayat ini [[Dalam naskah A: “hal ini”.]] juga menjadi dalil untuk menyalahkan
 
 [Cukuplah Allah bagi kami, dan Dia sebaik-baik Pelindung.] [[Tambahan dari naskah A.]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part089_blok0881-0890.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part089_blok0881-0890.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+883)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part089_blok0881-0890.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part089_blok0881-0890.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+883)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 

@@ -1,7 +1,7 @@
 # Surat 52. Ath-Thur (الطور)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1703 · QS 52:1-16
@@ -177,7 +177,7 @@ Seperti gerak awan, tidak terlalu lambat dan tidak pula tergesa-gesa.” [Bait i
 
 “Apakah ini sihir atau kalian tidak melihat? Masuklah ke dalamnya.” Maksudnya, masuklah ke dalamnya dengan cara yang membuat kalian diliputi dari segala arah. “Maka bersabarlah kalian atau tidak bersabar, sama saja bagi kalian,” yakni, sama saja apakah kalian bersabar menghadapi azab dan hukuman kerasnya atau tidak. Kalian tidak memiliki jalan untuk menghindarinya dan tidak akan dapat melepaskan diri darinya. “Sesungguhnya kalian hanya diberi balasan atas apa yang dahulu kalian kerjakan,” yakni, Allah tidak menzalimi seorang pun, tetapi Dia membalas setiap orang sesuai dengan amalnya.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part171_blok1701-1710.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part171_blok1701-1710.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1703)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part171_blok1701-1710.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part171_blok1701-1710.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1703)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -229,7 +229,7 @@ Makna “yang tersusun” ialah wajah sebagian mereka berhadapan dengan wajah se
 
 Mujahid berkata mengenai firman-Nya, “Dan Kami pasangkan mereka,” yakni, Kami nikahkan mereka dengan bidadari yang bermata indah. Sifat mereka telah disebutkan di beberapa tempat sebelumnya sehingga tidak perlu diulangi lagi.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part171_blok1701-1710.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part171_blok1701-1710.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1704)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part171_blok1701-1710.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part171_blok1701-1710.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1704)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -365,7 +365,7 @@ Aku berkata, “Sa‘id bin Dinar Ad-Dimasyqi dinilai majhul oleh Abu Hatim. Ada
 
 Ibnu Abi Hatim berkata: Amr bin Abdullah Al-Audi telah menceritakan kepada kami, Waki‘ telah menceritakan kepada kami, dari Al-A‘masy, dari Abu Ad-Dhuha, dari Masruq, dari Aisyah, bahwa ia membaca ayat ini, “Maka Allah memberikan karunia kepada kami dan melindungi kami dari azab angin yang sangat panas. Sesungguhnya dahulu kami selalu berdoa kepada-Nya. Sesungguhnya Dialah Yang Maha Melimpahkan Kebaikan lagi Maha Penyayang.” Kemudian Aisyah berdoa, “Ya Allah, karuniakanlah kepada kami dan lindungilah kami dari azab angin yang sangat panas. Sesungguhnya Engkaulah Yang Maha Melimpahkan Kebaikan lagi Maha Penyayang.” Ditanyakan kepada Al-A‘masy, “Apakah doa itu dibaca dalam salat?” Ia menjawab, “Ya.” [Abdurrazzaq, Ibnu Abi Syaibah, Ibnu Al-Mundzir, dan Al-Baihaqi meriwayatkannya dalam Syu‘ab Al-Iman, sebagaimana dikutip dalam Ad-Durr Al-Mantsur karya As-Suyuthi (7/634).]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part171_blok1701-1710.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part171_blok1701-1710.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1705)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part171_blok1701-1710.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part171_blok1701-1710.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1705)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -401,7 +401,7 @@ Kemudian Allah Ta'ala berfirman, “Apakah pikiran mereka menyuruh mereka mengat
 
 Mengenai firman-Nya, “Ataukah mereka mengatakan, ‘Dia mengada-adakannya’,” yakni, mereka menuduh bahwa dia membuat-buat dan memalsukannya dari dirinya sendiri. Yang mereka maksud adalah Al-Qur'an. Allah berfirman, “Bahkan, mereka tidak beriman,” yakni, kekufuran merekalah yang mendorong mereka mengucapkan perkataan tersebut. “Maka hendaklah mereka mendatangkan perkataan yang semisal dengannya jika mereka orang-orang yang benar.” Maksudnya, jika mereka benar dalam perkataan mereka bahwa Muhammad mengada-adakan dan memalsukan Al-Qur'an, hendaklah mereka mendatangkan sesuatu yang serupa dengan Al-Qur'an yang dibawa Muhammad ﷺ. Sesungguhnya jika mereka berkumpul, bersama seluruh penduduk bumi dari kalangan jin dan manusia, mereka tidak akan mampu mendatangkan sesuatu yang semisal dengannya, tidak pula sepuluh surah yang semisal dengannya, bahkan tidak pula satu surah yang semisal dengannya.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part171_blok1701-1710.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part171_blok1701-1710.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1706)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part171_blok1701-1710.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part171_blok1701-1710.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1706)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -449,7 +449,7 @@ Kemudian Allah mengingkari perkataan mereka yang menisbatkan anak-anak perempuan
 
 “Ataukah mereka mempunyai tuhan selain Allah? Mahasuci Allah dari apa yang mereka persekutukan.” Ini merupakan pengingkaran keras terhadap orang-orang musyrik karena mereka menyembah berhala dan tandingan-tandingan selain Allah. Kemudian Allah menyucikan Zat-Nya Yang Mahamulia dari apa yang mereka katakan, ada-adakan, dan sekutukan dengan-Nya. Dia berfirman, “Mahasuci Allah dari apa yang mereka persekutukan.”
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part171_blok1701-1710.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part171_blok1701-1710.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1707)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part171_blok1701-1710.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part171_blok1701-1710.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1707)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -565,7 +565,7 @@ Telah tetap dalam dua kitab sahih dari Aisyah radhiyallahu ‘anha, bahwa ia ber
 
 Akhir Tafsir Surah Ath-Thur [dan Allah lebih mengetahui].
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part171_blok1701-1710.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part171_blok1701-1710.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1708)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part171_blok1701-1710.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part171_blok1701-1710.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1708)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 

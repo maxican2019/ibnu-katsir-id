@@ -1,7 +1,7 @@
 # Surat 64. At-Taghabun (التغابن)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1785 · QS 64:1-4
@@ -62,7 +62,7 @@ Kemudian Dia berfirman: “Dia menciptakan langit dan bumi dengan kebenaran,” 
 
 Kemudian Allah Ta'ala memberitakan bahwa ilmu-Nya meliputi seluruh perkara yang ada di langit, di bumi, dan di dalam diri manusia. Dia berfirman: “Dia mengetahui apa yang ada di langit dan di bumi, mengetahui apa yang kalian rahasiakan dan apa yang kalian nyatakan. Allah Maha Mengetahui segala isi hati.”
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part179_blok1781-1790.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part179_blok1781-1790.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1785)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part179_blok1781-1790.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part179_blok1781-1790.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1785)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -78,7 +78,7 @@ _Terjemahan: manual, status done; tinjauan: machine._
 
 Allah Ta'ala memberitakan tentang umat-umat terdahulu dan azab serta hukuman yang menimpa mereka karena menyelisihi para rasul dan mendustakan kebenaran. Dia berfirman: “Belumkah sampai kepada kalian berita orang-orang kafir dahulu?” Maksudnya, ceritakanlah kepada mereka apa yang terjadi pada kaum tersebut. “Mereka telah merasakan akibat buruk dari perbuatan mereka,” yakni akibat buruk dari pendustaan dan perbuatan mereka yang keji. Itulah hukuman dan kehinaan yang menimpa mereka di dunia. “Dan bagi mereka azab yang pedih,” yakni di negeri akhirat, sebagai tambahan atas azab dunia tersebut. Kemudian Allah menjelaskan sebabnya dengan berfirman: “Yang demikian itu karena dahulu para rasul mereka datang kepada mereka dengan membawa bukti-bukti yang nyata,” yakni hujah, dalil, dan bukti yang kuat. “Lalu mereka berkata, ‘Apakah manusia yang akan memberi petunjuk kepada kami?’” Maksudnya, mereka menganggap mustahil jika risalah berada pada manusia dan jika petunjuk datang kepada mereka melalui manusia seperti diri mereka sendiri. “Maka mereka kafir dan berpaling,” yakni mendustakan kebenaran dan enggan mengamalkannya. “Allah tidak membutuhkan mereka,” yakni tidak membutuhkan mereka. “Dan Allah Mahakaya lagi Maha Terpuji.”
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part179_blok1781-1790.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part179_blok1781-1790.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1786)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part179_blok1781-1790.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part179_blok1781-1790.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1786)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -126,7 +126,7 @@ Muqatil bin Hayyan berkata: Tidak ada kerugian yang lebih besar daripada ketika 
 
 Aku katakan: Hal itu telah ditafsirkan melalui firman Allah Ta'ala: “Siapa yang beriman kepada Allah dan mengerjakan amal saleh, niscaya Allah menghapus kesalahan-kesalahannya dan memasukkannya ke dalam surga-surga yang di bawahnya mengalir sungai-sungai. Mereka kekal di dalamnya selama-lamanya. Itulah kemenangan yang agung. Adapun orang-orang yang kafir dan mendustakan ayat-ayat Kami, mereka itulah penghuni neraka. Mereka kekal di dalamnya. Itulah seburuk-buruk tempat kembali.” Penafsiran ayat-ayat yang semisal ini telah dikemukakan lebih dari satu kali. [[Dalam naskah M: “ayat seperti ini”; dalam naskah A: “yang demikian itu”.]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part179_blok1781-1790.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part179_blok1781-1790.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1787)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part179_blok1781-1790.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part179_blok1781-1790.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1787)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -182,7 +182,7 @@ Az-Zuhri berkata: “Risalah berasal dari Allah, kewajiban Rasul adalah menyampa
 
 Kemudian Allah Ta'ala memberitakan bahwa Dia Maha Esa dan tempat bergantung segala sesuatu, tidak ada tuhan selain Dia. Dia berfirman: “Allah, tidak ada tuhan selain Dia. Karena itu, hendaklah orang-orang mukmin bertawakal kepada Allah.” Bagian pertama merupakan pemberitaan tentang tauhid, tetapi maknanya mengandung perintah, yakni: Esakanlah Dia dalam ketuhanan, murnikanlah ibadah hanya untuk-Nya, dan bertawakallah kepada-Nya. Sebagaimana firman Allah Ta'ala: “(Dialah) Tuhan timur dan barat. Tidak ada tuhan selain Dia, maka jadikanlah Dia sebagai tempat bersandar.” [Al-Muzzammil: 9].
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part179_blok1781-1790.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part179_blok1781-1790.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1788)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part179_blok1781-1790.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part179_blok1781-1790.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1788)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -302,7 +302,7 @@ Firman-Nya: “Jika kalian meminjamkan kepada Allah pinjaman yang baik, niscaya 
 
 “Maha Mengetahui yang gaib dan yang nyata, Mahaperkasa lagi Mahabijaksana.” Penafsirannya telah dikemukakan lebih dari satu kali.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part179_blok1781-1790.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part179_blok1781-1790.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1789)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part179_blok1781-1790.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part179_blok1781-1790.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1789)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 

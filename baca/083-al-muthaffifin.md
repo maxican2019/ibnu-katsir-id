@@ -1,7 +1,7 @@
 # Surat 83. Al-Muthaffifin (المطففين)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1864 · QS 83:1-6
@@ -118,7 +118,7 @@ Dan dalam Sunan Abu Dawud, An-Nasa'i, dan Ibnu Majah, dari hadits Zaid bin Al-Hu
 
 Shalih, dari Azhar bin Sa'id Al-Hawari, dari 'Ashim bin Humaid, dari 'Aisyah: bahwa Rasulullah ﷺ memulai qiyamullail dengan: bertakbir sepuluh kali, bertahmid sepuluh kali, bertasbih sepuluh kali, beristighfar sepuluh kali, dan mengucapkan: "Ya Allah, ampunilah aku, tunjukilah aku, berilah aku rezeki, dan berilah aku kesehatan." Dan beliau berlindung dari sempitnya tempat berdiri pada hari kiamat [[Sunan Abu Dawud nomor (766), Sunan An-Nasa'i (3/208), dan Sunan Ibnu Majah nomor (1356).]] .
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part187_blok1861-1870.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part187_blok1861-1870.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1864)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part187_blok1861-1870.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part187_blok1861-1870.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1864)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -214,7 +214,7 @@ Ibnu Jarir [Muhammad bin 'Ammar Ar-Razi] [[tambahan dari (naskah) mim, alif.]] b
 
 Firman-Nya: ﴿Kemudian, sesungguhnya mereka benar-benar masuk neraka﴾ yaitu: Kemudian mereka, di samping terhalang dari melihat Ar-Rahman ini, termasuk penghuni neraka, ﴿Kemudian dikatakan (kepada mereka), "Inilah azab yang dahulu selalu kamu dustakan."﴾ yaitu: dikatakan kepada mereka hal itu sebagai celaan, cercaan, penghinaan, dan perendahan.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part187_blok1861-1870.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part187_blok1861-1870.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1865)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part187_blok1861-1870.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part187_blok1861-1870.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1865)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -314,7 +314,7 @@ Dan firman-Nya: ﴿Dan untuk yang demikian itu hendaknya orang berlomba-lomba﴾
 
 Dan firman-Nya: ﴿Dan campuran khamar murni itu adalah dari Tasnim﴾ yaitu: Dan campuran Ar-Rahiq yang telah disifatkan ini berasal dari Tasnim, yaitu: dari minuman yang dinamakan Tasnim, dan itu adalah minuman penghuni surga yang paling mulia dan paling tinggi. Dikatakan oleh Abu Shalih dan Adh-Dhahhak; karena itu Dia berfirman: ﴿(yaitu) mata air yang diminum oleh orang-orang yang didekatkan kepada Allah﴾ yaitu: Orang-orang yang didekatkan (Al-Muqarrabun) meminumnya murni, dan dicampurkan bagi Ashhabul Yamin (golongan kanan) dengan campuran. Dikatakan oleh Ibnu Mas'ud, Ibnu 'Abbas, Masruq, Qatadah, dan selain mereka.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part187_blok1861-1870.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part187_blok1861-1870.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1866)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part187_blok1861-1870.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part187_blok1861-1870.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1866)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -346,7 +346,7 @@ Dan firman-Nya: ﴿Sungguh, orang-orang kafir itu telah diberi balasan terhadap 
 
 Akhir [tafsir surah] [[tambahan dari (naskah) alif.]] "Al-Muthaffifin".
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part187_blok1861-1870.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part187_blok1861-1870.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1867)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part187_blok1861-1870.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part187_blok1861-1870.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1867)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 

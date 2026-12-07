@@ -1,7 +1,7 @@
 # Surat 72. Al-Jinn (الجن)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1826 · QS 72:1-7
@@ -110,7 +110,7 @@ Bisa jadi serigala yang mengambil anak kambing—anak domba—itu adalah jin yan
 
 Firman-Nya: ﴿Dan sesungguhnya mereka (manusia) mengira sebagaimana kalian mengira bahwa Allah tidak akan membangkitkan seorang pun﴾ maksudnya, mereka mengira bahwa setelah masa yang panjang ini Allah tidak akan mengutus seorang rasul lagi. Demikian pendapat Al-Kalbi dan Ibnu Jarir.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part183_blok1821-1830.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part183_blok1821-1830.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1826)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part183_blok1821-1830.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part183_blok1821-1830.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1826)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -132,7 +132,7 @@ Tidak diragukan bahwa ketika peristiwa ini terjadi—yakni banyaknya panah api d
 
 Pada malam itu setan-setan juga merasa ketakutan. Mereka mendatangi Iblis dan menceritakan apa yang terjadi pada mereka. Iblis berkata, “Datangkanlah kepadaku segenggam tanah dari setiap wilayah agar aku dapat menciumnya.” Mereka pun membawakannya tanah. Iblis menciumnya, lalu berkata, “Nabi kalian berada di Mekah.” Ia kemudian mengutus tujuh jin dari Nasibin. Mereka tiba di Mekah dan mendapati Rasulullah ﷺ sedang berdiri salat di Masjidil Haram sambil membaca Al-Qur'an. Mereka mendekatinya karena sangat ingin mendengarkan Al-Qur'an, hingga dada mereka hampir menyentuh beliau. Kemudian mereka masuk Islam. Allah Ta'ala menyampaikan perkara mereka kepada Nabi-Nya ﷺ. Kami telah menguraikan bagian ini secara lengkap pada permulaan bab kenabian dalam Kitab Sirah yang panjang. Allah lebih mengetahui. Segala puji dan karunia adalah milik Allah.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part183_blok1821-1830.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part183_blok1821-1830.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1827)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part183_blok1821-1830.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part183_blok1821-1830.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1827)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -246,7 +246,7 @@ Ibnu Abbas, Mujahid, Ikrimah, Qatadah, dan Ibnu Zaid berkata mengenai firman-Nya
 
 Diriwayatkan dari Ibnu Abbas: Azab itu adalah sebuah gunung di neraka Jahanam. Dari Sa'id bin Jubair: Sebuah sumur di dalamnya.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part183_blok1821-1830.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part183_blok1821-1830.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1828)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part183_blok1821-1830.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part183_blok1821-1830.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1828)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -350,7 +350,7 @@ Firman-Nya: ﴿Dan barang siapa mendurhakai Allah dan Rasul-Nya, maka sesungguhn
 
 Firman-Nya: ﴿Sehingga ketika mereka melihat apa yang diancamkan kepada mereka, mereka akan mengetahui siapakah yang lebih lemah penolongnya dan lebih sedikit jumlahnya.﴾ Maksudnya, ketika orang-orang musyrik dari kalangan jin dan manusia melihat pada hari kiamat apa yang diancamkan kepada mereka, saat itu mereka akan mengetahui siapa yang lebih lemah penolongnya dan lebih sedikit jumlahnya: mereka atau orang-orang beriman yang mengesakan Allah Yang Maha Perkasa lagi Mahaagung. Maksudnya, orang-orang musyrik sama sekali tidak memiliki penolong, dan jumlah mereka lebih sedikit dibandingkan pasukan Allah Yang Maha Perkasa lagi Mahaagung.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part183_blok1821-1830.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part183_blok1821-1830.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1829)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part183_blok1821-1830.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part183_blok1821-1830.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1829)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -430,7 +430,7 @@ Al-Baghawi berkata: Ya'qub membaca lafaz tersebut dengan bentuk pasif, yakni “
 
 Ada kemungkinan pula bahwa kata ganti itu kembali kepada Allah Yang Maha Perkasa lagi Mahaagung. Ini adalah pendapat yang disebutkan oleh Ibnu Al-Jauzi dalam Zad Al-Masir [[Zad Al-Masir (8/386).]]. Maknanya: Allah menjaga para rasul-Nya dengan para malaikat agar mereka dapat menunaikan risalah-Nya, dan menjaga wahyu yang telah dijelaskan kepada mereka, sehingga Dia mengetahui bahwa mereka telah menyampaikan risalah-risalah Tuhan mereka. Hal ini serupa dengan firman-Nya: ﴿Kami tidak menjadikan kiblat yang dahulu engkau menghadap kepadanya melainkan agar Kami mengetahui siapa yang mengikuti Rasul dan siapa yang berbalik ke belakang.﴾ [Al-Baqarah: 143]. Juga seperti firman-Nya: ﴿Dan sungguh Allah benar-benar mengetahui orang-orang yang beriman dan sungguh mengetahui orang-orang munafik.﴾ [Al-Ankabut: 11], serta ayat-ayat lain yang semisal. Hal ini dengan tetap meyakini bahwa Allah Ta'ala pasti telah mengetahui segala sesuatu sebelum terjadinya. Karena itu setelahnya Dia berfirman: ﴿Dia meliputi apa yang ada pada mereka dan menghitung segala sesuatu satu demi satu.﴾
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part183_blok1821-1830.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part183_blok1821-1830.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1830)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part183_blok1821-1830.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part183_blok1821-1830.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1830)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 

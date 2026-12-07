@@ -1,7 +1,7 @@
 # Surat 88. Al-Ghasyiyah (الغاشية)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1876 · QS 88:1-7
@@ -114,7 +114,7 @@ Sa'id berkata, dari Qatadah: ﴿Tidak ada makanan bagi mereka selain dari dhari'
 
 Firman-Nya: ﴿Yang tidak menggemukkan dan tidak pula menghilangkan lapar﴾ yakni: tidak diperoleh tujuan dengannya, dan tidak tertolak dengannya sesuatu yang ditakuti.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part188_blok1871-1880.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part188_blok1871-1880.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1876)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part188_blok1871-1880.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part188_blok1871-1880.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1876)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -174,7 +174,7 @@ Kami sebutkan di sini hadits yang diriwayatkan Abu Bakr bin Abi Dawud: Telah men
 
 Diriwayatkan pula oleh Ibnu Majah dari Al-'Abbas bin 'Utsman Ad-Dimasyqi, dari Al-Walid bin Muslim [[Dalam A: "سلمة" (Salamah).]], dari Muhammad bin Muhajir, dengan itu [[Al-Ba'ts karya Ibnu Abi Dawud no. (71) dan Sunan Ibnu Majah no. (4332). Al-Bushiri dalam Az-Zawa'id (3/325) berkata: "Sanad ini dipermasalahkan, Adh-Dhahhak Al-Mu'afiri disebutkan oleh Ibnu Hibban dalam Ats-Tsiqat, dan Adz-Dzahabi berkata dalam Thabaqat At-Tahdzib: majhul. Dan Sulaiman bin Musa diperselisihkan, sedangkan perawi sanad lainnya tsiqah."]].
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part188_blok1871-1880.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part188_blok1871-1880.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1877)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part188_blok1871-1880.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part188_blok1871-1880.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1877)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -266,7 +266,7 @@ Firman-Nya: ﴿Sesungguhnya kepada Kamilah mereka kembali﴾ yakni: tempat kemba
 
 Akhir tafsir Surah "Al-Ghasyiyah" dan bagi Allah segala puji dan karunia.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part188_blok1871-1880.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part188_blok1871-1880.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1878)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part188_blok1871-1880.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part188_blok1871-1880.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1878)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 

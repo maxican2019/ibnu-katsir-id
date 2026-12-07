@@ -1,7 +1,7 @@
 # Surat 57. Al-Hadid (الحديد)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1742 · QS 57:1-3
@@ -130,7 +130,7 @@ Ibnu Jarir berkata ketika menafsirkan firman Allah Ta'ala: ﴿وَمِنَ ال�
 
 Riwayat ini sangat ganjil. Bisa jadi hadis yang pertama berstatus mauquf pada Qatadah, sebagaimana riwayat perkataannya yang disebutkan di sini. Allah lebih mengetahui.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part175_blok1741-1750.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part175_blok1741-1750.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1742)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part175_blok1741-1750.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part175_blok1741-1750.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1742)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -210,7 +210,7 @@ Firman-Nya: ﴿لَهُ مُلْكُ السَّمَاوَاتِ وَالْأَر
 
 Firman-Nya: ﴿يُولِجُ اللَّيْلَ فِي النَّهَارِ وَيُولِجُ النَّهَارَ فِي اللَّيْلِ﴾ (Dia memasukkan malam ke dalam siang dan memasukkan siang ke dalam malam), yakni Dialah yang mengatur makhluk. Dia membolak-balikkan malam dan siang serta menentukan kadar keduanya menurut hikmah-Nya sesuai kehendak-Nya. Terkadang Dia memanjangkan malam dan memendekkan siang; terkadang sebaliknya; dan terkadang Dia menjadikan keduanya seimbang. Adakalanya musim berlangsung berupa dingin, kemudian semi, kemudian panas, lalu gugur. Semua itu terjadi berdasarkan hikmah dan ketetapan-Nya terhadap apa yang Dia kehendaki bagi makhluk-Nya. ﴿وَهُوَ عَلِيمٌ بِذَاتِ الصُّدُورِ﴾ (Dan Dia Maha Mengetahui segala isi hati), yakni Dia mengetahui rahasia-rahasia, betapapun halus dan tersembunyinya.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part175_blok1741-1750.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part175_blok1741-1750.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1743)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part175_blok1741-1750.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part175_blok1741-1750.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1743)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -350,7 +350,7 @@ Firman-Nya: ﴿مَنْ ذَا الَّذِي يُقْرِضُ اللَّهَ ق
 
 Ibnu Abi Hatim berkata: Telah menceritakan kepada kami Al-Hasan bin Arafah, telah menceritakan kepada kami Khalaf bin Khalifah, dari Humaid Al-A'raj, dari Abdullah bin Al-Harits, dari Abdullah bin Mas'ud, ia berkata: Ketika turun ayat ini: ﴿مَنْ ذَا الَّذِي يُقْرِضُ اللَّهَ قَرْضًا حَسَنًا فَيُضَاعِفَهُ لَهُ﴾, Abu Ad-Dahdah Al-Anshari berkata: “Wahai Rasulullah, apakah Allah benar-benar meminta pinjaman dari kami?” Beliau menjawab: “Benar, wahai Abu Ad-Dahdah.” Ia berkata: “Ulurkan tanganmu kepadaku, wahai Rasulullah.” Beliau pun mengulurkan tangannya. Abu Ad-Dahdah berkata: “Sesungguhnya aku telah meminjamkan kebun kurmaku kepada Tuhanku.” Ia memiliki sebuah kebun yang berisi enam ratus pohon kurma; Ummu Ad-Dahdah dan keluarganya tinggal di sana. Abu Ad-Dahdah pun datang dan memanggil istrinya: “Wahai Ummu Ad-Dahdah!” Istrinya menjawab: “Aku datang memenuhi panggilanmu.” Abu Ad-Dahdah berkata: “Keluarlah, sebab aku telah meminjamkannya kepada Tuhanku Yang Maha Perkasa lagi Mahaagung.” Dalam salah satu riwayat disebutkan bahwa istrinya berkata kepadanya: “Semoga perniagaanmu beruntung, wahai Abu Ad-Dahdah.” Kemudian ia memindahkan barang-barang dan anak-anaknya dari kebun itu. Rasulullah ﷺ bersabda: “Betapa banyak tandan kurma yang lebat di surga untuk Abu Ad-Dahdah.” Dalam redaksi lain: “Betapa banyak pohon kurma yang menjuntai, dengan akar-akarnya berupa mutiara dan yaqut, untuk Abu Ad-Dahdah di surga.” [[Abu Ya'la meriwayatkannya dalam Musnad-nya (8/404), dari Muhraz bin Aun, dari Khalaf bin Khalifah. Al-Hafizh Ibnu Hajar menilainya lemah dalam Al-Mathalib Al-Aliyah no. 4080, sebagaimana disebutkan oleh peneliti yang mulia, Husain Asad.]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part175_blok1741-1750.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part175_blok1741-1750.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1744)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part175_blok1741-1750.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part175_blok1741-1750.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1744)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -480,7 +480,7 @@ Firman-Nya: ﴿مَأْوَاكُمُ النَّارُ﴾ (Tempat kembali kalian
 
 Firman-Nya: ﴿هِيَ مَوْلَاكُمْ﴾ (Neraka itu adalah tempat yang layak bagi kalian), yakni neraka lebih pantas bagi kalian daripada tempat tinggal mana pun, karena kekufuran dan keraguan kalian. Itulah seburuk-buruk tempat kembali.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part175_blok1741-1750.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part175_blok1741-1750.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1745)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part175_blok1741-1750.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part175_blok1741-1750.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1745)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -548,7 +548,7 @@ Abu Ja'far ath-Thabari berkata: Telah menceritakan kepada kami Ibnu [[Dalam nask
 
 Firman-Nya: ﴿اعْلَمُوا أَنَّ اللَّهَ يُحْيِي الْأَرْضَ بَعْدَ مَوْتِهَا قَدْ بَيَّنَّا لَكُمُ الْآيَاتِ لَعَلَّكُمْ تَعْقِلُونَ﴾ (Ketahuilah bahwa Allah menghidupkan bumi setelah matinya. Sungguh, telah Kami jelaskan tanda-tanda kekuasaan Kami kepada kalian agar kalian mengerti), di dalamnya terdapat isyarat bahwa Allah Ta'ala melembutkan hati setelah kekerasannya, memberi petunjuk kepada orang-orang yang kebingungan setelah kesesatan mereka, dan melapangkan kesulitan setelah beratnya. Sebagaimana Dia menghidupkan bumi yang mati, tandus, dan kering dengan hujan yang lebat [[Tambahan dari naskah A.]], demikian pula Dia memberi petunjuk kepada hati yang keras melalui bukti-bukti Al-Qur'an dan dalil-dalil, serta memasukkan cahaya ke dalamnya setelah sebelumnya tertutup sehingga tidak ada yang dapat mencapainya. Mahasuci Allah, Zat yang memberi petunjuk kepada siapa yang Dia kehendaki setelah kesesatan, dan menyesatkan siapa yang Dia kehendaki setelah kesempurnaan. Dia Maha Melaksanakan apa yang Dia kehendaki. Dialah Hakim Yang Mahaadil dalam seluruh perbuatan, Yang Mahalembut, Maha Mengetahui, Mahabesar, dan Mahatinggi.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part175_blok1741-1750.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part175_blok1741-1750.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1746)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part175_blok1741-1750.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part175_blok1741-1750.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1746)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -628,7 +628,7 @@ Demikian pula yang diriwayatkan oleh Ali bin al-Madini, dari Abu Dawud ath-Thaya
 
 Firman-Nya: ﴿وَالَّذِينَ كَفَرُوا وَكَذَّبُوا بِآيَاتِنَا أُولَئِكَ أَصْحَابُ الْجَحِيمِ﴾ (Adapun orang-orang yang kufur dan mendustakan ayat-ayat Kami, mereka itulah penghuni neraka Jahim). Setelah menyebutkan orang-orang yang berbahagia dan kesudahan mereka, Allah menyusulkan penyebutan orang-orang yang celaka serta menjelaskan keadaan mereka.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part175_blok1741-1750.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part175_blok1741-1750.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1747)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part175_blok1741-1750.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part175_blok1741-1750.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1747)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -684,7 +684,7 @@ Al-Bukhari meriwayatkannya secara tersendiri dalam Kitab ar-Riqaq, melalui hadis
 
 Dalam hadis ini terdapat dalil bahwa kebaikan dan keburukan dekat dengan manusia. Karena perkara itu demikian, Allah mendorong manusia agar segera melakukan berbagai kebaikan, berupa pelaksanaan ketaatan dan meninggalkan hal-hal yang diharamkan, yang menghapus dosa dan kesalahan serta menghasilkan pahala dan derajat baginya. Oleh karena itu, Allah Ta'ala berfirman: ﴿سَابِقُوا إِلَى مَغْفِرَةٍ مِنْ رَبِّكُمْ وَجَنَّةٍ عَرْضُهَا كَعَرْضِ السَّمَاءِ وَالْأَرْضِ﴾ (Berlomba-lombalah menuju ampunan dari Tuhan kalian dan surga yang luasnya seperti luas langit dan bumi). Yang dimaksud adalah jenis langit dan bumi, sebagaimana firman-Nya pada ayat lainnya: ﴿وَسَارِعُوا إِلَى مَغْفِرَةٍ مِنْ رَبِّكُمْ وَجَنَّةٍ عَرْضُهَا السَّمَاوَاتُ وَالْأَرْضُ أُعِدَّتْ لِلْمُتَّقِينَ﴾ [آل عمران: ١٣٣]. Di sini Allah berfirman: ﴿أُعِدَّتْ لِلَّذِينَ آمَنُوا بِاللَّهِ وَرُسُلِهِ ذَلِكَ فَضْلُ اللَّهِ يُؤْتِيهِ مَنْ يَشَاءُ وَاللَّهُ ذُو الْفَضْلِ الْعَظِيمِ﴾ (Disediakan bagi orang-orang yang beriman kepada Allah dan rasul-rasul-Nya. Itulah karunia Allah yang Dia berikan kepada siapa yang Dia kehendaki. Allah memiliki karunia yang agung). Maksudnya, segala sesuatu yang Allah persiapkan bagi mereka itu berasal dari karunia, anugerah, dan kebaikan-Nya kepada mereka. Sebagaimana telah kami kemukakan dalam hadis sahih, bahwa orang-orang fakir dari kalangan Muhajirin berkata, “Wahai Rasulullah, orang-orang kaya telah mendapatkan derajat yang tinggi dan kenikmatan yang kekal.” Beliau bertanya, “Apa sebabnya?” Mereka menjawab, “Mereka salat sebagaimana kami salat dan berpuasa sebagaimana kami berpuasa. Mereka bersedekah, sedangkan kami tidak dapat bersedekah, dan mereka memerdekakan budak, sedangkan kami tidak dapat memerdekakan budak.” Beliau bersabda, “Maukah aku tunjukkan kepada kalian suatu amalan yang apabila kalian lakukan, kalian akan mendahului orang-orang setelah kalian, dan tidak ada seorang pun yang lebih utama daripada kalian kecuali orang yang melakukan seperti yang kalian lakukan? Kalian bertasbih, bertakbir, dan bertahmid sebanyak tiga puluh tiga kali setiap selesai salat.” Ia berkata: Mereka pun pulang, lalu berkata, “Saudara-saudara kita yang berharta telah mendengar apa yang kita lakukan, lalu mereka melakukan hal yang sama.” Rasulullah ﷺ bersabda, “Itulah karunia Allah yang Dia berikan kepada siapa yang Dia kehendaki.” [[Shahih al-Bukhari nomor 843 dan Shahih Muslim nomor 595.]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part175_blok1741-1750.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part175_blok1741-1750.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1748)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part175_blok1741-1750.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part175_blok1741-1750.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1748)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -748,7 +748,7 @@ Ikrimah berkata: “Tidak ada seorang pun melainkan ia bergembira dan bersedih. 
 
 Kemudian Allah berfirman: ﴿الَّذِينَ يَبْخَلُونَ وَيَأْمُرُونَ النَّاسَ بِالْبُخْلِ﴾ (Yaitu orang-orang yang kikir dan menyuruh manusia berbuat kikir), yakni mereka melakukan kemungkaran dan mendorong manusia untuk melakukannya. ﴿وَمَنْ يَتَوَلَّ﴾ (Dan barang siapa berpaling), yakni berpaling dari perintah dan ketaatan kepada Allah, ﴿فَإِنَّ اللَّهَ هُوَ الْغَنِيُّ الْحَمِيدُ﴾ (maka sesungguhnya Allah, Dialah Yang Mahakaya lagi Maha Terpuji), sebagaimana yang dikatakan Musa alaihis salam: ﴿إِنْ تَكْفُرُوا أَنْتُمْ وَمَنْ فِي الْأَرْضِ جَمِيعًا فَإِنَّ اللَّهَ لَغَنِيٌّ حَمِيدٌ﴾ [إبراهيم: ٨].
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part175_blok1741-1750.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part175_blok1741-1750.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1749)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part175_blok1741-1750.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part175_blok1741-1750.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1749)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -792,7 +792,7 @@ Alba' [[Dalam naskah A: "Aliya'".]] bin Ahmad meriwayatkan dari Ikrimah, bahwa I
 
 Firman-Nya: ﴿وَلِيَعْلَمَ اللَّهُ مَنْ يَنْصُرُهُ وَرُسُلَهُ بِالْغَيْبِ﴾ (Dan agar Allah mengetahui siapa yang menolong-Nya dan rasul-rasul-Nya meskipun mereka tidak melihat-Nya), yakni siapa yang berniat membawa senjata untuk menolong Allah dan rasul-rasul-Nya. ﴿إِنَّ اللَّهَ قَوِيٌّ عَزِيزٌ﴾ (Sesungguhnya Allah Mahakuat lagi Mahaperkasa), yakni Dia Mahakuat lagi Mahaperkasa. Dia menolong orang yang menolong agama-Nya tanpa membutuhkan manusia. Dia hanya mensyariatkan jihad untuk menguji sebagian kalian dengan sebagian yang lain.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part175_blok1741-1750.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part175_blok1741-1750.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1750)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part175_blok1741-1750.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part175_blok1741-1750.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1750)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -872,7 +872,7 @@ Al-Hafizh Abu Ya'la juga meriwayatkannya dari Abdullah bin Muhammad bin Asma', d
 
 Imam Ahmad berkata: Husain—yaitu Ibnu Muhammad—telah menceritakan kepada kami, Ibnu 'Ayyasy—yakni Isma'il—telah menceritakan kepada kami, dari al-Hajjaj bin Marwan [[Dalam naskah M: “Harun”.]] al-Kala'i dan 'Uqail bin Mudrik as-Sulami, dari Abu Sa'id al-Khudri radhiyallahu 'anhu, bahwa seorang laki-laki datang kepadanya lalu berkata, “Berilah aku wasiat.” Abu Sa'id menjawab, “Engkau menanyakan kepadaku sesuatu yang pernah ditanyakan kepada Rasulullah ﷺ sebelum engkau. Aku berwasiat kepadamu agar bertakwa kepada Allah, karena takwa adalah pangkal segala sesuatu. Hendaklah engkau berjihad, sebab jihad adalah kerahiban Islam. Hendaklah engkau senantiasa mengingat Allah dan membaca Al-Qur'an, karena Al-Qur'an adalah ruhmu di langit dan sebutan bagimu di bumi.” Hanya Imam Ahmad yang meriwayatkannya. [[Musnad (3/82). Al-Haitsami berkata dalam al-Majma' (4/215): “Para perawi dalam sanad Ahmad adalah tsiqah.”]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part176_blok1751-1760.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part176_blok1751-1760.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1751)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part176_blok1751-1760.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part176_blok1751-1760.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1751)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -928,7 +928,7 @@ Karena itu, Allah Ta'ala berfirman: ﴿Agar Ahli Kitab mengetahui bahwa mereka t
 
 Ibnu Jarir berkata: Makna ﴿agar tidak mengetahui﴾ adalah “agar mengetahui”. Diriwayatkan dari Ibnu Mas'ud bahwa ia membacanya, “agar mengetahui”. Demikian pula Hattan [[Dalam naskah M: “Haththab”.]] bin Abdullah dan Sa'id bin Jubair. Ibnu Jarir berkata: Orang-orang Arab menjadikan kata “tidak” sebagai tambahan dalam setiap kalimat yang pada bagian awal atau akhirnya terdapat penyangkalan yang tidak dinyatakan secara tegas. Contohnya terdapat pada firman Allah: ﴿Apakah yang menghalangimu untuk tidak bersujud?﴾ [al-A'raf: 12], ﴿Dan apakah yang membuat kalian mengetahui bahwa apabila ayat itu datang, mereka tidak akan beriman?﴾ [al-An'am: 109], dan ﴿Tidak mungkin bagi penduduk suatu negeri yang telah Kami binasakan bahwa mereka tidak akan kembali﴾ [al-Anbiya: 95].
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part176_blok1751-1760.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part176_blok1751-1760.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1752)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part176_blok1751-1760.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part176_blok1751-1760.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1752)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 

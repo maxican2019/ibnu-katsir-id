@@ -1,7 +1,7 @@
 # Surat 75. Al-Qiyamah (القيامة)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1838 · QS 75:1-15
@@ -171,7 +171,7 @@ Pendapat yang benar ialah pendapat Mujahid dan para pengikutnya. Hal ini seperti
 
 Al-Aufi meriwayatkan dari Ibnu Abbas mengenai ﴿meskipun ia mengemukakan alasan-alasannya﴾: Maksudnya ialah mengajukan alasan. Tidakkah engkau mendengar firman-Nya: ﴿Alasan mereka tidak berguna bagi orang-orang zalim.﴾ [Ghafir: 52]. Dan firman-Nya: ﴿Pada hari itu mereka menyerahkan diri kepada Allah.﴾ [An-Nahl: 87], serta ﴿Lalu mereka menyerahkan diri seraya berkata, “Kami tidak pernah mengerjakan suatu kejahatan pun.”﴾ [An-Nahl: 28], juga perkataan mereka: ﴿Demi Allah, Rabb kami, kami tidak pernah mempersekutukan-Nya.﴾
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part184_blok1831-1840.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part184_blok1831-1840.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1838)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part184_blok1831-1840.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part184_blok1831-1840.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1838)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -263,7 +263,7 @@ Firman-Nya: ﴿Wajah-wajah pada hari itu muram.﴾ Inilah wajah-wajah orang-oran
 
 Keadaan ini serupa dengan firman-Nya: ﴿Pada hari itu ada wajah-wajah yang putih berseri dan ada pula wajah-wajah yang hitam muram.﴾ [Ali Imran: 106]. Demikian pula firman-Nya: ﴿Banyak wajah pada hari itu berseri-seri, tertawa dan bergembira ria, dan banyak pula wajah pada hari itu tertutup debu, serta ditutupi kegelapan. Mereka itulah orang-orang kafir lagi durhaka.﴾ [Abasa: 38–42]. Juga firman-Nya: ﴿Banyak wajah pada hari itu tertunduk hina, bekerja keras lagi kepayahan, mereka memasuki api yang sangat panas,﴾ hingga firman-Nya, ﴿Banyak wajah pada hari itu berseri-seri, merasa puas karena usahanya, berada dalam surga yang tinggi.﴾ [Al-Ghasyiyah: 2–10]. Dan ayat-ayat serta rangkaian keterangan lain yang serupa.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part184_blok1831-1840.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part184_blok1831-1840.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1839)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part184_blok1831-1840.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part184_blok1831-1840.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1839)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -395,7 +395,7 @@ Ibnu Abi Hatim berkata: Ahmad bin Sinan Al-Wasithi telah menceritakan kepada kam
 
 Akhir Tafsir Surah Al-Qiyamah. Segala puji dan karunia hanya milik Allah.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part184_blok1831-1840.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part184_blok1831-1840.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1840)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part184_blok1831-1840.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part184_blok1831-1840.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1840)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 

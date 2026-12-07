@@ -1,7 +1,7 @@
 # Surat 46. Al-Ahqaf (الأحقاف)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1650 · QS 46:1-6
@@ -78,7 +78,7 @@ Firman-Nya: ﴿Dan siapakah yang lebih sesat daripada orang yang menyembah semba
 
 Firman-Nya: ﴿Dan apabila manusia dikumpulkan (pada hari kiamat), sembahan-sembahan itu menjadi musuh mereka dan mengingkari pemujaan mereka﴾, seperti firman-Nya Ta'ala: ﴿Dan mereka telah mengambil sembahan-sembahan selain Allah agar sembahan-sembahan itu menjadi pelindung bagi mereka. Sekali-kali tidak! Kelak mereka (sembahan-sembahan itu) akan mengingkari penyembahan (pengikut-pengikutnya) terhadapnya, dan mereka (sembahan-sembahan itu) akan menjadi musuh bagi mereka﴾ [Maryam: 81, 82] yakni: mereka akan mengkhianati mereka [[Dalam A: "akan mendapati mereka".]] pada saat mereka paling membutuhkan mereka. Dan Al-Khalil berkata: ﴿Sesungguhnya berhala-berhala yang kamu ambil selain Allah adalah untuk menciptakan perasaan kasih sayang di antara kamu dalam kehidupan dunia ini kemudian di hari kiamat sebagian kamu mengingkari sebagian (yang lain) dan sebagian kamu melaknati sebagian (yang lain), dan tempat kembalimu ialah neraka, dan sekali-kali tidak ada bagimu para penolong﴾ [Al-'Ankabut: 25].
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part165_blok1641-1650.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part165_blok1641-1650.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1650)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part165_blok1641-1650.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part165_blok1641-1650.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1650)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -156,7 +156,7 @@ Hadis ini diriwayatkan secara tunggal oleh Al-Bukhari, tidak oleh Muslim. Dalam 
 
 Firman-Nya, "Aku hanya mengikuti apa yang diwahyukan kepadaku," maksudnya, aku hanya mengikuti wahyu yang diturunkan Allah kepadaku. "Dan aku tidak lain hanyalah seorang pemberi peringatan yang jelas," yakni, peringatanku nyata dan jelas, serta urusanku tampak bagi setiap orang yang memiliki pemahaman dan akal.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part166_blok1651-1660.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part166_blok1651-1660.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1651)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part166_blok1651-1660.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part166_blok1651-1660.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1651)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -238,7 +238,7 @@ Firman-Nya, "Sesungguhnya orang-orang yang berkata, 'Tuhan kami adalah Allah,' k
 
 Firman-Nya, "Maka tidak ada rasa takut pada mereka," yakni, terhadap apa yang akan mereka hadapi kelak, "dan mereka tidak pula bersedih hati," atas apa yang mereka tinggalkan. "Mereka itulah penghuni surga; mereka kekal di dalamnya sebagai balasan atas apa yang telah mereka kerjakan." Maksudnya, amal perbuatan merupakan sebab diperolehnya rahmat bagi mereka dan tercurahnya rahmat itu kepada mereka.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part166_blok1651-1660.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part166_blok1651-1660.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1652)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part166_blok1651-1660.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part166_blok1651-1660.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1652)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -334,7 +334,7 @@ Ibnu Abu Hatim juga meriwayatkannya dari ayahnya, dari Muhammad bin Abdul A'la A
 
 Ibnu Abu Hatim berkata: Ayahku telah menceritakan kepada kami, telah menceritakan kepada kami Sulaiman bin Ma'bad, telah menceritakan kepada kami Amr bin Ashim Al-Kalla'i, telah menceritakan kepada kami Abu Awanah, dari Abu Bisyr Ja'far bin Abu Wahsyiyah—dalam naskah A tertulis "Basyir"—dari Yusuf bin Sa'd—dalam naskah T tertulis "Ibnu Abu Hatim meriwayatkan dengan sanadnya"—, dari Muhammad bin Hatib. Ia berkata, "Ia tinggal di rumahku ketika Ali berhasil mengalahkan penduduk Bashrah. Suatu hari ia berkata kepadaku, 'Aku pernah menyaksikan Amirul Mukminin Ali, sementara di sisinya terdapat Ammar, Sha'sha'ah, Al-Asytar, dan Muhammad bin Abu Bakar. Mereka membicarakan Utsman dan menyebutkan hal-hal buruk tentangnya. Ali رضي الله عنه duduk di atas dipan dengan sebatang tongkat di tangannya. Salah seorang dari mereka berkata, "Di antara kalian ada orang yang dapat memutuskan perkara ini." Mereka pun bertanya kepadanya. Ali berkata, "Utsman termasuk orang-orang yang disebutkan Allah dalam firman-Nya: Mereka itulah orang-orang yang Kami terima amal terbaik yang telah mereka kerjakan dan Kami ampuni kesalahan-kesalahan mereka, mereka termasuk para penghuni surga. Janji yang benar yang telah dijanjikan kepada mereka." Demi Allah, Utsman dan para sahabat Utsman termasuk golongan itu." Ia mengucapkannya tiga kali.'" Yusuf berkata, "Aku bertanya kepada Muhammad bin Hatib, 'Apakah benar demi Allah engkau mendengar hal ini dari Ali?' Ia menjawab, 'Benar, demi Allah, aku mendengar hal ini dari Ali رضي الله عنه.'"
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part166_blok1651-1660.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part166_blok1651-1660.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1653)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part166_blok1651-1660.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part166_blok1651-1660.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1653)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -430,7 +430,7 @@ Abu Mijlaz berkata, "Sungguh, beberapa orang akan memeriksa kembali kebaikan-keb
 
 Firman-Nya, "Maka pada hari ini kalian dibalas dengan azab yang menghinakan karena kalian dahulu menyombongkan diri di bumi tanpa alasan yang benar dan karena kalian dahulu berbuat fasik," mereka dibalas dengan sesuatu yang sejenis dengan amal perbuatan mereka. Sebagaimana mereka dahulu memanjakan diri, menyombongkan diri sehingga enggan mengikuti kebenaran, serta melakukan kefasikan dan kemaksiatan, Allah membalas mereka dengan azab yang menghinakan. Azab itu berupa kehinaan, kerendahan, rasa sakit yang menyakitkan, penyesalan yang berturut-turut, dan tempat-tempat di tingkatan neraka yang mengerikan. Semoga Allah melindungi kita dari semua itu.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part166_blok1651-1660.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part166_blok1651-1660.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1654)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part166_blok1651-1660.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part166_blok1651-1660.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1654)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -508,7 +508,7 @@ Kami telah menyebutkan kisah kebinasaan kaum 'Ad dalam Surah Al-A'raf dan Hud. P
 
 Ath-Thabarani berkata: Abdan bin Ahmad telah menceritakan kepada kami, Ismail bin Zakariya Al-Kufi telah menceritakan kepada kami, Abu Malik telah menceritakan kepada kami, dari Muslim Al-Mula'i, dari Mujahid dan Sa'id bin Jubair—dalam naskah T tertulis "Ath-Thabarani meriwayatkan dengan sanadnya"—, dari Ibnu Abbas. Ia berkata, Rasulullah ﷺ bersabda, "Angin yang dilepaskan terhadap kaum 'Ad pada awalnya tidak lebih dari sebesar tempat sebuah cincin. Kemudian angin itu dikirimkan kepada mereka, membawa penduduk daerah pedalaman ke daerah perkotaan. Ketika penduduk perkotaan melihatnya, mereka berkata, 'Ini adalah awan yang akan menurunkan hujan kepada kami, yang menuju lembah-lembah kami.' Padahal penduduk pedalaman berada di dalamnya. Penduduk pedalaman pun dilemparkan menimpa penduduk perkotaan hingga mereka semua binasa." Ia berkata, "Angin itu melampaui para penjaganya hingga keluar melalui celah-celah pintu." Dalam naskah T tertulis "rumah-rumah" sebagai pengganti "pintu-pintu". Rujukan: Al-Mu'jam Al-Kabir (12/42). Al-Haitsamî berkata dalam Al-Majma' (7/113), "Di dalam sanadnya terdapat Muslim Al-Mula'i, dan ia seorang yang lemah."
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part166_blok1651-1660.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part166_blok1651-1660.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1655)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part166_blok1651-1660.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part166_blok1651-1660.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1655)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -540,7 +540,7 @@ Firman-Nya, "Sungguh, Kami telah membinasakan negeri-negeri di sekitar kalian," 
 
 Firman-Nya, "Kami telah menjelaskan tanda-tanda (kekuasaan Kami) dengan berbagai cara," yakni, Kami telah menerangkan dan memperjelasnya, "agar mereka kembali (kepada kebenaran). Maka mengapa tuhan-tuhan yang mereka jadikan sebagai sesembahan selain Allah untuk mendekatkan diri (kepada-Nya) tidak menolong mereka?" Maksudnya, mengapa tuhan-tuhan itu tidak menolong mereka ketika mereka sangat membutuhkannya? "Bahkan tuhan-tuhan itu telah lenyap dari mereka," yakni, justru pergi meninggalkan mereka ketika mereka sangat membutuhkan pertolongan. "Itulah kebohongan mereka," yakni, kedustaan mereka, "dan apa yang dahulu mereka ada-adakan," yakni, kedustaan mereka ketika menjadikan tuhan-tuhan itu sebagai sesembahan. Sungguh, mereka gagal dan merugi karena menyembah serta bergantung kepada sesembahan-sesembahan tersebut.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part166_blok1651-1660.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part166_blok1651-1660.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1656)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part166_blok1651-1660.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part166_blok1651-1660.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1656)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -971,7 +971,7 @@ Terdapat beberapa pendapat yang aneh mengenai mereka. Diriwayatkan dari Umar bin
 
 Kemudian Allah Ta'ala mengabarkan perkataan mereka, ﴿وَمَنْ لَا يُجِبْ دَاعِيَ اللَّهِ فَلَيْسَ بِمُعْجِزٍ فِي الْأَرْضِ﴾ (Barang siapa tidak memenuhi seruan penyeru Allah, maka dia tidak akan dapat melepaskan diri dari kekuasaan Allah di bumi). Maksudnya, kekuasaan Allah meliputi dan mengepung dirinya. Firman-Nya, ﴿وَلَيْسَ لَهُ مِنْ دُونِهِ أَوْلِيَاءُ﴾, maksudnya, tidak ada seorang pun yang dapat melindunginya dari azab Allah. ﴿أُولَئِكَ فِي ضَلَالٍ مُبِينٍ﴾ (Mereka itu berada dalam kesesatan yang nyata). Ini merupakan ancaman dan peringatan keras. Para jin itu menyeru kaum mereka dengan dorongan harapan sekaligus ancaman. Karena itulah seruan mereka berpengaruh pada banyak orang di antara kaum mereka, lalu mereka datang kepada Rasulullah ﷺ secara berombongan, sebagaimana telah dijelaskan sebelumnya.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part166_blok1651-1660.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part166_blok1651-1660.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1657)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part166_blok1651-1660.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part166_blok1651-1660.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1657)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -1027,7 +1027,7 @@ Firman-Nya, ﴿فَهَلْ يُهْلَكُ إِلَّا الْقَوْمُ ا�
 
 Akhir Tafsir Surah Al-Ahqaf
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part166_blok1651-1660.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part166_blok1651-1660.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1658)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part166_blok1651-1660.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part166_blok1651-1660.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1658)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 

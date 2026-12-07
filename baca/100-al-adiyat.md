@@ -1,7 +1,7 @@
 # Surat 100. Al-'Adiyat (العاديات)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1897 · QS 100:1-11
@@ -182,7 +182,7 @@ Kedua: sesungguhnya ia sangat tamak lagi kikir karena cinta harta. Keduanya bena
 
 Kemudian Allah Ta'ala berfirman untuk menjauhkan dari dunia, memotivasi kepada akhirat, dan mengingatkan apa yang akan terjadi setelah keadaan ini, serta apa yang akan dihadapi manusia berupa kengerian: ﴿Maka tidakkah ia mengetahui apabila dikeluarkan apa yang ada di dalam kubur﴾ yakni: dikeluarkan orang-orang mati yang ada di dalamnya, ﴿dan ditampakkan apa yang ada di dalam dada﴾. Ibnu 'Abbas dan lainnya berkata: maksudnya ditampakkan dan dinyatakan apa yang dahulu mereka sembunyikan dalam jiwa mereka, ﴿sesungguhnya Rabb mereka pada hari itu Maha Mengetahui keadaan mereka﴾ yakni: Maha Mengetahui seluruh apa yang mereka kerjakan dan lakukan, dan akan membalas mereka [[Dalam A: "ويجازيهم" (dan membalas mereka).]] atasnya dengan balasan yang paling sempurna, dan tidak menzalimi seberat zarah pun. Akhir [tafsir] [[Tambahan dari M.]] Surah "Al-'Adiyat", dan segala puji bagi Allah [dan karunia, dan cukuplah Allah bagi kami] [[Tambahan dari M.]].
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part190_blok1891-1900.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part190_blok1891-1900.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1897)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part190_blok1891-1900.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part190_blok1891-1900.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1897)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 

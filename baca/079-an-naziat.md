@@ -1,7 +1,7 @@
 # Surat 79. An-Nazi'at (النازعات)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1853 · QS 79:1-14
@@ -168,7 +168,7 @@ Ibnu Abi Hatim berkata: Telah menceritakan kepada kami Ali bin Al-Husain, telah 
 
 Ar-Rabi' bin Anas berkata mengenai firman-Nya: ﴿Seketika itu mereka hidup kembali di permukaan bumi.﴾ Allah Azza wa Jalla berfirman: ﴿(Yaitu) pada hari ketika bumi diganti dengan bumi yang lain dan demikian pula langit, dan mereka semuanya berkumpul menghadap Allah Yang Maha Esa lagi Mahaperkasa.﴾ [Ibrahim: 48]. Dia juga berfirman: ﴿Dan mereka bertanya kepadamu tentang gunung-gunung. Katakanlah, "Rabb-ku akan menghancurkannya sehancur-hancurnya, lalu Dia menjadikan bumi itu datar sama sekali, tidak ada sedikit pun engkau melihat tempat yang rendah ataupun yang tinggi di sana."﴾ [Thaha: 105–106]. Dia juga berfirman: ﴿Dan (ingatlah) pada hari ketika Kami menjalankan gunung-gunung dan engkau akan melihat bumi itu terbuka.﴾ [Al-Kahfi: 47]. Maksudnya, bumi yang di atasnya terdapat gunung-gunung menjadi terbuka. Bumi itu berbeda dari bumi ini. Ia adalah bumi yang tidak pernah dilakukan satu dosa pun di atasnya dan tidak pernah ada darah yang ditumpahkan di atasnya.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part186_blok1851-1860.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part186_blok1851-1860.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1853)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part186_blok1851-1860.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part186_blok1851-1860.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1853)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -212,7 +212,7 @@ Allah Ta'ala berfirman: ﴿Maka Allah mengazabnya dengan azab di akhirat dan di 
 
 Firman-Nya: ﴿Sesungguhnya pada yang demikian itu terdapat pelajaran bagi orang yang takut.﴾ Maksudnya, bagi orang yang mau mengambil pelajaran dan menahan diri.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part186_blok1851-1860.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part186_blok1851-1860.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1854)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part186_blok1851-1860.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part186_blok1851-1860.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1854)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -280,7 +280,7 @@ Abu Ja'far bin Jarir berkata: Telah menceritakan kepada kami Ibnu Humaid, telah 
 
 Firman-Nya: ﴿Sebagai kesenangan bagi kalian dan bagi hewan ternak kalian.﴾ Maksudnya, Allah menghamparkan bumi, memancarkan mata-mata airnya, menampakkan apa yang tersembunyi di dalamnya, mengalirkan sungai-sungainya, menumbuhkan tanaman, pepohonan, dan buah-buahannya, serta meneguhkan gunung-gunungnya agar para penghuninya dapat menetap dan bumi menjadi kokoh. Semua itu merupakan kesenangan bagi makhluk-Nya dan bagi hewan ternak yang mereka perlukan, yang mereka makan dan mereka tunggangi selama mereka membutuhkannya di negeri ini, sampai masa berakhir dan batas waktu tiba.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part186_blok1851-1860.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part186_blok1851-1860.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1855)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part186_blok1851-1860.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part186_blok1851-1860.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1855)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -340,7 +340,7 @@ Qatadah berkata: Waktu kehidupan dunia tampak singkat di mata mereka ketika mere
 
 [Akhir tafsir Surah "An-Nazi'at"] [[Tambahan dari naskah M dan A.]] [Segala puji dan karunia hanyalah milik Allah] [[Tambahan dari naskah M.]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part186_blok1851-1860.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part186_blok1851-1860.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1856)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part186_blok1851-1860.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part186_blok1851-1860.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1856)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 

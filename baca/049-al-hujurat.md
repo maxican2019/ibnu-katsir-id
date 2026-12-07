@@ -1,7 +1,7 @@
 # Surat 49. Al-Hujurat (الحجرات)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1680 · QS 49:1-3
@@ -146,7 +146,7 @@ Kemudian Allah Yang Mahaperkasa lagi Mahaagung [[Dalam naskah T tertulis: “Mah
 
 Imam Ahmad juga berkata [[Dalam naskah T tertulis: “Imam Ahmad juga meriwayatkan”.]] dalam Kitab Az-Zuhd: Abdurrahman telah menceritakan kepada kami, Sufyan telah menceritakan kepada kami, dari Manshur, dari Mujahid. Ia berkata: Sebuah surat dikirim kepada Umar [[Dalam naskah T tertulis: “Umar bin Al-Khaththab, semoga Allah meridainya”.]] dengan pertanyaan, “Wahai Amirul Mukminin, manakah yang lebih utama: seseorang yang tidak menginginkan kemaksiatan dan tidak melakukannya, atau seseorang yang menginginkan kemaksiatan tetapi tidak melakukannya?” Umar, semoga Allah meridainya, membalas surat itu, “Sesungguhnya orang-orang yang menginginkan kemaksiatan tetapi tidak melakukannya adalah ‘mereka itulah orang-orang yang telah diuji hatinya oleh Allah untuk bertakwa. Bagi mereka ampunan dan pahala yang besar.’” [[As-Suyuthi menyebutkannya dalam Ad-Durr Al-Mantsur (7/552) dan menisbatkannya kepada Ahmad dalam Az-Zuhd.]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part168_blok1671-1680.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part168_blok1671-1680.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1680)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part168_blok1671-1680.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part168_blok1671-1680.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1680)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -194,7 +194,7 @@ Ibnu Abi Hatim berkata: Ayahku telah menceritakan kepada kami, Amr bin Ali Al-Ba
 
 Ibnu Jarir meriwayatkannya dari Al-Hasan bin Arafah, dari Al-Mu‘tamir bin Sulaiman dengan sanad yang sama. [[Tafsir Ath-Thabari (26/77). Ath-Thabarani juga meriwayatkannya dalam Al-Mu‘jam Al-Kabir (5/210) melalui jalur Ishaq bin Rahawaih, dari Al-Mu‘tamir bin Sulaiman dengan sanad tersebut. Al-Haitsami berkata dalam Al-Majma‘ (7/108): “Di dalam sanadnya terdapat Dawud Ath-Thafawi. Ibnu Hibban menilainya tepercaya, sedangkan Ibnu Ma‘in melemahkannya. Perawi lainnya tepercaya.”]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part169_blok1681-1690.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part169_blok1681-1690.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1681)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part169_blok1681-1690.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part169_blok1681-1690.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1681)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -300,7 +300,7 @@ Dalam hadis marfu‘ disebutkan: “Barang siapa merasa gembira karena kebaikann
 
 Kemudian Allah berfirman: “Sebagai karunia dan nikmat dari Allah.” Maksudnya, pemberian [[Dalam naskah T tertulis: “ketetapan”.]] yang dianugerahkan-Nya kepada kalian ini merupakan karunia dan nikmat dari-Nya. “Dan Allah Maha Mengetahui lagi Mahabijaksana.” Maksudnya, Dia Maha Mengetahui siapa yang berhak memperoleh petunjuk dan siapa yang berhak memperoleh kesesatan. Dia Mahabijaksana dalam perkataan, perbuatan, syariat, dan ketetapan-Nya.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part169_blok1681-1690.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part169_blok1681-1690.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1682)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part169_blok1681-1690.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part169_blok1681-1690.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1682)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -386,7 +386,7 @@ Ahmad berkata: Ahmad bin Al-Hajjaj telah menceritakan kepada kami, Abdullah tela
 
 Firman-Nya: “Maka damaikanlah antara kedua saudaramu.” Maksudnya, dua kelompok yang saling berperang. “Dan bertakwalah kepada Allah,” maksudnya, dalam seluruh urusan kalian, “agar kamu mendapat rahmat.” Dengan demikian, Allah Ta'ala memastikan rahmat-Nya bagi orang yang bertakwa kepada-Nya.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part169_blok1681-1690.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part169_blok1681-1690.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1683)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part169_blok1681-1690.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part169_blok1681-1690.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1683)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -442,7 +442,7 @@ Firman-Nya: “Seburuk-buruk panggilan adalah (panggilan) fasik setelah beriman.
 
 maksudnya, dari perbuatan tersebut, “maka mereka itulah orang-orang yang zalim.”
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part169_blok1681-1690.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part169_blok1681-1690.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1684)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part169_blok1681-1690.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part169_blok1681-1690.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1684)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -646,7 +646,7 @@ Ahmad bin Al-Hajjaj telah menceritakan kepada kami, Abdullah telah memberitakan 
 
 Abu Dawud juga berkata [[Dalam naskah T tertulis: “meriwayatkan”.]]: Ishaq bin Ash-Shabbah telah menceritakan kepada kami, Ibnu Abi Maryam telah menceritakan kepada kami, Al-Laits telah memberitakan kepada kami. Yahya bin Sulaim telah menceritakan kepadaku bahwa ia mendengar Ismail bin Basyir berkata: Aku mendengar Jabir bin Abdullah dan Abu Thalhah bin Sahl Al-Anshari berkata, bahwa Rasulullah ﷺ bersabda [[Dalam naskah T tertulis: “bahwa”.]]: “Tidaklah seseorang membiarkan seorang muslim tanpa pertolongan di suatu tempat ketika kehormatannya dilanggar dan harga dirinya direndahkan, melainkan Allah akan membiarkannya tanpa pertolongan di tempat-tempat ketika ia mengharapkan pertolongan-Nya. Dan tidaklah seseorang menolong seorang muslim di suatu tempat ketika harga dirinya direndahkan dan kehormatannya dilanggar [[Dalam naskah A tertulis: “harga dirinya”.]], melainkan Allah akan menolongnya di tempat-tempat ketika ia mengharapkan pertolongan-Nya.” Hadis ini diriwayatkan secara khusus oleh Abu Dawud. [[Sunan Abu Dawud nomor (4884).]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part169_blok1681-1690.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part169_blok1681-1690.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1685)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part169_blok1681-1690.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part169_blok1681-1690.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1685)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -750,7 +750,7 @@ Hadis lain: Imam Ahmad berkata [[Dalam naskah T tertulis: “meriwayatkan”.]]:
 
 Firman-Nya, “Sesungguhnya Allah Maha Mengetahui lagi Mahateliti,” yakni Dia Maha Mengetahui keadaan kalian dan Mahateliti mengenai urusan kalian. Dia memberi petunjuk kepada siapa yang Dia kehendaki, menyesatkan siapa yang Dia kehendaki, menyayangi siapa yang Dia kehendaki, mengazab siapa yang Dia kehendaki, dan mengutamakan siapa yang Dia kehendaki atas siapa yang Dia kehendaki. Dia Mahabijaksana, Maha Mengetahui, dan Mahateliti dalam semua perkara itu. Para ulama yang berpendapat bahwa kesepadanan dalam pernikahan tidak disyaratkan, dan bahwa tidak ada syarat selain agama, telah berdalil dengan ayat yang mulia ini dan hadis-hadis yang mulia tersebut, berdasarkan firman-Nya, “Sesungguhnya yang paling mulia di antara kamu di sisi Allah ialah orang yang paling bertakwa.” Adapun ulama lainnya berdalil dengan dalil-dalil lain yang disebutkan dalam kitab-kitab fikih. Kami telah menyebutkan sebagian pembahasannya dalam Kitab Al-Ahkam. Segala puji dan karunia adalah milik Allah. Ath-Thabrani meriwayatkan dari Abdurrahman bahwa ia mendengar seorang laki-laki dari Bani Hasyim berkata, “Aku adalah orang yang paling berhak atas Rasulullah.” Abdurrahman berkata, “Ada orang lain yang lebih berhak atas beliau daripada dirimu. Adapun engkau, engkau memiliki hubungan nasab dengan beliau.”
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part169_blok1681-1690.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part169_blok1681-1690.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1686)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part169_blok1681-1690.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part169_blok1681-1690.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1686)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -828,7 +828,7 @@ Kemudian Allah mengulangi pemberitahuan tentang pengetahuan-Nya terhadap seluruh
 
 Akhir tafsir Surah Al-Hujurat. Segala puji dan karunia adalah milik Allah.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part169_blok1681-1690.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part169_blok1681-1690.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1687)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part169_blok1681-1690.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part169_blok1681-1690.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1687)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 

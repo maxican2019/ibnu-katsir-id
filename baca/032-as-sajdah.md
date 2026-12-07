@@ -1,7 +1,7 @@
 # Surat 32. As-Sajdah (السجدة)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1400 · QS 32:1-3
@@ -53,7 +53,7 @@ Kemudian Allah memberitakan tentang orang-orang musyrik melalui firman-Nya, “A
 
 [[Dalam naskah A: “Surah Alif Lam Mim As-Sajdah”.]] [[Dalam naskah T: “Al-Bukhari meriwayatkan dengan sanadnya”.]] [[Dalam naskah T: “Rasulullah”.]] [[Dalam naskah F dan A: “diturunkan”.]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part140_blok1391-1400.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part140_blok1391-1400.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1400)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part140_blok1391-1400.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part140_blok1391-1400.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1400)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -109,7 +109,7 @@ Mujahid, Qatadah, dan Ad-Dahhak mengatakan: Turunnya malaikat menempuh perjalana
 
 ﴿Demikianlah, Dia Maha Mengetahui yang gaib dan yang nyata﴾, yakni Dia yang mengatur segala urusan tersebut, yang menyaksikan amal-amal hamba-Nya. Amal yang besar maupun yang kecil, yang remeh maupun yang agung, semuanya diangkat kepada-Nya. Dialah ﴿Yang Mahaperkasa﴾, yang segala sesuatu tunduk kepada kekuasaan-Nya sehingga Dia menundukkan dan mengalahkannya; para hamba dan segala leher tunduk kepada-Nya. ﴿Yang Maha Penyayang﴾ kepada hamba-hamba-Nya yang beriman. Dia Mahaperkasa dalam rahmat-Nya dan Maha Penyayang dalam keperkasaan-Nya [Inilah kesempurnaan: keperkasaan yang disertai rahmat, dan rahmat yang disertai keperkasaan. Dia Maha Penyayang tanpa kehinaan]. [[Tambahan dari naskah T dan F.]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part141_blok1401-1410.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part141_blok1401-1410.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1401)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part141_blok1401-1410.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part141_blok1401-1410.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1401)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -141,7 +141,7 @@ Kemudian, setelah menyebutkan penciptaan langit dan bumi, Allah mulai menyebutka
 
 ﴿Kemudian Dia menyempurnakannya﴾, maksudnya Adam. Ketika menciptakannya dari tanah, Dia menciptakannya dalam bentuk yang sempurna dan tegak. ﴿Dan Dia meniupkan ke dalamnya roh (ciptaan)-Nya serta menjadikan bagi kalian pendengaran, penglihatan, dan hati﴾, yakni akal. ﴿Sedikit sekali kalian bersyukur﴾ atas kekuatan-kekuatan yang telah Allah Azza wa Jalla karuniakan kepada kalian. [[Dalam naskah F dan A tertulis: “Ta'ala”.]] Orang yang berbahagia ialah orang yang menggunakannya untuk menaati Rabb-nya Yang Mahaperkasa lagi Mahaagung.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part141_blok1401-1410.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part141_blok1401-1410.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1402)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part141_blok1401-1410.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part141_blok1401-1410.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1402)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -189,7 +189,7 @@ Ka‘b Al-Ahbar berkata, “Demi Allah, tidak ada satu rumah pun yang dihuni ses
 
 Firman-Nya: ﴿Kemudian kepada Rabb kalianlah kalian dikembalikan﴾, yakni pada hari ketika kalian dibangkitkan kembali dari kubur untuk menerima balasan kalian.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part141_blok1401-1410.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part141_blok1401-1410.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1403)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part141_blok1401-1410.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part141_blok1401-1410.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1403)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -225,7 +225,7 @@ Di sini Allah berfirman: ﴿Dan sekiranya Kami menghendaki, niscaya Kami berikan
 
 Firman-Nya: ﴿Dan rasakanlah azab yang kekal karena apa yang dahulu kalian kerjakan﴾, yakni karena kekafiran dan pendustaan kalian, [[Dalam naskah T tertulis: “kekafiran dan pendustaan mereka”.]] sebagaimana firman-Nya dalam ayat lain: ﴿Mereka tidak akan merasakan kesejukan di dalamnya dan tidak (pula mendapat) minuman, selain air yang mendidih dan nanah, sebagai pembalasan yang setimpal. Sesungguhnya dahulu mereka tidak mengharapkan perhitungan. Dan mereka benar-benar mendustakan ayat-ayat Kami. Segala sesuatu telah Kami catat dalam suatu kitab. Maka rasakanlah! Kami tidak akan menambah kepada kalian selain azab﴾ [an-Naba: 24-30].
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part141_blok1401-1410.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part141_blok1401-1410.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1404)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part141_blok1401-1410.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part141_blok1401-1410.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1404)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -391,7 +391,7 @@ Ibnu Jarir berkata: Telah menceritakan kepada kami Sahl bin Musa Ar-Razi, telah 
 
 Ibnu Jarir berkata: Telah menceritakan kepadaku Ya‘qub bin Ibrahim, telah menceritakan kepada kami Mu‘tamir bin Sulaiman, dari Al-Hakam bin Aban, dari Al-Ghithrif, dari Jabir bin Zaid, dari Ibnu Abbas [[Dalam naskah T tertulis: “Ibnu Jarir meriwayatkan dengan sanadnya dari Ibnu Abbas”.]] dari Nabi ﷺ, dari Ar-Ruh Al-Amin. Ia berkata: “Amal-amal baik dan amal-amal buruk seorang hamba didatangkan, lalu sebagian dikurangi dengan sebagian yang lain. Jika masih tersisa satu kebaikan [saja], [[Tambahan dari naskah T, F, A, dan Ath-Thabari.]] Allah akan melapangkan tempat baginya di surga.” Ia berkata: Aku kemudian masuk menemui Yazdad, lalu ia menyampaikan hadis yang serupa. Aku bertanya, “Ke manakah perginya kebaikan itu?” Ia menjawab, “(Itulah) firman Allah: ﴿Mereka itulah orang-orang yang Kami terima amal terbaik yang telah mereka kerjakan dan Kami ampuni kesalahan-kesalahan mereka, bersama para penghuni surga. Itulah janji benar yang telah dijanjikan kepada mereka﴾ [al-Ahqaf: 16].” Aku berkata, “Bagaimana dengan firman Allah Ta'ala: ﴿Maka tidak seorang pun mengetahui apa yang disembunyikan untuk mereka, yaitu (bermacam-macam nikmat) yang menyenangkan pandangan mata﴾?” Ia menjawab, “Seorang hamba melakukan suatu amalan secara rahasia yang ia rahasiakan untuk Allah dan tidak diketahui oleh manusia. Maka Allah pun menyembunyikan baginya penyejuk mata pada hari kiamat.” [[Tafsir Ath-Thabari (21/67).]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part141_blok1401-1410.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part141_blok1401-1410.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1405)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part141_blok1401-1410.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part141_blok1401-1410.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1405)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -471,7 +471,7 @@ Karena itu, Allah Ta'ala mengancam orang yang melakukan hal tersebut dengan firm
 
 Ibnu Jarir berkata: Telah menceritakan kepadaku Imran bin Bakkar Al-Kila‘i, telah menceritakan kepada kami Muhammad bin Al-Mubarak, telah menceritakan kepada kami Ismail bin Ayyasy, telah menceritakan kepada kami Abdul Aziz bin Ubaidillah, dari Ubadah bin Nusay, dari Junadah bin Abi Umayyah, [[Dalam naskah T tertulis: “Ibnu Jarir meriwayatkan dengan sanadnya”.]] dari Mu‘adz bin Jabal. Ia berkata: Aku mendengar Rasulullah ﷺ bersabda, “Ada tiga perkara; siapa yang melakukannya, sungguh ia telah melakukan dosa: orang yang mengikat panji untuk tujuan yang tidak benar, [[Dalam naskah T tertulis: “meyakini”, dan dalam naskah A: “mengikat”.]] orang yang durhaka kepada kedua orang tuanya, atau orang yang berjalan bersama seorang zalim untuk membelanya. Sungguh, ia telah melakukan dosa.” Allah Ta'ala berfirman: ﴿Sesungguhnya Kami akan memberikan pembalasan kepada orang-orang yang berdosa﴾. [[Tafsir Ath-Thabari (21/69).]] Ibnu Abi Hatim meriwayatkannya dari hadis Ismail bin Ayyasy melalui sanad tersebut. Hadis ini sangat ganjil.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part141_blok1401-1410.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part141_blok1401-1410.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1406)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part141_blok1401-1410.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part141_blok1401-1410.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1406)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -531,7 +531,7 @@ Putra saudara perempuan Asy-Syafi‘i berkata: Ayahku membacakan (riwayat) di ha
 
 Karena itu, Allah Ta'ala berfirman: [[Tambahan dari naskah T, F, dan A.]] ﴿Dan sungguh, Kami telah memberikan kepada Bani Israil Kitab, kekuasaan hukum, dan kenabian, serta Kami menganugerahkan kepada mereka rezeki yang baik dan melebihkan mereka atas seluruh umat (pada masa itu). Dan Kami telah memberikan kepada mereka keterangan-keterangan yang jelas tentang urusan (agama); maka mereka tidak berselisih kecuali setelah datang kepada mereka ilmu﴾ [al-Jatsiyah: 16, 17]. [[Tambahan dari naskah T, F, dan A.]] Demikian pula firman-Nya di sini: ﴿Sesungguhnya Rabb-mu, Dialah yang akan memberikan keputusan di antara mereka pada hari kiamat tentang apa yang dahulu mereka perselisihkan﴾, yakni dalam hal keyakinan dan amal perbuatan.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part141_blok1401-1410.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part141_blok1401-1410.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1407)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part141_blok1401-1410.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part141_blok1401-1410.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1407)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -585,7 +585,7 @@ Ikrimah, Adh-Dhahhak, Qatadah, As-Suddi, dan Ibnu Zaid berkata, “Bumi yang tan
 
 Aku berkata: Hal ini seperti firman-Nya: ﴿Dan suatu tanda (kekuasaan Allah) bagi mereka adalah bumi yang mati. Kami hidupkan bumi itu dan Kami keluarkan darinya biji-bijian, lalu dari biji-bijian itu mereka makan. Dan Kami jadikan di bumi itu kebun-kebun kurma dan anggur, serta Kami pancarkan padanya beberapa mata air, agar mereka dapat makan dari buahnya dan dari apa yang diusahakan oleh tangan mereka. Maka mengapa mereka tidak bersyukur?﴾ [Ya-Sin: 33-35].
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part141_blok1401-1410.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part141_blok1401-1410.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1408)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part141_blok1401-1410.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part141_blok1401-1410.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1408)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -621,7 +621,7 @@ Firman-Nya: ﴿Sesungguhnya mereka juga sedang menunggu﴾, yakni engkau sedang 
 
 [Akhir tafsir Surah “Alif Lam Mim As-Sajdah”.] [[Tambahan dari naskah T.]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part141_blok1401-1410.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part141_blok1401-1410.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1409)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part141_blok1401-1410.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part141_blok1401-1410.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1409)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 

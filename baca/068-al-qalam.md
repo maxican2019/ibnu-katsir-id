@@ -1,7 +1,7 @@
 # Surat 68. Al-Qalam (القلم)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1806 · QS 68:1-7
@@ -240,7 +240,7 @@ Makna kata *al-maftun* sudah jelas, yaitu orang yang telah terfitnah sehingga be
 
 Kemudian Allah Ta'ala berfirman: ﴿Sesungguhnya Tuhanmu lebih mengetahui siapa yang tersesat dari jalan-Nya dan Dia lebih mengetahui siapa yang mendapat petunjuk.﴾ Maksudnya, Allah Ta'ala mengetahui siapa di antara dua kelompok—kalian dan mereka—yang mendapat petunjuk, dan Dia mengetahui kelompok yang tersesat dari kebenaran.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part181_blok1801-1810.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part181_blok1801-1810.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1806)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part181_blok1801-1810.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part181_blok1801-1810.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1806)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -456,7 +456,7 @@ Al-‘Aufi meriwayatkan dari Ibnu ‘Abbas mengenai firman-Nya: ﴿Kelak Kami ak
 
 Ibnu Abi Hatim juga menyebutkan dalam Surah ﴿Tentang apakah mereka saling bertanya-tanya?﴾: Ayahku telah menceritakan kepada kami, Abu Shalih, juru tulis Al-Laits, telah menceritakan kepada kami, Al-Laits telah menceritakan kepadaku, Khalid telah menceritakan kepadaku dari [[Dalam naskah M, A, dan H: “bin”; redaksi yang benar sebagaimana ditetapkan dalam Al-Mu‘jam Al-Kabir karya Ath-Thabrani.]] Sa‘id, dari ‘Abdul Malik bin ‘Abdullah, dari ‘Isa bin Hilal Ash-Shadafi, dari ‘Abdullah bin ‘Amr, dari Rasulullah ﷺ, bahwa beliau bersabda, “Sesungguhnya seorang hamba dicatat sebagai orang beriman selama masa-masa yang panjang, kemudian masa-masa yang panjang lagi, lalu ia meninggal dunia sementara Allah murka kepadanya. Sesungguhnya seorang hamba juga dicatat sebagai orang kafir selama masa-masa yang panjang, kemudian masa-masa yang panjang lagi, lalu ia meninggal dunia sementara Allah rida kepadanya. Barang siapa meninggal dunia sebagai pengumpat, pencela, dan orang yang memberi julukan buruk kepada manusia, tanda baginya pada hari Kiamat adalah Allah akan memberinya cap pada belalainya, di antara kedua bibirnya.” [[Ath-Thabrani meriwayatkannya dalam Al-Mu‘jam Al-Kabir nomor (60), “bagian yang hilang”, dan Al-Mu‘jam Al-Ausath nomor (3234), “Majma‘ Al-Bahrain”, dari Al-Muthallib Al-Azdi, dari ‘Abdullah bin Shalih, dengan sanad tersebut. Ath-Thabrani berkata dalam Al-Ausath: “Hadis ini tidak diriwayatkan dari ‘Abdullah bin ‘Amr kecuali melalui sanad ini. Al-Laits meriwayatkannya secara tunggal.”]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part181_blok1801-1810.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part181_blok1801-1810.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1807)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part181_blok1801-1810.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part181_blok1801-1810.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1807)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -516,7 +516,7 @@ Kemudian sebagian ulama salaf menyebutkan bahwa orang-orang itu berasal dari Yam
 
 Allah Ta'ala berfirman: ﴿Seperti itulah azab (di dunia)﴾, yakni demikianlah azab bagi orang yang menentang perintah Allah, kikir terhadap apa yang telah Allah berikan dan karuniakan kepadanya, menghalangi hak orang miskin, fakir, dan orang-orang yang membutuhkan, serta mengganti nikmat Allah dengan kekafiran. ﴿Dan sungguh, azab akhirat lebih besar, sekiranya mereka mengetahui.﴾ Maksudnya, itulah hukuman dunia sebagaimana yang telah kalian dengar, sedangkan azab akhirat jauh lebih berat. Dalam hal ini terdapat hadis yang diriwayatkan al-Hafiz al-Baihaqi melalui jalur Ja‘far bin Muhammad bin Ali bin al-Husain bin Ali bin Abi Thalib, dari ayahnya, dari kakeknya, bahwa Rasulullah ﷺ melarang memetik kurma [[Dalam naskah M, A, dan H tertulis “al-jadzadz” dengan huruf dzal, tetapi itu keliru; yang benar sebagaimana dalam Sunan al-Baihaqi.]] dan memanen pada malam hari. [[Sunan al-Baihaqi al-Kubra (4/133). Kata al-jidad—dengan huruf dal, dibaca fathah atau kasrah—menurut Ibnu al-Atsir dalam an-Nihayah (1/244) berarti memotong buah kurma. Dikatakan: “Jadda ats-tsamarah yajudduha”, yakni memetik buahnya. Larangan itu diberlakukan agar orang-orang miskin dapat hadir pada siang hari, sehingga sebagian hasil panen dapat disedekahkan kepada mereka.]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part181_blok1801-1810.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part181_blok1801-1810.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1808)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part181_blok1801-1810.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part181_blok1801-1810.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1808)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -544,7 +544,7 @@ Kemudian Dia berfirman: ﴿Atau apakah kalian mempunyai sebuah kitab yang kalian
 
 ﴿Atau apakah mereka mempunyai sekutu-sekutu?﴾ Maksudnya, sekutu-sekutu berupa berhala dan tandingan-tandingan Allah. ﴿Maka hendaklah mereka mendatangkan sekutu-sekutu mereka jika mereka orang-orang yang benar.﴾
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part181_blok1801-1810.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part181_blok1801-1810.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1809)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part181_blok1801-1810.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part181_blok1801-1810.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1809)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -640,7 +640,7 @@ Dalam ash-Shahihain, diriwayatkan dari Rasulullah ﷺ bahwa beliau bersabda, “
 
 Adapun firman-Nya: ﴿Apakah engkau meminta imbalan kepada mereka sehingga mereka dibebani utang? Ataukah mereka mempunyai pengetahuan tentang yang gaib, lalu mereka menuliskannya?﴾ Penafsiran kedua ayat ini telah dikemukakan sebelumnya dalam Surah ath-Thur. [[Dalam naskah M: “dalam Surah an-Nur”.]] [[Ketika menafsirkan ayat 40 dan 41.]] Maknanya adalah: Wahai Muhammad, engkau menyeru mereka kepada Allah Yang Mahaperkasa lagi Mahaagung tanpa meminta imbalan apa pun dari mereka. Bahkan engkau mengharapkan pahala atas hal itu dari Allah Yang Mahaperkasa lagi Mahaagung. Sementara itu, mereka mendustakan apa yang engkau bawa hanya karena kebodohan, kekafiran, dan sikap membangkang.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part181_blok1801-1810.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part181_blok1801-1810.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1810)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part181_blok1801-1810.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part181_blok1801-1810.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1810)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -848,7 +848,7 @@ Al-Khatib Al-Baghdadi berkata: Riwayat ini diriwayatkan secara tunggal oleh Abu 
 
 Firman-Nya: ﴿Dan mereka berkata, “Sesungguhnya dia benar-benar orang gila.”﴾ Maksudnya, mereka memandang rendah dirinya dengan mata mereka dan menyakitinya dengan lisan mereka. Mereka berkata: ﴿Sesungguhnya dia benar-benar orang gila,﴾ yakni karena dia datang membawa Al-Qur'an. Allah Ta'ala berfirman: ﴿Padahal Al-Qur'an itu tidak lain hanyalah peringatan bagi seluruh alam.﴾
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part182_blok1811-1820.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part182_blok1811-1820.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1811)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part182_blok1811-1820.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part182_blok1811-1820.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1811)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 

@@ -1,7 +1,7 @@
 # Surat 69. Al-Haqqah (الحاقة)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1812 · QS 69:1-12
@@ -142,7 +142,7 @@ Ibnu Abi Hatim juga berkata: Ja‘far bin Muhammad bin Amir telah menceritakan k
 
 Ibnu Jarir meriwayatkannya dari Muhammad bin Khalaf, dari Bisyr bin Adam, dengan sanad tersebut. [[Tafsir ath-Thabari (29/36). Ibnu Asakir meriwayatkannya dalam Tarikh Dimasyq, sebagaimana tercantum dalam al-Kanz no. (36426). Ibnu Asakir berkata: “Sanad ini tidak dikenal dan hadisnya syadz.”]] Kemudian Ibnu Jarir meriwayatkannya melalui jalur lain dari Dawud al-A‘ma, dari Buraidah, dengan sanad tersebut. Riwayat ini juga tidak sahih.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part182_blok1811-1820.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part182_blok1811-1820.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1812)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part182_blok1811-1820.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part182_blok1811-1820.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1812)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -230,7 +230,7 @@ Ibnu Majah meriwayatkannya dari Abu Bakr bin Abi Syaibah, dari Waki‘, dengan s
 
 Ibnu Jarir juga meriwayatkan dari Mujahid bin Musa, dari Yazid, dari Sulaim bin Hayyan, dari Marwan al-Ashghar, dari Abu Wa'il, dari Abdullah, ia berkata: “Manusia akan dihadapkan (kepada Allah) pada hari kiamat sebanyak tiga kali. Dua penghadapan pertama berupa penyampaian alasan dan perselisihan, sedangkan pada penghadapan ketiga lembaran-lembaran catatan amal beterbangan ke tangan manusia.” Sa‘id bin Abi Arubah juga meriwayatkannya dari Qatadah secara mursal dengan makna serupa. [[Tafsir ath-Thabari (29/38).]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part182_blok1811-1820.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part182_blok1811-1820.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1813)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part182_blok1811-1820.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part182_blok1811-1820.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1813)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -306,7 +306,7 @@ Adh-Dhiya' juga meriwayatkannya dalam Shifat al-Jannah melalui Sa‘dan bin Sa�
 
 Firman-Nya: ﴿(Dikatakan kepada mereka), “Makan dan minumlah dengan nikmat karena apa yang telah kamu kerjakan pada hari-hari yang telah lalu.”﴾ Maksudnya, ucapan itu disampaikan kepada mereka sebagai karunia, anugerah, kenikmatan, dan kebaikan dari Allah. Jika tidak demikian, telah ditetapkan dalam hadis sahih dari Rasulullah ﷺ bahwa beliau bersabda, “Beramallah, berusahalah dengan tepat dan mendekati kesempurnaan, serta ketahuilah bahwa tidak seorang pun di antara kalian akan masuk surga karena amalnya.” Mereka bertanya, “Tidak juga engkau, wahai Rasulullah?” Beliau menjawab, “Tidak juga aku, kecuali jika Allah meliputiku dengan rahmat dan karunia dari-Nya.” [[Shahih Al-Bukhari nomor (5673) dan Shahih Muslim nomor (2816), dari Abu Hurairah radhiyallahu ‘anhu.]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part182_blok1811-1820.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part182_blok1811-1820.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1814)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part182_blok1811-1820.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part182_blok1811-1820.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1814)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -402,7 +402,7 @@ Ibnu Abi Hatim berkata: Ayahku telah menceritakan kepada kami, Manshur bin Muzah
 
 Syabib bin Bisyr meriwayatkan dari ‘Ikrimah, dari Ibnu ‘Abbas, ia berkata, “Ghislin adalah darah dan cairan yang mengalir dari daging mereka.” ‘Ali bin Abi Thalhah meriwayatkan darinya, “Ghislin adalah nanah penghuni neraka.”
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part182_blok1811-1820.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part182_blok1811-1820.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1815)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part182_blok1811-1820.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part182_blok1811-1820.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1815)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -434,7 +434,7 @@ Sampai akhir surah. ‘Umar berkata, “Islam pun meresap ke dalam hatiku dengan
 
 Ini termasuk sejumlah sebab yang Allah Ta'ala jadikan berpengaruh dalam memberikan petunjuk kepada ‘Umar bin Al-Khaththab. Kami telah menyebutkan bagaimana ia masuk Islam dalam kitab biografinya tersendiri. Segala puji bagi Allah. [[Dalam naskah A: “Segala puji dan karunia bagi Allah.”]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part182_blok1811-1820.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part182_blok1811-1820.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1816)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part182_blok1811-1820.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part182_blok1811-1820.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1816)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -486,7 +486,7 @@ Ibnu Abi Hatim meriwayatkan melalui jalur As-Suddi, dari Abu Malik, mengenai fir
 
 Kemudian Allah berfirman: ﴿Maka bertasbihlah dengan (menyebut) nama Tuhanmu Yang Mahaagung.﴾ Maksudnya, Tuhan yang menurunkan Al-Qur'an yang agung ini. [Akhir tafsir Surah Al-Haqqah. Segala puji bagi Allah. [[Dalam naskah A: “Segala puji, karunia, sanjungan, dan pujian yang indah bagi Allah.”]] ] [[Tambahan dari naskah M dan A.]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part182_blok1811-1820.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part182_blok1811-1820.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1817)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part182_blok1811-1820.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part182_blok1811-1820.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1817)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 

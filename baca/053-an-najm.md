@@ -1,7 +1,7 @@
 # Surat 53. An-Najm (النجم)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1709 · QS 53:1-4
@@ -80,7 +80,7 @@ Al-Hafizh Abu Bakar Al-Bazzar berkata: Ahmad bin Manshur telah menceritakan kepa
 
 Imam Ahmad berkata: Yunus telah menceritakan kepada kami, Laits telah menceritakan kepada kami, dari Muhammad, dari Sa‘id bin Abi Sa‘id, dari Abu Hurairah, dari Rasulullah ﷺ, bahwa beliau bersabda, “Aku tidak mengatakan selain kebenaran.” Sebagian sahabat beliau berkata, “Wahai Rasulullah, sesungguhnya engkau terkadang bercanda dengan kami.” Beliau menjawab, “Sesungguhnya aku tidak mengatakan selain kebenaran.” [Al-Musnad (2/340). At-Tirmidzi meriwayatkannya dalam As-Sunan no. 1990 melalui jalur Al-Maqburi dengan sanad tersebut dan berkata, “Hadis ini hasan sahih.”]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part171_blok1701-1710.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part171_blok1701-1710.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1709)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part171_blok1701-1710.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part171_blok1701-1710.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1709)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -448,7 +448,7 @@ Adapun firman-Nya, “Dan sungguh, dia telah melihatnya pada kesempatan yang lai
 
 Demikianlah riwayat Imam Ahmad, dan riwayat ini ganjil. [Al-Musnad (1/407).]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part171_blok1701-1710.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part171_blok1701-1710.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1710)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part171_blok1701-1710.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part171_blok1701-1710.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1710)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -612,7 +612,7 @@ Firman-Nya, “Maka milik Allah kehidupan akhirat dan kehidupan dunia.” Maksud
 
 Firman-Nya, “Betapa banyak malaikat di langit yang syafaat mereka sedikit pun tidak berguna, kecuali setelah Allah mengizinkan bagi siapa yang Dia kehendaki dan ridhai.” Hal ini seperti firman-Nya, “Siapakah yang dapat memberi syafaat di sisi-Nya tanpa izin-Nya?” (Al-Baqarah: 255), dan, “Syafaat di sisi-Nya tidak berguna kecuali bagi orang yang telah Dia izinkan.” (Saba': 23). Jika demikian halnya dengan para malaikat yang didekatkan kepada Allah, lalu bagaimana mungkin kalian, wahai orang-orang yang bodoh, mengharapkan syafaat berhala-berhala dan sekutu-sekutu ini di sisi Allah, padahal Dia tidak pernah mensyariatkan penyembahan terhadapnya dan tidak pula mengizinkannya? Bahkan, Dia telah melarangnya melalui lisan seluruh rasul-Nya dan menurunkan larangan itu dalam semua kitab-Nya.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part172_blok1711-1720.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part172_blok1711-1720.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1711)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part172_blok1711-1720.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part172_blok1711-1720.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1711)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -656,7 +656,7 @@ Imam Ahmad meriwayatkan dari Ummul Mukminin Aisyah [radhiyallahu ‘anha], ia be
 
 Firman-Nya, “Sesungguhnya Tuhanmu, Dialah yang paling mengetahui siapa yang tersesat dari jalan-Nya dan Dia pula yang paling mengetahui siapa yang mendapat petunjuk.” Maksudnya, Dia adalah Pencipta seluruh makhluk dan Yang mengetahui kemaslahatan hamba-hamba-Nya. Dialah yang memberi petunjuk kepada siapa yang Dia kehendaki dan menyesatkan siapa yang Dia kehendaki. Semua itu terjadi berdasarkan kekuasaan, ilmu, dan hikmah-Nya. Dia Mahaadil dan tidak pernah berbuat zalim, baik dalam syariat maupun ketetapan-Nya.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part172_blok1711-1720.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part172_blok1711-1720.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1712)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part172_blok1711-1720.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part172_blok1711-1720.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1712)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -812,7 +812,7 @@ Imam Ahmad berkata: Waki‘ dan Abdurrahman telah menceritakan kepada kami. Kedu
 
 Muslim dan Abu Dawud meriwayatkannya dari hadis Ats-Tsauri, dari Manshur, dengan sanad tersebut. [[Shahih Muslim, no. 3002, dan Sunan Abi Dawud, no. 4804.]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part172_blok1711-1720.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part172_blok1711-1720.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1713)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part172_blok1711-1720.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part172_blok1711-1720.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1713)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -892,7 +892,7 @@ Adapun hadis yang diriwayatkan Muslim dalam Shahih-nya, dari Abu Hurairah, ia be
 
 Firman-Nya, “Dan sesungguhnya usahanya itu kelak akan diperlihatkan.” Maksudnya, pada hari kiamat. Sebagaimana firman Allah Ta'ala, “Katakanlah, ‘Bekerjalah kalian, maka Allah, Rasul-Nya, dan orang-orang mukmin akan melihat pekerjaan kalian. Kalian akan dikembalikan kepada (Allah) Yang Mengetahui yang gaib dan yang nyata, lalu Dia memberitakan kepada kalian apa yang telah kalian kerjakan.’” (At-Taubah: 105). Maksudnya, Dia akan memberitahukan hal itu kepada kalian dan memberikan balasan yang paling sempurna atasnya: jika baik, balasannya baik; dan jika buruk, balasannya buruk. Demikian pula Dia berfirman di sini, “Kemudian akan diberi balasan kepadanya dengan balasan yang paling sempurna,” yakni balasan yang paling penuh.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part172_blok1711-1720.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part172_blok1711-1720.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1714)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part172_blok1711-1720.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part172_blok1711-1720.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1714)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -1004,7 +1004,7 @@ Qatadah berkata: Di kota-kota kaum Luth terdapat empat juta manusia. Lembah itu 
 
 Ibnu Juraij berkata, “‘Maka nikmat Tuhanmu yang manakah yang engkau ragukan?’ maksudnya, wahai Muhammad.” Pendapat pertama lebih utama dan itulah yang dipilih Ibnu Jarir.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part172_blok1711-1720.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part172_blok1711-1720.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1715)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part172_blok1711-1720.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part172_blok1711-1720.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1715)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -1072,7 +1072,7 @@ Anas bin Iyadh telah menceritakan kepada kami, Abu Hazim telah menceritakan kepa
 
 Akhir [tafsir] [[Tambahan dari naskah M dan A.]] Surah An-Najm. Segala puji dan karunia milik Allah.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part172_blok1711-1720.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part172_blok1711-1720.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1716)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part172_blok1711-1720.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part172_blok1711-1720.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1716)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 

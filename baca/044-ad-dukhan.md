@@ -1,7 +1,7 @@
 # Surat 44. Ad-Dukhan (الدخان)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1635 · QS 44:1-8
@@ -82,7 +82,7 @@ Firman-Nya: ﴿hakim﴾ yakni: kokoh, tidak diganti dan tidak diubah; karena itu
 
 Kemudian Dia berfirman: ﴿Tiada Tuhan selain Dia, Yang menghidupkan dan mematikan, (Dialah) Rabb-mu dan Rabb bapak-bapakmu yang terdahulu﴾ dan ayat ini seperti firman-Nya Ta'ala: ﴿Katakanlah: Hai manusia, sesungguhnya aku adalah utusan Allah kepadamu semua, yaitu Allah yang mempunyai kerajaan langit dan bumi; tidak ada Tuhan selain Dia, Yang menghidupkan dan mematikan, [maka berimanlah kamu kepada Allah dan Rasul-Nya]﴾ [[Tambahan dari T dan A.]] ayat [Al-A'raf: 158].
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part164_blok1631-1640.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part164_blok1631-1640.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1635)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part164_blok1631-1640.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part164_blok1631-1640.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1635)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -246,7 +246,7 @@ Ibnu Jarir berkata [[Dalam T: "meriwayatkan".]]: Telah menceritakan kepadaku Ya'
 
 Dan ini adalah sanad yang shahih darinya, dan dengan itulah Al-Hasan Al-Bashri berpendapat, dan 'Ikrimah dalam salah satu dari dua riwayat yang paling shahih [[Dalam T: "dua pendapat".]] darinya.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part164_blok1631-1640.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part164_blok1631-1640.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1636)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part164_blok1631-1640.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part164_blok1631-1640.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1636)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -434,7 +434,7 @@ Firman-Nya: ﴿Dan sesungguhnya telah Kami pilih mereka dengan pengetahuan (Kami
 
 Firman-Nya: ﴿Dan Kami berikan kepada mereka sebagian dari tanda-tanda﴾ yakni: [dari] [[Tambahan dari T.]] hujjah-hujjah, burhan-burhan, dan hal-hal yang melampaui kebiasaan ﴿yang di dalamnya terdapat ujian yang nyata﴾ yakni: ujian yang jelas dan terang bagi siapa yang mendapat petunjuk dengannya.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part164_blok1631-1640.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part164_blok1631-1640.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1637)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part164_blok1631-1640.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part164_blok1631-1640.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1637)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -522,7 +522,7 @@ Dan Ibnu 'Asakir meriwayatkannya dari jalur Zakariya bin Yahya Al-Baddi [[Dalam 
 
 'Abdurrazzaq berkata: Telah mengabarkan kepada kami 'Imran Abul Hudzail, telah mengabarkan kepadaku Tamim bin 'Abdirrahman, ia berkata: 'Atha' bin Abi Rabah berkata: Janganlah kalian mencela Tubba', karena Rasulullah ﷺ telah melarang [[Dalam T dan A: "benar-benar telah melarang".]] mencelanya. [[Tafsir 'Abdurrazzaq (2/171).]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part164_blok1631-1640.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part164_blok1631-1640.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1638)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part164_blok1631-1640.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part164_blok1631-1640.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1638)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -566,7 +566,7 @@ Firman-Nya: ﴿dan mereka tidak akan mendapat pertolongan﴾ yakni: seorang kera
 
 Kemudian Dia berfirman: ﴿kecuali orang yang diberi rahmat oleh Allah﴾ yakni: tidak ada yang bermanfaat pada hari itu kecuali orang yang dirahmati Allah 'Azza wa Jalla karena (kasih sayang-Nya kepada) makhluk-Nya [[Dalam A: "kecuali rahmat Allah kepada makhluk-Nya".]], ﴿Sesungguhnya Dialah Yang Maha Perkasa lagi Maha Penyayang﴾ yakni: Dia Maha Perkasa lagi memiliki rahmat yang luas.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part164_blok1631-1640.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part164_blok1631-1640.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1639)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part164_blok1631-1640.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part164_blok1631-1640.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1639)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -662,7 +662,7 @@ Dan Al-Umawi berkata [[Dalam T: "meriwayatkan".]] dalam Maghazi-nya: Telah mence
 
 Firman-Nya: ﴿Sesungguhnya inilah azab yang dahulu selalu kamu meragukannya﴾, seperti firman-Nya: ﴿Pada hari mereka didorong ke neraka Jahannam dengan sekuat-kuatnya. (Dikatakan kepada mereka): Inilah neraka yang dahulu kamu selalu mendustakannya. Maka apakah sihir ini, ataukah kamu tidak melihat?﴾ [Ath-Thur: 13-15]; karena itu di sini Dia berfirman: ﴿Sesungguhnya inilah azab yang dahulu selalu kamu meragukannya﴾
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part164_blok1631-1640.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part164_blok1631-1640.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1640)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part164_blok1631-1640.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part164_blok1631-1640.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1640)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -762,7 +762,7 @@ Firman-Nya: ﴿Sesungguhnya Kami mudahkan Al-Qur'an itu dengan bahasamu agar mer
 
 Akhir tafsir Surah Ad-Dukhan, walillahil hamd wal minnah, dan dengan-Nya taufik dan penjagaan.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part165_blok1641-1650.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part165_blok1641-1650.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1641)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part165_blok1641-1650.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part165_blok1641-1650.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1641)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 

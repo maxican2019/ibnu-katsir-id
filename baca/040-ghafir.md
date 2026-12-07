@@ -1,7 +1,7 @@
 # Surat 40. Ghafir (غافر)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1569 · QS 40:1-3
@@ -174,7 +174,7 @@ Ibnu Abi Hatim berkata: Umar bin Syabbah [[Dalam A: "Ibnu Abi Syaibah".]] telah 
 
 Kemudian Ibnu Abi Hatim meriwayatkannya melalui jalur lain dari Tsabit dengan redaksi serupa, tetapi dalam riwayat itu tidak disebutkan nama Ilyas.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part157_blok1561-1570.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part157_blok1561-1570.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1569)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part157_blok1561-1570.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part157_blok1561-1570.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1569)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -218,7 +218,7 @@ Qatadah berkata, "Demi Allah, azab itu sangat keras."
 
 Firman-Nya: ﴿Demikianlah telah pasti ketetapan Tuhanmu terhadap orang-orang kafir, bahwa mereka adalah penghuni neraka﴾. Maksudnya, sebagaimana ketetapan azab telah berlaku atas orang-orang kafir dari umat-umat terdahulu, demikian pula ketetapan itu berlaku atas orang-orang yang mendustakan dari kalangan mereka yang mendustakan dan menentangmu, wahai Muhammad, bahkan lebih patut dan lebih layak lagi. Sebab, siapa yang mendustakanmu [[Dalam S: "mendustakanmu".]], tidak dapat dipercaya akan membenarkan orang selainmu.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part157_blok1561-1570.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part157_blok1561-1570.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1570)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part157_blok1561-1570.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part157_blok1561-1570.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1570)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -302,7 +302,7 @@ Firman-Nya: ﴿Sesungguhnya Engkaulah Yang Maha Perkasa lagi Maha Bijaksana﴾ y
 
 ﴿Dan peliharalah mereka dari (balasan) kejahatan﴾ yakni: dari perbuatannya atau dari akibat buruknya bagi siapa yang melakukannya, ﴿dan orang-orang yang Engkau pelihara dari (pembalasan) kejahatan pada hari itu﴾ yakni: hari kiamat, ﴿maka sungguh Engkau telah merahmatinya﴾ yakni: Engkau telah berlemah lembut kepadanya dan menyelamatkannya dari hukuman, ﴿dan itulah kemenangan yang besar﴾.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part158_blok1571-1580.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part158_blok1571-1580.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1571)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part158_blok1571-1580.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part158_blok1571-1580.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1571)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -382,7 +382,7 @@ Telah tetap dalam Ash-Shahih dari Ibnu Az-Zubair: bahwa Rasulullah ﷺ biasa men
 
 Ibnu Abi Hatim berkata: Telah menceritakan kepada kami Ar-Rabi', telah menceritakan kepada kami Al-Khashib bin Nashih, telah menceritakan kepada kami Shalih -yaitu Al-Murri-, dari Hisyam bin Hassan, dari Ibnu Sirin, dari Abu Hurairah radhiyallahu 'anhu, dari Nabi ﷺ, beliau bersabda: "Berdoalah kepada Allah dalam keadaan kalian yakin akan dikabulkan, dan ketahuilah bahwa Allah tidak mengabulkan doa dari hati yang lalai lagi bermain-main." [[Diriwayatkan pula oleh At-Tirmidzi dalam As-Sunan no. (3479) dari Mu'awiyah bin Shalih, dan Al-Hakim dalam Al-Mustadrak (1/493) dari 'Affan bin Muslim dan Musa bin Isma'il, dan Ath-Thabarani dalam Kitab Ad-Du'a no. (62) dari Makhlad bin Khidasy, semuanya dari jalur Shalih Al-Murri dengan sanad itu. Ath-Thabarani berkata dalam Al-Mu'jam Al-Awsath: "Hadits ini tidak diriwayatkan dari Hisyam bin Hassan kecuali oleh Shalih Al-Murri." Porosnya ada pada Shalih Al-Murri, dan ia matruk.]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part158_blok1571-1580.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part158_blok1571-1580.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1572)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part158_blok1571-1580.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part158_blok1571-1580.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1572)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -470,7 +470,7 @@ Firman-Nya: ﴿Pada hari ini tiap-tiap jiwa diberi balasan sesuai dengan apa yan
 
 Firman-Nya: ﴿Sesungguhnya Allah sangat cepat perhitungan-Nya﴾ yakni: Dia menghisab seluruh makhluk sebagaimana Dia menghisab satu jiwa, sebagaimana firman-Nya: ﴿Tidaklah Allah menciptakan dan membangkitkan kamu (dari kubur) melainkan hanyalah seperti (menciptakan dan membangkitkan) satu jiwa saja﴾ [Luqman: 28], dan Dia [Ta'ala] [[Tambahan dari S.]] berfirman: ﴿Dan perintah Kami hanyalah satu perkataan seperti kejapan mata﴾ [Al-Qamar: 50].
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part158_blok1571-1580.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part158_blok1571-1580.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1573)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part158_blok1571-1580.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part158_blok1571-1580.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1573)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -554,7 +554,7 @@ Al-A'masy berkata dari Sa'id bin Jubair, dari Ibnu 'Abbas [radhiyallahu 'anhuma]
 
 Tafsir Ibnu 'Abbas terhadap ayat ini serupa dengan firman-Nya Ta'ala: ﴿Agar Dia memberi balasan kepada orang-orang yang berbuat jahat terhadap apa yang telah mereka kerjakan dan memberi balasan kepada orang-orang yang berbuat baik dengan pahala yang lebih baik (surga)﴾ [An-Najm: 31] [[Dalam S: "liyajziya" (dengan bentuk kata yang berbeda).]]. Dan firman-Nya: ﴿Dan orang-orang yang mereka seru selain Dia﴾ yakni: berupa berhala, patung, dan sekutu-sekutu, ﴿tidak dapat menghukum dengan sesuatu pun﴾ yakni: tidak memiliki apa pun dan tidak memutuskan apa pun. ﴿Sesungguhnya Allah, Dialah Yang Maha Mendengar lagi Maha Melihat﴾ yakni: Maha Mendengar ucapan makhluk-Nya, Maha Melihat mereka; Dia memberi petunjuk kepada siapa yang Dia kehendaki dan menyesatkan siapa yang Dia kehendaki, dan Dia adalah Hakim Yang Maha Adil dalam semua itu.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part158_blok1571-1580.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part158_blok1571-1580.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1574)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part158_blok1571-1580.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part158_blok1571-1580.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1574)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -574,7 +574,7 @@ Allah Ta'ala berfirman: Tidakkah orang-orang yang mendustakan risalahmu, wahai M
 
 Kemudian Allah menyebutkan sebab Dia menyiksa mereka dan dosa-dosa yang mereka lakukan dan perbuat, lalu Dia berfirman: ﴿Yang demikian itu adalah karena telah datang kepada mereka para rasul mereka dengan membawa bukti-bukti yang nyata﴾ yakni: dengan dalil-dalil yang jelas dan bukti-bukti yang pasti, ﴿lalu mereka kafir﴾ yakni: meskipun ada penjelasan dan bukti ini, mereka tetap kafir dan mengingkari, ﴿maka Allah menyiksa mereka﴾ yakni: membinasakan mereka dan menghancurkan atas mereka, dan bagi orang-orang kafir (balasan) yang serupa, ﴿sesungguhnya Dia Maha Kuat lagi sangat keras hukuman-Nya﴾ yakni: Pemilik kekuatan yang agung dan cengkeraman yang dahsyat, dan Dia ﴿sangat keras hukuman-Nya﴾ yakni: hukuman-Nya pedih, keras, dan menyakitkan. Semoga Allah melindungi kita darinya.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part158_blok1571-1580.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part158_blok1571-1580.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1575)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part158_blok1571-1580.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part158_blok1571-1580.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1575)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -626,7 +626,7 @@ Kebanyakan ulama membaca: "an yubaddila dinakum wa an yuzhhira fil ardhil fasad"
 
 Musa berkata: ﴿Sesungguhnya aku berlindung kepada Rabb-ku dan Rabb-mu dari setiap orang yang menyombongkan diri yang tidak beriman kepada hari perhitungan﴾ yakni: ketika sampai kepadanya ucapan Fir'aun: ﴿Biarkanlah aku membunuh Musa﴾, Musa berkata: Aku memohon perlindungan kepada Allah dan berlindung kepada-Nya dari kejahatannya dan kejahatan orang-orang semacamnya; karena itu ia berkata: ﴿Sesungguhnya aku berlindung kepada Rabb-ku dan Rabb-mu﴾ wahai orang-orang yang diajak bicara, ﴿dari setiap orang yang menyombongkan diri﴾ yakni: dari (menerima) kebenaran, lagi berdosa, ﴿yang tidak beriman kepada hari perhitungan﴾. Karena itu dalam hadits dari Abu Musa radhiyallahu 'anhu, bahwa Rasulullah ﷺ apabila takut kepada suatu kaum, beliau berdoa: "Ya Allah, kami berlindung kepada-Mu dari kejahatan mereka, dan kami menjadikan-Mu (penahan) di leher-leher mereka." [[Diriwayatkan oleh Ahmad dalam Musnad-nya (4/414).]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part158_blok1571-1580.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part158_blok1571-1580.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1576)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part158_blok1571-1580.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part158_blok1571-1580.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1576)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -702,7 +702,7 @@ Kemudian laki-laki mukmin itu berkata memperingatkan kaumnya akan lenyapnya nikm
 
 Maka ucapannya: ﴿Aku tidak mengemukakan kepadamu melainkan apa yang aku pandang baik﴾ adalah dusta dan kebohongan; ia mengkhianati Allah, Rasul-Nya, dan rakyatnya, menipu mereka dan tidak menasihati mereka. Demikian pula ucapannya: ﴿Dan aku tidak menunjukkan kepadamu selain jalan yang benar﴾ yakni: aku tidak mengajak kalian kecuali kepada jalan kebenaran, kejujuran, dan petunjuk. Ia pun berdusta dalam hal itu, meskipun kaumnya menaatinya dan mengikutinya. Allah Ta'ala berfirman: ﴿Maka mereka mengikuti perintah Fir'aun, padahal perintah Fir'aun sekali-kali bukanlah (perintah) yang benar﴾ [Hud: 97], dan Dia Ta'ala berfirman: ﴿Dan Fir'aun telah menyesatkan kaumnya dan tidak memberi petunjuk﴾ [Thaha: 79]. Dan dalam hadits: "Tidaklah seorang pemimpin meninggal pada hari ia meninggal dalam keadaan menipu rakyatnya, melainkan ia tidak akan mencium bau surga, padahal baunya tercium dari jarak perjalanan lima ratus tahun." [[Diriwayatkan oleh Al-Bukhari dalam Shahih-nya no. (7150, 7151) dan Muslim dalam Shahih-nya no. (142) dengan redaksi serupa dari hadits Ma'qil bin Yasar radhiyallahu 'anhu.]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part158_blok1571-1580.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part158_blok1571-1580.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1577)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part158_blok1571-1580.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part158_blok1571-1580.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1577)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -774,7 +774,7 @@ Ibnu Abi Hatim meriwayatkan dari 'Ikrimah -dan dihikayatkan dari Asy-Sya'bi- bah
 
 Abu 'Imran Al-Jauni dan Qatadah berkata: Tanda para jabbar adalah membunuh tanpa hak.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part158_blok1571-1580.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part158_blok1571-1580.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1578)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part158_blok1571-1580.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part158_blok1571-1580.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1578)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -798,7 +798,7 @@ Allah Ta'ala berfirman mengabarkan tentang Fir'aun, kesombongannya, pembangkanga
 
 Firman-Nya: ﴿Barangkali aku dapat mencapai pintu-pintu, (yaitu) pintu-pintu langit﴾. Sa'id bin Jubair dan Abu Shalih berkata: (Maksudnya) pintu-pintu langit. Dikatakan pula: jalan-jalan langit. ﴿Agar aku dapat melihat Tuhan Musa, dan sesungguhnya aku benar-benar menyangka dia seorang pendusta﴾. Ini termasuk kekafiran dan pembangkangannya, bahwa ia mendustakan Musa dalam pengakuan bahwa Allah 'Azza wa Jalla telah mengutusnya kepadanya. Allah Ta'ala berfirman: ﴿Demikianlah dijadikan Fir'aun memandang baik perbuatan buruknya, dan ia dihalangi dari jalan (yang benar)﴾ yakni: dengan perbuatannya ini ia ingin membuat rakyat mengira bahwa ia melakukan sesuatu yang dengannya ia dapat mencapai pendustaan Musa 'alaihis salam; karena itu Allah Ta'ala berfirman: ﴿Dan tipu daya Fir'aun itu tidak lain hanyalah dalam kebinasaan﴾. Ibnu 'Abbas [radhiyallahu 'anhuma] [[Tambahan dari S.]] dan Mujahid berkata: Maksudnya tidak lain hanyalah dalam kerugian.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part158_blok1571-1580.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part158_blok1571-1580.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1579)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part158_blok1571-1580.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part158_blok1571-1580.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1579)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -822,7 +822,7 @@ Bukan seperti Fir'aun yang berdusta dalam ucapannya: ﴿Dan aku tidak menunjukka
 
 Kemudian ia menanamkan sikap zuhud pada mereka terhadap dunia yang [telah] [[Tambahan dari T, S, dan A.]] mereka utamakan di atas akhirat, dan yang menghalangi mereka dari membenarkan utusan Allah, Musa [ﷺ] [[Tambahan dari T.]]. Maka ia berkata: ﴿Wahai kaumku, sesungguhnya kehidupan dunia ini hanyalah kesenangan (sementara)﴾ yakni: sedikit, fana, dan dalam waktu dekat akan pergi [dan lenyap] [[Tambahan dari T.]] serta musnah, ﴿dan sesungguhnya akhirat itulah negeri yang kekal﴾ yakni: negeri yang tidak ada kefanaan baginya, tidak ada perpindahan darinya dan tidak ada kepergian darinya ke tempat lain; (penghuninya) bisa dalam kenikmatan atau dalam Jahim. Karena itu ia berkata: ﴿Barang siapa mengerjakan perbuatan jahat, maka ia tidak akan dibalas melainkan sebanding dengan kejahatan itu﴾ yakni: satu balasan yang sepadan, ﴿dan barang siapa mengerjakan amal saleh, baik laki-laki maupun perempuan, sedang ia dalam keadaan beriman, maka mereka itu masuk surga, mereka diberi rezeki di dalamnya tanpa hisab﴾ yakni: tidak dibatasi oleh ukuran balasan, bahkan Allah memberinya pahala yang banyak, tidak ada habisnya dan tidak ada berakhirnya.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part158_blok1571-1580.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part158_blok1571-1580.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1580)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part158_blok1571-1580.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part158_blok1571-1580.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1580)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -970,7 +970,7 @@ Al-Imam Ahmad berkata: Telah menceritakan kepada kami Ishaq, telah mengabarkan k
 
 Diriwayatkan oleh keduanya (Al-Bukhari dan Muslim) dalam Ash-Shahihain dari hadits Malik dengan sanad itu. [[Al-Musnad (2/113), Shahih Al-Bukhari no. (1379), dan Shahih Muslim no. (2866).]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part159_blok1581-1590.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part159_blok1581-1590.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1581)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part159_blok1581-1590.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part159_blok1581-1590.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1581)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -994,7 +994,7 @@ Allah Ta'ala mengabarkan tentang saling bantah dan bertengkarnya penghuni neraka
 
 ﴿Dan berkatalah orang-orang yang berada dalam neraka kepada penjaga-penjaga neraka Jahannam: Mohonkanlah kepada Rabb-mu supaya Dia meringankan azab dari kami barang sehari saja﴾. Ketika mereka mengetahui bahwa Allah Subhanahu tidak akan mengabulkan permintaan mereka dan tidak mendengar doa mereka, bahkan Dia telah berfirman: ﴿Tinggallah dengan hina di dalamnya, dan janganlah kamu berbicara dengan-Ku﴾ [Al-Mu'minun: 108], mereka meminta kepada para penjaga -yang bagaikan penjaga pintu [[Dalam T dan A: "bagaikan sipir".]] bagi penghuni neraka- agar mendoakan kepada Allah supaya Dia meringankan dari orang-orang kafir, meski satu hari saja dari azab. Maka para penjaga menjawab mereka dengan menolak: ﴿Bukankah telah datang kepadamu rasul-rasulmu dengan membawa bukti-bukti yang nyata?﴾ yakni: bukankah hujjah-hujjah telah ditegakkan atas kalian di dunia melalui lisan para rasul? ﴿Mereka menjawab: Benar, telah datang. Para penjaga berkata: Berdoalah kamu (sendiri)﴾ yakni: kalian untuk diri kalian sendiri; kami tidak akan mendoakan untuk kalian, tidak mendengarkan kalian, tidak menginginkan keselamatan kalian, dan kami berlepas diri dari kalian. Kemudian kami beritahukan kepada kalian bahwa sama saja, baik kalian berdoa maupun tidak, tidak akan dikabulkan untuk kalian dan tidak akan diringankan dari kalian; karena itu mereka berkata [[Dalam T: "ia berkata".]]: ﴿Dan doa orang-orang kafir itu tidak lain hanyalah sia-sia﴾ yakni: tidak lain hanyalah lenyap, tidak diterima dan tidak dikabulkan.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part159_blok1581-1590.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part159_blok1581-1590.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1582)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part159_blok1581-1590.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part159_blok1581-1590.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1582)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -1090,7 +1090,7 @@ Ka'b dan Abul 'Aliyah berkata: Ayat ini turun tentang orang-orang Yahudi: ﴿Ses
 
 Ini adalah pendapat yang aneh, dan di dalamnya ada pemaksaan yang jauh, meskipun Ibnu Abi Hatim telah meriwayatkannya dalam kitabnya, wallahu a'lam.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part159_blok1581-1590.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part159_blok1581-1590.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1583)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part159_blok1581-1590.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part159_blok1581-1590.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1583)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -1118,7 +1118,7 @@ Kemudian Dia berfirman: ﴿Sesungguhnya hari kiamat itu pasti akan datang﴾ [[D
 
 Ibnu Abi Hatim berkata: Telah menceritakan kepada kami Muhammad bin 'Abdillah bin 'Abdil Hakam, telah menceritakan kepada kami Asyhab, telah menceritakan kepada kami Malik, dari [[Dalam T: "Ibnu Abi Hatim meriwayatkan dari".]] seorang syekh tua dari penduduk Yaman -yang datang dari sana-, ia berkata: Aku mendengar bahwa apabila kiamat telah dekat, bala bencana atas manusia menjadi keras, dan panas matahari menjadi menyengat.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part159_blok1581-1590.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part159_blok1581-1590.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1584)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part159_blok1581-1590.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part159_blok1581-1590.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1584)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -1206,7 +1206,7 @@ Telah menceritakan kepada kami Yahya bin Sa'id, dari Ibnu 'Ajlan, telah mencerit
 
 Ibnu Abi Hatim berkata: Telah menceritakan kepada kami 'Ali bin Al-Husain, telah menceritakan kepada kami Abu Bakr bin Muhammad bin Yazid bin Khunais: Aku mendengar ayahku menceritakan dari Wuhaib [[Dalam T: "Ibnu Abi Hatim meriwayatkan dengan sanadnya dari Wuhaib".]] bin Al-Ward: Telah menceritakan kepadaku seorang laki-laki, ia berkata: Pada suatu hari aku berjalan di negeri Romawi, lalu aku mendengar suara tanpa wujud dari puncak sebuah gunung yang berkata: "Wahai Rabb, aku heran kepada orang yang mengenal-Mu, bagaimana ia berharap kepada selain-Mu! Wahai Rabb, aku heran kepada orang yang mengenal-Mu, bagaimana ia meminta hajat-hajatnya kepada selain-Mu." -Ia berkata: Kemudian aku pergi, lalu datanglah malapetaka yang besar.- Ia berkata: Kemudian ia mengulangi untuk kedua kalinya dan berkata: "Wahai Rabb, aku heran kepada orang yang mengenal-Mu, bagaimana ia berani melakukan sesuatu yang mendatangkan murka-Mu demi meridhai [[Dalam T dan S: "demi keridhaan".]] selain-Mu." Wuhaib berkata: Inilah malapetaka yang besar itu. Ia berkata: Maka aku berseru kepadanya: "Apakah engkau jin atau manusia?" Ia menjawab: "Bahkan manusia. Sibukkanlah dirimu dengan apa yang bermanfaat bagimu, dan tinggalkan apa yang tidak bermanfaat bagimu."
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part159_blok1581-1590.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part159_blok1581-1590.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1585)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part159_blok1581-1590.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part159_blok1581-1590.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1585)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -1258,7 +1258,7 @@ Kemudian ia meriwayatkan dari Muhammad bin 'Ali bin Al-Hasan bin Syaqiq, dari ay
 
 Abu Usamah dan lainnya berkata dari Isma'il bin Abi Khalid, dari Sa'id bin Jubair, ia berkata: Apabila engkau membaca: ﴿maka sembahlah Allah dengan memurnikan ibadah kepada-Nya﴾ [Ghafir: 14], maka ucapkanlah: "La ilaha illallah", dan ucapkan sesudahnya: "Alhamdulillahi Rabbil 'alamin". Kemudian ia membaca ayat ini: ﴿maka sembahlah Dia dengan memurnikan ibadah kepada-Nya. Segala puji bagi Allah, Rabb semesta alam﴾.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part159_blok1581-1590.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part159_blok1581-1590.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1586)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part159_blok1581-1590.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part159_blok1581-1590.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1586)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -1278,7 +1278,7 @@ Allah Ta'ala berfirman: Katakanlah, wahai Muhammad, kepada orang-orang musyrik i
 
 Kemudian Dia berfirman: ﴿Dialah yang menghidupkan dan mematikan﴾ yakni: Dialah satu-satunya yang melakukan hal itu, tidak ada seorang pun selain Dia yang mampu melakukannya, ﴿maka apabila Dia menetapkan suatu urusan, Dia hanya berkata kepadanya: Jadilah! Maka jadilah ia﴾ yakni: tidak ada yang menyelisihi-Nya dan tidak ada yang menghalangi-Nya, bahkan apa yang Dia kehendaki pasti terjadi [tanpa dapat dielakkan] [[Tambahan dari S dan A.]].
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part159_blok1581-1590.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part159_blok1581-1590.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1587)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part159_blok1581-1590.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part159_blok1581-1590.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1587)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -1322,7 +1322,7 @@ Firman-Nya: ﴿Kemudian dikatakan kepada mereka: Di manakah berhala-berhala yang
 
 Firman-Nya: ﴿Yang demikian itu disebabkan kamu selalu bergembira ria di muka bumi dengan tidak benar dan disebabkan kamu selalu bersuka ria (dalam kemaksiatan)﴾ yakni: para malaikat berkata kepada mereka: Apa yang kalian alami ini adalah balasan atas kegembiraan kalian di dunia dengan tidak benar, kesombongan, kecongkakan, dan kekufuran kalian, ﴿Masukilah pintu-pintu neraka Jahannam, sedang kamu kekal di dalamnya; maka itulah seburuk-buruk tempat bagi orang-orang yang menyombongkan diri﴾ yakni: seburuk-buruk tempat tinggal dan tempat istirahat yang di dalamnya ada kehinaan dan azab yang keras, bagi orang yang menyombongkan diri dari ayat-ayat Allah dan dari mengikuti dalil-dalil dan hujjah-hujjah-Nya.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part159_blok1581-1590.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part159_blok1581-1590.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1588)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part159_blok1581-1590.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part159_blok1581-1590.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1588)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -1358,7 +1358,7 @@ Kemudian Dia berfirman menghibur beliau: ﴿Dan sesungguhnya telah Kami utus beb
 
 Firman-Nya: ﴿Tidak ada seorang rasul pun membawa suatu mukjizat, melainkan dengan izin Allah﴾ yakni: tidak mungkin bagi seorang pun dari para rasul mendatangkan kepada kaumnya sesuatu yang melampaui kebiasaan, kecuali jika Allah mengizinkannya [[Dalam A: "kecuali dengan izin Allah".]] untuk itu, lalu hal itu menunjukkan kebenarannya dalam apa yang ia bawa kepada mereka, ﴿maka apabila telah datang perintah Allah﴾ yaitu azab dan siksa-Nya yang meliputi para pendusta ﴿diputuskanlah (semua perkara) dengan adil﴾ sehingga orang-orang mukmin selamat dan orang-orang kafir binasa; karena itu Dia berfirman: ﴿dan ketika itu rugilah orang-orang yang berpegang kepada yang batil﴾
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part159_blok1581-1590.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part159_blok1581-1590.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1589)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part159_blok1581-1590.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part159_blok1581-1590.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1589)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -1382,7 +1382,7 @@ Allah Ta'ala berfirman mengingatkan nikmat-Nya kepada hamba-hamba-Nya, dengan ap
 
 Firman-Nya: ﴿Dan Dia memperlihatkan kepadamu tanda-tanda (kekuasaan)-Nya﴾ yakni: hujjah-hujjah dan burhan-burhan-Nya di ufuk-ufuk dan pada diri kalian sendiri, ﴿maka tanda-tanda (kekuasaan) Allah yang manakah yang kamu ingkari?﴾ yakni: kalian tidak sanggup mengingkari satu pun dari tanda-tanda-Nya, kecuali jika kalian bersikap keras kepala dan sombong.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part159_blok1581-1590.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part159_blok1581-1590.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1590)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part159_blok1581-1590.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part159_blok1581-1590.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1590)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -1418,7 +1418,7 @@ As-Suddi berkata: Mereka bergembira dengan ilmu yang ada pada mereka karena kebo
 
 Akhir tafsir "Surah Ghafir [[Dalam S: "Al-Mu'min".]]", walillahil hamd wal minnah.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part160_blok1591-1600.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part160_blok1591-1600.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1591)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part160_blok1591-1600.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part160_blok1591-1600.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1591)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 

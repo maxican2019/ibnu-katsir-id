@@ -1,7 +1,7 @@
 # Surat 35. Fathir (فاطر)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1465 · QS 35:1
@@ -46,7 +46,7 @@ Az-Zuhri dan Ibnu Juraij berkata mengenai firman-Nya, “Dia menambahkan pada ci
 
 Dalam bacaan yang syadz terdapat bacaan, “Dia menambahkan pada tenggorokan,” dengan huruf ha yang tidak bertitik. Allah lebih mengetahui.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part147_blok1461-1470.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part147_blok1461-1470.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1465)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part147_blok1461-1470.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part147_blok1461-1470.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1465)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -78,7 +78,7 @@ Ayat ini serupa dengan firman Allah Ta'ala, “Jika Allah menimpakan suatu kemud
 
 Imam Malik berkata, “Apabila hujan turun, Abu Hurairah biasa berkata, ‘Kami diberi hujan oleh bintang al-Fath,’ kemudian ia membaca ayat ini: ‘Apa saja rahmat yang Allah bukakan bagi manusia, tidak ada yang dapat menahannya; dan apa saja yang Dia tahan, tidak ada yang dapat melepaskannya sesudah itu. Dia Mahaperkasa lagi Mahabijaksana.’” Ibnu Abi Hatim juga meriwayatkannya dari Yunus, dari Ibnu Wahb, dari Malik. [[Dalam naskah A: "dengan beribadah hanya kepada-Nya".]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part147_blok1461-1470.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part147_blok1461-1470.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1466)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part147_blok1461-1470.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part147_blok1461-1470.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1466)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -94,7 +94,7 @@ _Terjemahan: manual, status done; tinjauan: machine._
 
 Allah Ta'ala mengingatkan hamba-hamba-Nya dan membimbing mereka agar menjadikan hal itu sebagai dalil atas keesaan-Nya, yaitu dengan mengkhususkan ibadah hanya kepada-Nya. Sebagaimana Dia sendiri yang menciptakan dan memberikan rezeki, demikian pula ibadah harus dikhususkan hanya kepada-Nya dan tidak boleh dipersekutukan dengan selain-Nya, baik berhala, tandingan, maupun patung sesembahan. Karena itulah Allah berfirman, “Tidak ada tuhan yang berhak disembah selain Dia. Maka, bagaimana kalian dapat dipalingkan?” Maksudnya, bagaimana kalian dapat dipalingkan dari kebenaran setelah penjelasan ini dan setelah bukti yang nyata ini, sementara kalian masih menyembah tandingan-tandingan dan berhala-berhala? [[Dalam naskah S dan A: "bagaimana kalian dapat dipalingkan".]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part147_blok1461-1470.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part147_blok1461-1470.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1467)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part147_blok1461-1470.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part147_blok1461-1470.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1467)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -122,7 +122,7 @@ Kemudian Allah Ta'ala menjelaskan permusuhan Iblis terhadap anak cucu Adam. Dia 
 
 [Sebagian ulama berkata, “Di balik seruan ini terdapat teguran yang sangat halus. Seolah-olah Allah berfirman, ‘Sesungguhnya Aku memusuhi Iblis demi kepentingan ayah kalian dan demi kepentingan kalian sendiri. Lalu, bagaimana mungkin pantas bagi kalian untuk menjadikannya sebagai kawan? Justru yang layak bagi kalian adalah memusuhinya, menentangnya, dan tidak menaatinya.’”] [[Tambahan dalam naskah T dan A.]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part147_blok1461-1470.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part147_blok1461-1470.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1468)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part147_blok1461-1470.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part147_blok1461-1470.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1468)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -154,7 +154,7 @@ Kemudian ia berkata: Yahya bin Abdak al-Qazwini telah menceritakan kepada kami, 
 
 Hadis ini juga sangat ganjil.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part147_blok1461-1470.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part147_blok1461-1470.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1469)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part147_blok1461-1470.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part147_blok1461-1470.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1469)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -342,7 +342,7 @@ Ibnu Abi Hatim berkata: Ali bin al-Husain telah menceritakan kepada kami, al-Wal
 
 Firman-Nya, “Sesungguhnya hal itu mudah bagi Allah.” Maksudnya, hal itu mudah bagi-Nya. Pengetahuan-Nya mengenai perkara tersebut dan perinciannya pada seluruh makhluk-Nya juga mudah bagi-Nya. Sesungguhnya ilmu-Nya meliputi semua itu, dan tidak ada sesuatu pun yang tersembunyi dari-Nya.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part147_blok1461-1470.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part147_blok1461-1470.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1470)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part147_blok1461-1470.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part147_blok1461-1470.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1470)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -382,7 +382,7 @@ Mujahid berkata, “Angin membelah lautan bagi kapal-kapal; dan angin itu hanya 
 
 Mengenai firman-Nya, “Agar kamu mencari sebagian karunia-Nya,” yakni melalui perjalanan dagang kalian dari satu negeri ke negeri lain, dan dari satu wilayah ke wilayah lain. “Dan agar kamu bersyukur,” yakni agar kalian bersyukur kepada Tuhan kalian atas penundukan makhluk yang agung ini untuk kalian, yaitu laut. Kalian dapat mengarunginya sesuai kehendak kalian dan pergi ke mana pun kalian inginkan. Tidak ada sesuatu pun darinya yang menghalangi kalian. Bahkan, dengan kekuasaan-Nya, Dia telah menundukkan bagi kalian segala yang ada di langit dan di bumi. Semuanya merupakan bagian dari karunia dan rahmat-Nya.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part148_blok1471-1480.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part148_blok1471-1480.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1471)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part148_blok1471-1480.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part148_blok1471-1480.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1471)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -426,7 +426,7 @@ Mengenai firman-Nya, “Dan tidak ada yang dapat memberitahukan kepadamu seperti
 
 Qatadah berkata, “Yang dimaksud adalah diri-Nya sendiri, Mahasuci dan Mahatinggi. Sesungguhnya Dia pasti paling mengetahui apa yang akan terjadi.”
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part148_blok1471-1480.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part148_blok1471-1480.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1472)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part148_blok1471-1480.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part148_blok1471-1480.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1472)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -466,7 +466,7 @@ Ikrimah berkata mengenai firman-Nya, “Dan jika seseorang yang berat bebannya m
 
 Kemudian Dia berfirman, “Sesungguhnya engkau hanya dapat memberi peringatan kepada orang-orang yang takut kepada Tuhannya sekalipun mereka tidak melihat-Nya dan yang mendirikan salat.” Maksudnya, orang-orang yang memiliki pandangan dan akal sehatlah yang mengambil pelajaran dari apa yang engkau bawa, yaitu mereka yang takut kepada Tuhannya dan melaksanakan apa yang Dia perintahkan. “Barang siapa menyucikan dirinya, sesungguhnya ia menyucikan diri untuk kebaikan dirinya sendiri.” Artinya, siapa yang beramal saleh, manfaat amalnya akan kembali kepada dirinya sendiri. “Dan kepada Allah-lah tempat kembali.” Maksudnya, kepada-Nya tempat kembali dan kesudahan. Dia Mahacepat perhitungan-Nya dan akan membalas setiap orang sesuai amalnya: jika baik, balasannya baik; jika buruk, balasannya buruk.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part148_blok1471-1480.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part148_blok1471-1480.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1473)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part148_blok1471-1480.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part148_blok1471-1480.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1473)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -510,7 +510,7 @@ Firman Allah Tabaraka wa Ta'ala, “Jika mereka mendustakanmu, sungguh orang-ora
 
 “Kemudian Aku menghukum orang-orang yang kafir.” Artinya, meskipun semua bukti itu telah datang, mereka tetap mendustakan para rasul yang membawa bukti-bukti tersebut. Maka Aku menghukum mereka dengan azab dan hukuman yang keras. “Maka bagaimana (pedihnya) kemurkaan-Ku?” Maksudnya, bagaimana engkau melihat penolakan-Ku terhadap mereka, yang sangat besar, keras, dan dahsyat?
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part148_blok1471-1480.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part148_blok1471-1480.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1474)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part148_blok1471-1480.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part148_blok1471-1480.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1474)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -598,7 +598,7 @@ Ahmad bin Shalih Al-Mishri berkata, “Maksudnya, rasa takut kepada Allah tidak 
 
 Sufyan Ats-Tsauri meriwayatkan dari Abu Hayyan At-Tamimi, dari seseorang, ia berkata, “Dahulu dikatakan bahwa ulama ada tiga golongan: orang yang mengenal Allah dan mengetahui perintah Allah; orang yang mengenal Allah tetapi tidak mengetahui perintah Allah; serta orang yang mengetahui perintah Allah tetapi tidak mengenal Allah. Orang yang mengenal Allah sekaligus mengetahui perintah Allah ialah orang yang takut kepada Allah dan mengetahui batas-batas hukum serta kewajiban-kewajiban. Orang yang mengenal Allah tetapi tidak mengetahui perintah Allah ialah orang yang takut kepada Allah, tetapi tidak mengetahui batas-batas hukum dan kewajiban-kewajiban. Adapun orang yang mengetahui perintah Allah tetapi tidak mengenal Allah ialah orang yang mengetahui batas-batas hukum dan kewajiban-kewajiban, tetapi tidak takut kepada Allah Azza wa Jalla.”
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part148_blok1471-1480.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part148_blok1471-1480.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1475)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part148_blok1471-1480.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part148_blok1471-1480.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1475)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -622,7 +622,7 @@ Qatadah berkata, “Dahulu Mutharrif rahimahullah, apabila membaca ayat ini, men
 
 Imam Ahmad berkata: Telah menceritakan kepada kami Abu Abdurrahman, telah menceritakan kepada kami Haywah, telah menceritakan kepada kami Salim bin Ghailan bahwa ia mendengar Darrāj Abu As-Samh bercerita dari Abu Al-Haitsam, dari Abu Sa'id Al-Khudri radhiyallahu anhu, bahwa ia mendengar Rasulullah ﷺ bersabda, “Sesungguhnya apabila Allah Ta'ala meridai seorang hamba, Dia memujinya dengan tujuh macam kebaikan yang tidak pernah dikerjakannya. Dan apabila Dia murka kepada seorang hamba, Dia memujinya dengan tujuh macam keburukan yang tidak pernah dikerjakannya.” Hadis ini sangat ganjil. [Musnad Ahmad (3/38). Darrāj memiliki sejumlah riwayat mungkar, dan periwayatannya dari Abu Al-Haitsam lemah.]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part148_blok1471-1480.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part148_blok1471-1480.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1476)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part148_blok1471-1480.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part148_blok1471-1480.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1476)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -642,7 +642,7 @@ Allah Ta'ala berfirman, “Dan Kitab yang Kami wahyukan kepadamu,” wahai Muham
 
 “Sesungguhnya Allah benar-benar Maha Mengetahui lagi Maha Melihat hamba-hamba-Nya.” Artinya, Dia Maha Mengetahui keadaan mereka dan Maha Melihat siapa yang pantas memperoleh keutamaan yang Dia berikan melebihi yang lain. Karena itu, Dia mengutamakan para nabi dan rasul di atas seluruh manusia, mengutamakan sebagian nabi di atas sebagian yang lain, mengangkat sebagian mereka beberapa derajat, dan menjadikan kedudukan Muhammad ﷺ berada di atas mereka semua. Semoga selawat Allah tercurah kepada mereka seluruhnya.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part148_blok1471-1480.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part148_blok1471-1480.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1477)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part148_blok1471-1480.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part148_blok1471-1480.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1477)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -778,7 +778,7 @@ Hadis ini diriwayatkan oleh Abu Dawud, At-Tirmidzi, dan Ibnu Majah melalui hadis
 
 Telah disebutkan sebelumnya pada awal Surah Thaha hadis Tsa'labah bin Al-Hakam dari Rasulullah ﷺ, beliau bersabda, “Pada hari Kiamat Allah Ta'ala berfirman kepada para ulama, ‘Sesungguhnya Aku tidak menempatkan ilmu dan hukum-Ku pada diri kalian melainkan karena Aku hendak mengampuni kalian, apa pun keadaan kalian. Aku tidak mempermasalahkannya.’” [Takhrij hadis ini telah dikemukakan ketika menafsirkan ayat ke-2 Surah Thaha.]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part148_blok1471-1480.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part148_blok1471-1480.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1478)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part148_blok1471-1480.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part148_blok1471-1480.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1478)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -826,7 +826,7 @@ Ath-Thabarani berkata: Telah menceritakan kepada kami Ja'far bin Muhammad Al-Fir
 
 Kata *nashab* dan *lugub* masing-masing digunakan untuk menunjukkan kelelahan. Seakan-akan yang dimaksud dengan meniadakan keduanya dari penghuni surga ialah bahwa tubuh dan roh mereka tidak mengalami kelelahan. Allah lebih mengetahui. Di antara maknanya, dahulu mereka bersungguh-sungguh mengerahkan diri dalam beribadah di dunia. Setelah masuk surga, beban kewajiban itu telah diangkat dari mereka dan mereka berada dalam istirahat yang kekal dan terus-menerus. Allah Ta'ala berfirman, “Makan dan minumlah dengan nikmat karena amal yang telah kalian kerjakan pada hari-hari yang telah lalu.” [Al-Haqqah: 24].
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part148_blok1471-1480.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part148_blok1471-1480.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1479)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part148_blok1471-1480.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part148_blok1471-1480.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1479)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -1011,7 +1011,7 @@ Pendapat ini dipilih oleh Ibnu Jarir dan merupakan pendapat yang lebih jelas, be
 
 Mengenai firman-Nya, “Maka rasakanlah! Tidak ada seorang penolong pun bagi orang-orang zalim,” maksudnya, rasakanlah azab neraka sebagai balasan atas penentangan kalian terhadap para nabi selama masa hidup kalian. Pada hari ini kalian tidak memiliki seorang penolong pun yang dapat menyelamatkan kalian dari azab, hukuman, dan belenggu yang sedang kalian alami.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part148_blok1471-1480.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part148_blok1471-1480.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1480)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part148_blok1471-1480.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part148_blok1471-1480.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1480)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -1031,7 +1031,7 @@ Allah Ta'ala memberitakan pengetahuan-Nya tentang perkara gaib di langit dan bum
 
 Kemudian Dia berfirman, “Dialah yang menjadikan kalian sebagai khalifah-khalifah di bumi.” Artinya, suatu kaum menggantikan kaum lain yang datang sebelumnya, dan suatu generasi menggantikan generasi sebelumnya, sebagaimana firman-Nya, “Dan Dia menjadikan kalian sebagai para penguasa di bumi.” [An-Naml: 62]. “Barang siapa kafir, maka akibat kekafirannya akan menimpa dirinya sendiri.” Artinya, akibat buruk dari kekafirannya itu hanya kembali kepada dirinya sendiri, bukan kepada orang lain. “Dan kekafiran orang-orang kafir tidak menambah bagi mereka di sisi Tuhan mereka selain kemurkaan.” Maksudnya, setiap kali mereka terus-menerus berada dalam kekafiran, Allah semakin membenci mereka. Setiap kali mereka terus berada dalam kekafiran, mereka semakin merugikan diri dan keluarga mereka pada hari Kiamat. Berbeda dengan orang-orang mukmin: semakin panjang umur seseorang di antara mereka dan semakin baik amalnya, semakin tinggi derajat dan kedudukannya di surga, semakin bertambah pahalanya, dan semakin dicintai oleh Pencipta dan Pembentuknya, Tuhan semesta alam. [Mahasuci Zat Yang Menetapkan dan Mengatur, Tuhan semesta alam.]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part149_blok1481-1490.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part149_blok1481-1490.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1481)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part149_blok1481-1490.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part149_blok1481-1490.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1481)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -1079,7 +1079,7 @@ Sanad riwayat ini sahih sampai kepada Ka'b dan Ibnu Mas'ud. Kemudian Ibnu Jarir 
 
 Aku berkata, “Hadis ini terdapat dalam kitab-kitab hadis sahih.” Allah lebih mengetahui. [Aku tidak menemukan hadis ini dalam Shahihain. Hadis yang semakna terdapat dalam Sunan At-Tirmidzi no. 3536, Shahih Ibnu Khuzaimah no. 193, dan Musnad Imam Ahmad (4/240), dari hadis Shafwan bin Assal radhiyallahu anhu. Redaksi Ibnu Khuzaimah berbunyi, “Sesungguhnya di sebelah barat terdapat sebuah pintu tobat yang terbuka. Jarak lebarnya adalah perjalanan tujuh puluh tahun. Pintu itu tidak akan ditutup hingga matahari terbit dari barat.”]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part149_blok1481-1490.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part149_blok1481-1490.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1482)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part149_blok1481-1490.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part149_blok1481-1490.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1482)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -1111,7 +1111,7 @@ Ibnu Abi Hatim berkata: Ali bin Al-Husain menyebutkan, telah menceritakan kepada
 
 Mengenai firman-Nya, “Maka apakah yang mereka tunggu selain berlakunya ketentuan terhadap orang-orang terdahulu?” Maksudnya, mereka menunggu hukuman Allah akibat pendustaan mereka terhadap para rasul dan penentangan mereka terhadap perintah-Nya. “Maka engkau tidak akan mendapati perubahan pada ketetapan Allah.” Artinya, ketetapan itu tidak akan diubah dan diganti. Ketetapan tersebut berlaku pula atas setiap orang yang mendustakan. “Dan engkau tidak akan mendapati penyimpangan pada ketetapan Allah.” Maksudnya, “Apabila Allah menghendaki keburukan terhadap suatu kaum, tidak ada yang dapat menolaknya.” [Ar-Ra'd: 11]. Tidak ada seorang pun yang dapat menyingkap atau mengalihkan keburukan itu dari mereka.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part149_blok1481-1490.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part149_blok1481-1490.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1483)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part149_blok1481-1490.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part149_blok1481-1490.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1483)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -1177,7 +1177,7 @@ Sa'id bin Jubair dan As-Suddi berkata mengenai firman-Nya, “Niscaya Dia tidak 
 
 Akhir Tafsir Surah Fatir. Segala puji dan karunia hanya milik Allah.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part149_blok1481-1490.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part149_blok1481-1490.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1484)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part149_blok1481-1490.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part149_blok1481-1490.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1484)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 

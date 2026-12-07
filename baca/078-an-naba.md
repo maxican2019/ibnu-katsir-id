@@ -1,7 +1,7 @@
 # Surat 78. An-Naba' (النبأ)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1849 · QS 78:1-16
@@ -131,7 +131,7 @@ Ibnu Jarir berkata: Dalam bahasa Arab, kata *ats-tsajj* tidak dikenal sebagai si
 
 Firman-Nya: ﴿Agar dengan air itu Kami menumbuhkan biji-bijian, tumbuh-tumbuhan, dan kebun-kebun yang rimbun.﴾ Maksudnya, agar dengan air yang banyak, baik, bermanfaat, dan diberkahi ini Kami menumbuhkan ﴿biji-bijian﴾ yang disimpan untuk manusia dan hewan ternak, ﴿tumbuh-tumbuhan﴾ yakni tanaman hijau yang dimakan dalam keadaan segar, dan ﴿kebun-kebun﴾ yakni taman-taman dan kebun-kebun dengan buah-buahan yang beraneka ragam, warna yang berbeda-beda, rasa, serta aroma yang bermacam-macam, meskipun semuanya terkumpul di satu bagian bumi. Karena itu, Dia berfirman: ﴿dan kebun-kebun yang rimbun.﴾ Ibnu Abbas dan selainnya berkata: ﴿yang rimbun﴾ berarti saling berhimpitan. Hal ini seperti firman Allah Ta'ala: ﴿Dan di bumi terdapat bidang-bidang tanah yang berdampingan, kebun-kebun anggur, tanaman-tanaman, dan pohon kurma yang bercabang dan yang tidak bercabang. Semuanya disirami dengan air yang sama, tetapi Kami melebihkan sebagian tanaman itu atas sebagian yang lain dalam hal rasanya.﴾ hingga akhir ayat [Ar-Ra'd: 4].
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part185_blok1841-1850.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part185_blok1841-1850.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1849)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part185_blok1841-1850.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part185_blok1841-1850.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1849)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -309,7 +309,7 @@ Ibnu Abi Hatim berkata: Telah menceritakan kepada kami Muhammad bin Muhammad bin
 
 Jisr bin Farqad [[Dalam naskah A: "Hasan".]] adalah perawi hadis yang sangat lemah.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part185_blok1841-1850.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part185_blok1841-1850.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1850)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part185_blok1841-1850.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part185_blok1841-1850.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1850)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -353,7 +353,7 @@ Firman-Nya: ﴿Mereka tidak mendengar perkataan yang sia-sia dan tidak pula perk
 
 Firman-Nya: ﴿Sebagai balasan dari Rabb-mu dan pemberian yang cukup.﴾ Maksudnya, semua yang telah Kami sebutkan itu Allah berikan sebagai balasan kepada mereka dan Dia anugerahkan kepada mereka karena karunia, kemurahan, kebaikan, dan rahmat-Nya. ﴿Pemberian yang cukup﴾ maksudnya, mencukupi, melimpah, menyeluruh, dan banyak. Orang Arab berkata, "Ia memberiku hingga aku merasa cukup," maksudnya, ia mencukupiku. Dari ungkapan ini pula berasal ucapan, "Cukuplah Allah bagiku," yakni Allah mencukupiku.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part186_blok1851-1860.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part186_blok1851-1860.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1851)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part186_blok1851-1860.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part186_blok1851-1860.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1851)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -469,7 +469,7 @@ Firman-Nya: ﴿Sesungguhnya Kami telah memperingatkan kalian tentang azab yang d
 
 [Akhir tafsir Surah "Amma" [[Dalam naskah M: "An-Naba'".]]] [[Tambahan dari naskah M dan A.]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part186_blok1851-1860.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part186_blok1851-1860.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1852)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part186_blok1851-1860.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part186_blok1851-1860.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1852)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 

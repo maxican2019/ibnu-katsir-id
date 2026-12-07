@@ -1,7 +1,7 @@
 # Surat 1. Al-Fatihah (الفاتحة)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1 · QS 1:1
@@ -354,7 +354,7 @@ Ar-Rajim: fa'il bermakna maf'ul, yakni: ia dirajam (dilempari) dan diusir dari s
 
 [[Perkataan penulis diringkas karena terlalu panjang]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part001_blok0001-0010.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part001_blok0001-0010.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part001_blok0001-0010.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part001_blok0001-0010.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -534,7 +534,7 @@ Al-Baghawi menghikayatkan dari Sa'id bin Al-Musayyab bahwa ia berkata: Allah mem
 
 "Padahal pada segala sesuatu ada tanda bagi-Nya, yang menunjukkan bahwa Dia Mahaesa"
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part001_blok0001-0010.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part001_blok0001-0010.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+2)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part001_blok0001-0010.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part001_blok0001-0010.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+2)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -550,7 +550,7 @@ _Terjemahan: claude, status done; tinjauan: machine._
 
 Firman-Nya: ﴿Yang Maha Pengasih lagi Maha Penyayang﴾ pembahasannya telah disebutkan pada (tafsir) basmalah dengan penjelasan yang membuatnya tidak perlu diulang.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part001_blok0001-0010.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part001_blok0001-0010.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+3)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part001_blok0001-0010.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part001_blok0001-0010.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+3)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -598,7 +598,7 @@ Al-Malik pada hakikatnya adalah Allah 'Azza wa Jalla; Allah Ta'ala berfirman: �
 
 Ad-Din adalah balasan dan perhitungan; sebagaimana firman-Nya Ta'ala: ﴿Di hari itu Allah akan memenuhi bagi mereka balasan yang sebenarnya﴾, dan Dia berfirman: ﴿Apakah sesungguhnya kami benar-benar akan diberi balasan?﴾, yakni akan dibalas dan dihisab. Dalam hadits: "Orang yang cerdas adalah yang menghisab (daana) dirinya dan beramal untuk apa yang sesudah kematian", yakni menghisab dirinya sendiri; sebagaimana 'Umar radhiyallahu 'anhu berkata: "Hisablah diri kalian sebelum kalian dihisab, timbanglah diri kalian sebelum kalian ditimbang, dan bersiaplah untuk pemaparan terbesar di hadapan Dzat yang amal kalian tidak tersembunyi bagi-Nya: ﴿Pada hari itu kamu dihadapkan (kepada Rabb-mu); tidak ada sesuatu pun dari kamu yang tersembunyi (bagi Allah)﴾."
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part001_blok0001-0010.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part001_blok0001-0010.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+4)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part001_blok0001-0010.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part001_blok0001-0010.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+4)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -662,7 +662,7 @@ Allah telah menamai Rasul-Nya dengan "hamba-Nya" pada kedudukan-kedudukannya yan
 
 Fakhruddin menghikayatkan dalam tafsirnya dari sebagian mereka: bahwa kedudukan penghambaan (ubudiyyah) lebih mulia daripada kedudukan kerasulan; karena ibadah bersumber [[Dalam A dan W: "تصرفه" (mengalihkannya).]] dari makhluk kepada Al-Haqq, sedangkan kerasulan dari Al-Haqq kepada makhluk. Ia berkata: dan karena Allah yang mengurus kemaslahatan hamba-Nya, sedangkan rasul mengurus kemaslahatan umatnya [[Dalam A: "العبد" (hamba).]]. Pendapat ini keliru, dan pembenarannya juga lemah tanpa hasil; Fakhruddin tidak melemahkannya maupun menolaknya. Sebagian sufi berkata: Ibadah itu adakalanya untuk meraih pahala dan menolak siksa; mereka berkata: ini tidak berarti, karena tujuannya hanya meraih tujuannya sendiri; dan adakalanya untuk kemuliaan dengan menjalankan taklif-taklif Allah Ta'ala, dan ini pun menurut mereka lemah; yang tinggi adalah menyembah Allah karena Dzat-Nya yang suci lagi disifati dengan kesempurnaan. Mereka berkata: karena itu orang yang shalat berkata: Aku shalat karena Allah; seandainya untuk meraih pahala dan menolak [[Dalam A: "ورده" (menolaknya).]] azab, niscaya batal shalatnya. Pendapat itu telah dibantah oleh yang lain, mereka berkata: Ibadah karena Allah 'Azza wa Jalla tidak menafikan bahwa bersamanya orang itu mencari pahala atau menolak azab, sebagaimana dikatakan oleh seorang Arab badui: Adapun aku, aku tidak pandai dalam gumamanmu (dandanah) dan tidak pula gumaman Mu'adz; aku hanya memohon kepada Allah surga dan berlindung kepada-Nya dari neraka. Maka Nabi ﷺ bersabda: "Di sekitarnyalah kami bergumam." [[Diriwayatkan oleh Ahmad dalam Al-Musnad (3/474), Abu Dawud dalam As-Sunan no. (792), dan Ibnu Hibban dalam Shahih-nya no. (514) dari jalur Al-A'masy, dari Abu Shalih, dari Abu Hurairah radhiyallahu 'anhu.]].
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part001_blok0001-0010.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part001_blok0001-0010.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+5)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part001_blok0001-0010.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part001_blok0001-0010.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+5)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -766,7 +766,7 @@ Jawabannya: Bukan. Seandainya ia tidak membutuhkan permohonan hidayah siang dan 
 
 Allah Ta'ala berfirman memerintahkan hamba-hamba-Nya yang beriman agar mengucapkan: ﴿Ya Rabb kami, janganlah Engkau condongkan hati kami kepada kesesatan sesudah Engkau beri petunjuk kepada kami, dan karuniakanlah kepada kami rahmat dari sisi-Mu; sesungguhnya Engkau-lah Maha Pemberi (karunia)﴾. Ash-Shiddiq radhiyallahu 'anhu membaca ayat ini pada rakaat ketiga shalat Maghrib setelah Al-Fatihah secara pelan. Maka makna firman-Nya Ta'ala ﴿Tunjukilah kami jalan yang lurus﴾ adalah: teruskanlah kami di atasnya dan jangan Engkau palingkan kami kepada selainnya.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part001_blok0001-0010.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part001_blok0001-0010.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+6)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part001_blok0001-0010.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part001_blok0001-0010.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+6)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -810,7 +810,7 @@ Sebagian ahli nahwu mengklaim bahwa ﴿ghair﴾ di sini adalah istitsna' (pengec
 
 yakni: seakan-akan engkau seekor unta dari unta-unta Bani Uqaisy; maka mausuf dihapus dan cukup dengan sifatnya [[Dalam Th: "واكتفى بالمضاف إليه" (dan cukup dengan mudhaf ilaih).]]. Demikian pula ﴿bukan (jalan) mereka yang dimurkai﴾
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part001_blok0001-0010.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part001_blok0001-0010.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+7)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part001_blok0001-0010.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part001_blok0001-0010.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+7)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 

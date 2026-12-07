@@ -1,7 +1,7 @@
 # Surat 89. Al-Fajr (الفجر)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1879 · QS 89:1-14
@@ -310,7 +310,7 @@ Ibnu Abi Hatim berkata: Yunus Al-Hadzdza' dan Abu Hamzah majhul, dan Abu Hamzah 
 
 Demikianlah ia menyebutkan atsar ini, dan tidak menyebutkan kelengkapannya.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part188_blok1871-1880.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part188_blok1871-1880.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1879)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part188_blok1871-1880.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part188_blok1871-1880.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1879)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -342,7 +342,7 @@ Abu Dawud berkata: Telah menceritakan kepada kami Muhammad bin Ash-Shabbah bin S
 
 ﴿Dan kamu tidak saling mengajak memberi makan orang miskin﴾ yakni: mereka tidak memerintahkan berbuat baik kepada orang-orang fakir dan miskin, dan sebagian mereka tidak mendorong sebagian yang lain dalam hal itu, ﴿dan kamu memakan harta pusaka﴾ yakni: warisan ﴿dengan cara mencampurbaurkan (yang halal dan yang haram)﴾ yakni: dari arah mana pun harta itu mereka peroleh, dari yang halal maupun yang haram, ﴿dan kamu mencintai harta dengan kecintaan yang berlebihan﴾ yakni: banyak -sebagian mereka menambahkan: yang melampaui batas.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part188_blok1871-1880.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part188_blok1871-1880.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1880)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part188_blok1871-1880.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part188_blok1871-1880.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1880)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -438,7 +438,7 @@ Kemudian ia meriwayatkan dari Abu Sulaiman bin Zabr bahwa ia berkata: Hadits Raw
 
 Akhir tafsir Surah "Al-Fajr" dan segala puji [dan karunia] [[Tambahan dari M dan A.]] bagi Allah.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part189_blok1881-1890.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part189_blok1881-1890.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1881)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part189_blok1881-1890.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part189_blok1881-1890.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1881)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 

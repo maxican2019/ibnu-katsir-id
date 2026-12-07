@@ -1,7 +1,7 @@
 # Surat 85. Al-Buruj (البروج)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1870 · QS 85:1-10
@@ -266,7 +266,7 @@ Dan firman-Nya: ﴿Sesungguhnya orang-orang yang mendatangkan cobaan (bencana, m
 
 ﴿maka bagi mereka azab Jahannam dan bagi mereka azab (neraka) yang membakar﴾ dan itu karena balasan sesuai dengan jenis amal. Al-Hasan Al-Bashri berkata: Lihatlah kemurahan dan kedermawanan ini, mereka membunuh wali-wali-Nya sementara Dia menyeru mereka kepada tobat dan ampunan.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part187_blok1861-1870.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part187_blok1861-1870.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1870)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part187_blok1861-1870.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part187_blok1861-1870.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1870)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -350,7 +350,7 @@ Ath-Thabarani berkata: telah menceritakan kepada kami Muhammad bin Utsman bin Ab
 
 Akhir tafsir surah "Al-Buruj" dan segala puji bagi Allah [[Dalam A: "dan Allah lebih mengetahui".]] .
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part188_blok1871-1880.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part188_blok1871-1880.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1871)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part188_blok1871-1880.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part188_blok1871-1880.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1871)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 

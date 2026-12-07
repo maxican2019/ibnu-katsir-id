@@ -1,7 +1,7 @@
 # Surat 42. Asy-Syura (الشورى)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1606 · QS 42:1-6
@@ -102,7 +102,7 @@ Firman-Nya: ﴿Ketahuilah, sesungguhnya Allah Dialah Yang Maha Pengampun lagi Ma
 
 Firman-Nya: ﴿Dan orang-orang yang mengambil pelindung-pelindung selain Allah﴾ yakni: orang-orang musyrik, ﴿Allah mengawasi (perbuatan) mereka﴾ yakni: menjadi saksi atas amal-amal mereka, menghitung dan mencatatnya satu per satu, dan Dia akan membalas mereka atasnya dengan balasan yang paling sempurna. ﴿Dan kamu bukanlah orang yang diserahi mengawasi mereka﴾ yakni: engkau hanyalah seorang pemberi peringatan, dan Allah Maha Pemelihara atas segala sesuatu.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part161_blok1601-1610.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part161_blok1601-1610.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1606)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part161_blok1601-1610.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part161_blok1601-1610.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1606)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -194,7 +194,7 @@ Firman-Nya: ﴿Dan kalau Allah menghendaki, niscaya Dia menjadikan mereka satu u
 
 Ibnu Jarir berkata: Telah menceritakan kepadaku Yunus, telah mengabarkan kepada kami Ibnu Wahb, telah mengabarkan kepadaku 'Amr bin Al-Harits, dari Abu Suwaid, bahwa Ibnu Hujairah menceritakan kepadanya: bahwa telah sampai kepadanya [[Dalam T: "Ibnu Jarir meriwayatkan dengan sanadnya".]] bahwa Musa 'alaihis salam berkata: "Wahai Rabb, makhluk-Mu yang telah Engkau ciptakan [[Dalam T: "yang" (bentuk tunggal).]] itu, Engkau jadikan sebagian dari mereka di surga dan sebagian di neraka; mengapa tidak Engkau masukkan semuanya ke dalam surga?!" Maka Dia berfirman: "Wahai Musa, angkatlah lenganmu." Ia pun mengangkatnya, lalu berkata: "Aku telah mengangkatnya." Dia berfirman: "Angkatlah." Ia mengangkatnya, tidak menyisakan sesuatu pun, lalu berkata: "Wahai Rabb, aku telah mengangkatnya." Dia berfirman: "Angkatlah." Ia berkata: "Aku telah mengangkat, kecuali yang tidak ada kebaikan padanya." Dia berfirman: "Demikian pula Aku memasukkan seluruh makhluk-Ku ke dalam surga, kecuali yang tidak ada kebaikan padanya."
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part161_blok1601-1610.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part161_blok1601-1610.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1607)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part161_blok1601-1610.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part161_blok1601-1610.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1607)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -258,7 +258,7 @@ Dikatakan pula: "fi" bermakna "ba'" (dengan), yakni: Dia mengembangbiakkan kalia
 
 Firman-Nya: ﴿Kepunyaan-Nyalah perbendaharaan langit dan bumi﴾ telah dikemukakan tafsirnya dalam "Surah Az-Zumar", dan ringkasnya bahwa Dialah Yang mengatur lagi Yang memutuskan pada keduanya, ﴿Dia melapangkan rezeki bagi siapa yang Dia kehendaki dan menyempitkannya﴾ yakni: Dia melapangkan bagi siapa yang Dia kehendaki dan menyempitkan bagi siapa yang Dia kehendaki, dan milik-Nya hikmah dan keadilan yang sempurna, ﴿Sesungguhnya Dia Maha Mengetahui segala sesuatu﴾
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part161_blok1601-1610.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part161_blok1601-1610.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1608)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part161_blok1601-1610.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part161_blok1601-1610.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1608)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -298,7 +298,7 @@ Kemudian [Allah] [[Tambahan dari M.]] Ta'ala berfirman: ﴿Kalau tidaklah karena
 
 Firman-Nya: ﴿Dan sesungguhnya orang-orang yang diwariskan kepada mereka Al-Kitab sesudah mereka﴾ yakni: generasi belakangan setelah generasi pertama yang mendustakan kebenaran, ﴿benar-benar berada dalam keraguan yang mendalam tentang Kitab itu﴾ yakni: mereka tidak berada di atas keyakinan dalam urusan mereka, melainkan hanya bertaklid kepada nenek moyang dan pendahulu mereka tanpa dalil dan burhan, dan mereka dalam kebingungan dalam urusan mereka, keraguan yang mendalam, dan perpecahan yang jauh.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part161_blok1601-1610.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part161_blok1601-1610.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1609)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part161_blok1601-1610.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part161_blok1601-1610.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1609)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -390,7 +390,7 @@ Firman-Nya: ﴿Allah mengumpulkan antara kita﴾ yakni: pada hari kiamat, sepert
 
 Firman-Nya: ﴿dan kepada-Nyalah kembali (kita)﴾ yakni: tempat kembali dan tempat pulang pada hari perhitungan.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part161_blok1601-1610.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part161_blok1601-1610.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1610)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part161_blok1601-1610.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part161_blok1601-1610.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1610)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -450,7 +450,7 @@ Sabda beliau dalam hadits itu: "Seseorang bersama orang yang ia cintai" adalah m
 
 Firman-Nya: ﴿Ketahuilah, sesungguhnya orang-orang yang membantah tentang terjadinya kiamat﴾ yakni: mendebat tentang keberadaannya dan menolak terjadinya, ﴿benar-benar berada dalam kesesatan yang jauh﴾ yakni: dalam kebodohan yang nyata; karena Yang menciptakan langit dan bumi berkuasa menghidupkan orang-orang mati dengan lebih utama dan lebih patut, sebagaimana firman-Nya: ﴿Dan Dialah yang menciptakan (manusia) dari permulaan, kemudian mengembalikannya (kepada kehidupannya), dan itu lebih mudah bagi-Nya﴾ [Ar-Rum: 27].
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part162_blok1611-1620.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part162_blok1611-1620.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1611)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part162_blok1611-1620.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part162_blok1611-1620.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1611)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -514,7 +514,7 @@ Diriwayatkan oleh Ibnu Jarir dari Al-Hasan bin 'Arafah dengan sanad itu.
 
 Karena itu Allah Ta'ala berfirman: ﴿Yang demikian itu adalah karunia yang besar﴾ yakni: kemenangan yang agung, serta nikmat yang sempurna, melimpah, menyeluruh, dan umum.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part162_blok1611-1620.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part162_blok1611-1620.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1612)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part162_blok1611-1620.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part162_blok1611-1620.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1612)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -714,7 +714,7 @@ Firman-Nya: ﴿Dan Allah menghapuskan yang batil﴾ bukanlah ma'thuf kepada firm
 
 Firman-Nya: ﴿dan membenarkan yang hak dengan kalimat-kalimat-Nya﴾ di-'athaf-kan kepada ﴿Dan Allah menghapuskan yang batil dan membenarkan yang hak﴾ yakni: Dia mengokohkannya, menetapkannya, menjelaskannya, dan menerangkannya dengan kalimat-kalimat-Nya, yakni: dengan hujjah-hujjah dan burhan-burhan-Nya, ﴿Sesungguhnya Dia Maha Mengetahui segala isi hati﴾ yakni: apa yang tersimpan dalam hati dan terkandung dalam batin.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part162_blok1611-1620.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part162_blok1611-1620.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1613)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part162_blok1611-1620.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part162_blok1611-1620.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1613)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -826,7 +826,7 @@ Qatadah berkata: Telah diceritakan kepada kami bahwa seorang laki-laki berkata k
 
 ﴿Dan Dialah Yang Maha Pelindung lagi Maha Terpuji﴾ yakni: Dialah yang mengatur makhluk-Nya dengan apa yang bermanfaat bagi mereka di dunia dan akhirat mereka, dan Dialah yang terpuji kesudahannya dalam segala apa yang Dia takdirkan dan Dia lakukan.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part162_blok1611-1620.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part162_blok1611-1620.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1614)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part162_blok1611-1620.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part162_blok1611-1620.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1614)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -894,7 +894,7 @@ Ia juga berkata [[Dalam T: "meriwayatkan".]]: Telah menceritakan kepada kami aya
 
 Dan telah menceritakan kepada kami ayahku: Telah menceritakan kepada kami 'Ali bin Muhammad Ath-Thanafisi, telah menceritakan kepada kami Waki', dari 'Abdul 'Aziz bin Abi Rawwad, dari Adh-Dhahhak [[Dalam T: "dan ia juga meriwayatkan dari Adh-Dhahhak".]], ia berkata: Kami tidak mengetahui seorang pun yang menghafal Al-Qur'an lalu melupakannya [[Dalam A: "meninggalkannya".]] melainkan karena dosa. Kemudian Adh-Dhahhak membaca: ﴿Dan apa saja musibah yang menimpa kamu maka adalah disebabkan oleh perbuatan tanganmu sendiri, dan Allah memaafkan sebagian besar (dari kesalahan-kesalahanmu)﴾. Kemudian Adh-Dhahhak berkata: Dan musibah apakah yang lebih besar daripada melupakan Al-Qur'an?
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part162_blok1611-1620.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part162_blok1611-1620.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1615)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part162_blok1611-1620.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part162_blok1611-1620.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1615)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -938,7 +938,7 @@ Pendapat ini mengandung kebinasaannya, dan ia sesuai dengan pendapat pertama [[D
 
 Firman-Nya: ﴿Dan supaya orang-orang yang membantah ayat-ayat Kami mengetahui bahwa mereka sekali-kali tidak akan memperoleh jalan ke luar (dari siksaan)﴾ yakni: tidak ada jalan menghindar bagi mereka dari kekuatan dan pembalasan Kami, karena mereka dikalahkan oleh kekuasaan Kami.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part162_blok1611-1620.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part162_blok1611-1620.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1616)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part162_blok1611-1620.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part162_blok1611-1620.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1616)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -982,7 +982,7 @@ Firman-Nya: ﴿dan (bagi) orang-orang yang menerima (mematuhi) seruan Rabb merek
 
 Firman-Nya: ﴿dan (bagi) orang-orang yang apabila mereka diperlakukan dengan zalim, mereka membela diri﴾ yakni: pada mereka ada kekuatan untuk membalas orang yang menzalimi dan memusuhi mereka, mereka tidak lemah dan tidak hina, bahkan mereka mampu membalas orang yang berlaku zalim kepada mereka, meskipun bersama itu apabila mereka berkuasa mereka memaafkan, sebagaimana Yusuf 'alaihis salam berkata kepada saudara-saudaranya: ﴿Pada hari ini tak ada cercaan terhadap kamu, mudah-mudahan Allah mengampuni (kamu), [dan Dia Maha Penyayang di antara para penyayang]﴾ [[Tambahan dari A.]] [Yusuf: 92], padahal ia mampu menghukum mereka dan membalas perbuatan mereka kepadanya. Dan sebagaimana Rasulullah ﷺ memaafkan delapan puluh orang yang mendatangi beliau pada tahun Hudaibiyah, yang turun dari Gunung Tan'im; ketika beliau berkuasa atas mereka, beliau memberi karunia kepada mereka [[Dalam T, M, dan A: "memaafkan mereka".]] padahal beliau mampu membalas. Demikian pula pemaafan beliau terhadap Ghaurats bin Al-Harits, yang bermaksud membunuh beliau [alaihis salam] [[Tambahan dari T.]] ketika ia menghunus pedangnya saat beliau tidur; beliau 'alaihis salam terbangun dan pedang itu terhunus di tangannya, lalu beliau menghardiknya sehingga ia meletakkannya dari tangannya, dan Rasulullah ﷺ mengambil pedang itu dari tangannya, memanggil para sahabatnya, kemudian memberitahu mereka tentang urusan beliau dan laki-laki itu, dan memaafkannya. Demikian pula beliau memaafkan Labid bin Al-A'sham [[Dalam T: "A'sham".]] yang menyihir beliau 'alaihis salam, dan bersama itu beliau tidak mengusiknya dan tidak menegurnya padahal beliau mampu. Demikian pula pemaafan beliau 'alaihis salam terhadap perempuan Yahudi -yaitu Zainab saudari [[Dalam T dan M: "putri".]] Marhab Al-Yahudi dari Khaibar yang dibunuh oleh Mahmud bin Maslamah- yang meracuni kambing (bagian paha depan) pada hari Khaibar, lalu paha itu mengabarkan hal itu kepada beliau, maka beliau memanggilnya dan ia mengaku, lalu beliau bertanya: "Apa yang mendorongmu melakukan itu?" Ia menjawab: "Aku bermaksud: jika engkau seorang nabi, tidak akan mencelakakanmu, dan jika engkau bukan nabi, kami terbebas darimu." Maka beliau melepaskannya 'alaihish shalatu was salam, tetapi ketika Bisyr bin Al-Bara' meninggal karenanya, beliau membunuhnya sebagai qishash. Hadits-hadits dan atsar tentang hal ini sangat banyak, walhamdulillah [[Dalam A: "walillahil hamd wal minnah".]].
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part162_blok1611-1620.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part162_blok1611-1620.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1617)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part162_blok1611-1620.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part162_blok1611-1620.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1617)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -1062,7 +1062,7 @@ Demikian pula Abu Dawud meriwayatkannya dari 'Abdul A'la bin Hammad, dari Sufyan
 
 Hadits ini sangat baik maknanya, dan ia adalah sebab dicelanya Ash-Shiddiq [[Dalam T dan A: "dan ia sesuai dengan keadaan Ash-Shiddiq", dan dalam M: "dan hadits ini sangat baik maknanya dan ia sesuai dengan Ash-Shiddiq".]].
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part162_blok1611-1620.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part162_blok1611-1620.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1618)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part162_blok1611-1620.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part162_blok1611-1620.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1618)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -1102,7 +1102,7 @@ Firman-Nya: ﴿Dan kamu lihat mereka dihadapkan ke neraka﴾ yakni: ke neraka, �
 
 Firman-Nya: ﴿Dan sekali-kali mereka tidak mempunyai seorang penolong pun yang dapat menolong mereka selain Allah﴾ yakni: menyelamatkan mereka dari azab dan siksaan yang mereka alami, ﴿dan barang siapa yang disesatkan Allah, maka tidaklah ada baginya satu jalan pun (untuk mendapat petunjuk)﴾ yakni: tidak ada keselamatan baginya.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part162_blok1611-1620.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part162_blok1611-1620.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1619)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part162_blok1611-1620.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part162_blok1611-1620.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1619)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -1138,7 +1138,7 @@ Firman-Nya: ﴿Jika mereka berpaling﴾ maksudnya: orang-orang musyrik, ﴿maka 
 
 Kemudian Allah Ta'ala berfirman: ﴿Dan sesungguhnya apabila Kami merasakan kepada manusia sesuatu rahmat dari Kami, dia bergembira ria karena rahmat itu﴾ yakni: apabila ia ditimpa kelapangan dan nikmat, ia bergembira karenanya, ﴿dan jika mereka﴾ maksudnya manusia ﴿ditimpa kesusahan﴾ yakni: kekeringan, azab, cobaan, dan kesulitan, ﴿maka sesungguhnya manusia itu amat ingkar﴾ yakni: ia mengingkari nikmat yang telah lalu [[Dalam T dan M: "nikmat-nikmat".]] dan tidak mengenal kecuali saat yang sedang dihadapinya; jika nikmat menimpanya, ia angkuh dan congkak, dan jika cobaan menimpanya, ia berputus asa dan putus harapan, sebagaimana sabda Rasulullah ﷺ [kepada para wanita] [[Tambahan dari T, M, dan A.]]: "Wahai para wanita, bersedekahlah, karena aku melihat kalian adalah penghuni neraka yang terbanyak." Maka seorang wanita berkata: "Mengapa, wahai Rasulullah?" Beliau bersabda: "Karena kalian banyak mengeluh dan mengingkari (kebaikan) suami; seandainya engkau berbuat baik kepada salah seorang dari mereka sepanjang masa, kemudian engkau meninggalkannya sehari, ia berkata: Aku tidak pernah melihat kebaikan darimu sama sekali." [[Diriwayatkan oleh Muslim dalam Shahih-nya no. (79) dari hadits 'Abdullah bin 'Umar radhiyallahu 'anhu, dan no. (80) dari hadits Abu Hurairah radhiyallahu 'anhu.]] Dan inilah keadaan kebanyakan manusia [[Dalam T dan M: "kebanyakan wanita".]] kecuali orang yang Allah beri petunjuk dan ilhamkan kepadanya kebenarannya, dan ia termasuk orang-orang yang beriman dan beramal saleh; maka seorang mukmin sebagaimana sabda Rasulullah ﷺ: "Jika ia ditimpa kesenangan, ia bersyukur dan itu baik baginya; dan jika ia ditimpa kesusahan, ia bersabar dan itu baik baginya; dan hal itu tidak ada pada seorang pun kecuali orang mukmin." [[Diriwayatkan oleh Muslim dalam Shahih-nya no. (2999) dari hadits Shuhaib radhiyallahu 'anhu.]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part162_blok1611-1620.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part162_blok1611-1620.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1620)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part162_blok1611-1620.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part162_blok1611-1620.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1620)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -1158,7 +1158,7 @@ Allah Ta'ala mengabarkan bahwa Dia adalah Pencipta langit dan bumi, Pemilik kedu
 
 Kedudukan ini serupa dengan firman-Nya Ta'ala tentang 'Isa: ﴿dan agar Kami menjadikannya sebagai tanda bagi manusia﴾ [Maryam: 21] yakni: petunjuk bagi mereka atas kekuasaan-Nya, Ta'ala wa Taqaddasa, di mana Dia menciptakan makhluk dalam empat golongan: Adam 'alaihis salam diciptakan dari tanah, bukan dari laki-laki dan bukan dari perempuan; Hawa 'alaihas salam [diciptakan] [[Tambahan dari T.]] dari laki-laki tanpa perempuan; seluruh makhluk selain 'Isa [alaihis salam] [[Tambahan dari T dan M, dan dalam A: "'Isa putra Maryam 'alaihimas salam".]] dari laki-laki dan perempuan; dan 'Isa 'alaihis salam dari perempuan tanpa laki-laki. Maka sempurnalah petunjuk itu dengan penciptaan 'Isa putra Maryam 'alaihimas salam; karena itu Dia berfirman: ﴿dan agar Kami menjadikannya sebagai tanda bagi manusia﴾. Maka kedudukan ini berkenaan dengan para ayah, sedangkan kedudukan yang pertama berkenaan dengan anak-anak, dan masing-masing dari keduanya ada empat golongan, maka Maha Suci Dia Yang Maha Mengetahui lagi Mahakuasa.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part163_blok1621-1630.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part163_blok1621-1630.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1621)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part163_blok1621-1630.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part163_blok1621-1630.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1621)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -1214,7 +1214,7 @@ Firman-Nya: ﴿Dan sesungguhnya kamu﴾ [yakni] [[Tambahan dari M.]] wahai Muham
 
 Akhir tafsir Surah " [Ha Mim] [[Tambahan dari A.]] Asy-Syura" walhamdulillahi Rabbil 'alamin.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part163_blok1621-1630.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part163_blok1621-1630.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1622)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part163_blok1621-1630.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part163_blok1621-1630.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1622)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 

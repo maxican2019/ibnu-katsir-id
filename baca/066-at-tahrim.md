@@ -1,7 +1,7 @@
 # Surat 66. At-Tahrim (التحريم)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1796 · QS 66:1-5
@@ -230,7 +230,7 @@ Abu Ya'la berkata: Ibrahim bin Ar'arah telah menceritakan kepada kami, Abdun Nur
 
 Riwayat ini juga lemah. Diriwayatkan pula secara mursal dari Ibnu Abi Dawud.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part180_blok1791-1800.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part180_blok1791-1800.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1796)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part180_blok1791-1800.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part180_blok1791-1800.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1796)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -378,7 +378,7 @@ Muhammad bin Nashr al-Marwazi berkata: Muhammad bin Muqatil al-Marwazi telah men
 
 Imam Ahmad berkata: Ibrahim bin Ishaq ath-Thalaqani telah menceritakan kepada kami, Ibnu al-Mubarak telah menceritakan kepada kami, dari Yahya bin Hassan, dari seorang laki-laki Bani Kinanah yang berkata: Aku salat di belakang Rasulullah ﷺ pada tahun penaklukan Makkah. Aku mendengar beliau berdoa, "Ya Allah, janganlah Engkau hinakan aku pada hari Kiamat." [[Al-Musnad (4/234).]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part180_blok1791-1800.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part180_blok1791-1800.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1797)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part180_blok1791-1800.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part180_blok1791-1800.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1797)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -418,7 +418,7 @@ Demikian pula yang dikatakan oleh Ikrimah, Sa'id bin Jubair, adh-Dhahhak, dan ul
 
 Sebagian ulama menggunakan ayat yang mulia ini sebagai dalil untuk menunjukkan kelemahan hadis yang banyak dinukil orang, "Barang siapa makan bersama orang yang telah diampuni, ia akan diampuni." Hadis ini tidak memiliki dasar. Yang diriwayatkan hanyalah kisah dari sebagian orang saleh yang bermimpi melihat Nabi ﷺ, lalu ia berkata, "Wahai Rasulullah, apakah engkau pernah bersabda, 'Barang siapa makan bersama orang yang telah diampuni, ia akan diampuni'?" Beliau menjawab, "Tidak, tetapi sekarang aku mengatakannya." [[Syekh Islam Ibnu Taimiyah berkata, "Riwayat ini tidak memiliki sanad menurut para ahli ilmu dan tidak terdapat dalam satu pun kitab kaum muslimin. Mereka hanya meriwayatkannya dari Sinan. Maknanya juga tidak benar secara mutlak, sebab orang-orang kafir dan munafik mungkin saja makan bersama kaum muslimin." Selesai kutipan. Al-Albani menukilkannya dalam Adh-Dha'ifah (1/326). Imam Ibnu al-Qayyim juga menyebutkannya dalam Al-Manar al-Munif (hal. 140) dan berkata, "Palsu. Paling jauh, yang diriwayatkan mengenai hal itu hanyalah mimpi yang dilihat oleh sebagian orang."]] .
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part180_blok1791-1800.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part180_blok1791-1800.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1798)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part180_blok1791-1800.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part180_blok1791-1800.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1798)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -506,7 +506,7 @@ At-Tirmidzi berkata: Muhammad bin Abdul Malik bin Abi asy-Syawarib telah menceri
 
 Ath-Thabrani berkata: Muhammad bin al-Husain bin Ajlan [[Dalam naskah M, A, dan H: "Muhammad bin al-Hasan bin Affan". Itu keliru; redaksi yang ditetapkan di sini sesuai dengan Al-Mu'jam al-Kabir karya ath-Thabrani dan Tarikh Ashbahan.]] al-Ashbahani telah menceritakan kepada kami, Salamah bin Syabib telah menceritakan kepada kami, Ibrahim bin al-Hakam bin Aban telah menceritakan kepada kami, dari ayahnya, dari Ikrimah, dari Ibnu Abbas yang berkata: Rasulullah ﷺ bersabda, "Sungguh, aku berharap surah itu berada di dalam hati setiap orang dari umatku," yakni, "Mahasuci Allah yang di tangan-Nya segala kerajaan." [[Al-Mu'jam al-Kabir (11/242). Al-Hakim meriwayatkannya dalam Al-Mustadrak (1/565) melalui jalur Hafsh bin Umar, dari al-Hakam bin Aban, dengan sanad tersebut. Al-Hakim berkata, "Hadis ini sahih sanadnya, tetapi keduanya (al-Bukhari dan Muslim) tidak meriwayatkannya." Adz-Dzahabi mengomentarinya dengan berkata, "Di dalamnya terdapat Hafsh al-Adani, seorang perawi yang sangat lemah."]] .
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part180_blok1791-1800.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part180_blok1791-1800.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1799)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part180_blok1791-1800.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part180_blok1791-1800.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1799)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 

@@ -1,7 +1,7 @@
 # Surat 74. Al-Muddatsir (المدثر)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1834 · QS 74:1-10
@@ -218,7 +218,7 @@ Firman-Nya: ﴿Maka itulah hari yang sulit.﴾ Maksudnya, hari yang berat.
 
 Kami telah meriwayatkan dari Zurarah bin Aufa—hakim kota Bashrah—bahwa ia mengimami mereka dalam salat Subuh dan membaca surah ini. Ketika sampai pada firman-Nya: ﴿Apabila sangkakala ditiup, maka itulah hari yang sulit, bagi orang-orang kafir tidak mudah,﴾ ia mengeluarkan suara tarikan napas yang keras, kemudian jatuh meninggal dunia. Semoga Allah merahmatinya. [[Diriwayatkan oleh Abu Nu'aim dalam Al-Hilyah (2/258–259).]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part184_blok1831-1840.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part184_blok1831-1840.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1834)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part184_blok1831-1840.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part184_blok1831-1840.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1834)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -370,7 +370,7 @@ Demikianlah riwayat yang terdapat dalam kitab Ibnu Abi Hatim dari Al-Bara'. Namu
 
 At-Tirmidzi juga meriwayatkannya pada pembahasan ayat ini dari Ibnu Abi Umar, dari Sufyan dengan sanad tersebut. [[Sunan At-Tirmidzi no. (3327).]] Ia dan Al-Bazzar berkata: Kami tidak mengetahuinya [[Dalam naskah M tertulis: "tidak diketahui".]] kecuali dari hadis Mujalid. Imam Ahmad juga meriwayatkannya dari Ali bin Al-Madini, dari Sufyan, tetapi hanya menyebutkan bagian tentang *darmak*. [[Al-Musnad (3/361).]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part184_blok1831-1840.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part184_blok1831-1840.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1835)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part184_blok1831-1840.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part184_blok1831-1840.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1835)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -462,7 +462,7 @@ Firman-Nya: ﴿Dan neraka itu tidak lain hanyalah peringatan bagi manusia.﴾ Mu
 
 Kemudian Allah berfirman: ﴿Sekali-kali tidak! Demi bulan, demi malam ketika telah berlalu,﴾ yakni ketika malam telah pergi, ﴿dan demi pagi ketika mulai terang,﴾ yakni ketika cahayanya telah bersinar, ﴿sesungguhnya Saqar itu benar-benar salah satu perkara yang sangat besar.﴾ Maksudnya, neraka itu termasuk perkara yang sangat besar. Demikian dikatakan oleh Ibnu Abbas, Mujahid, Qatadah, Adh-Dhahhak, dan beberapa ulama salaf lainnya. ﴿Sebagai peringatan bagi manusia, yaitu bagi siapa di antara kalian yang ingin maju atau mundur.﴾ Maksudnya, siapa yang ingin menerima peringatan dan memperoleh petunjuk menuju kebenaran, atau siapa yang ingin tertinggal darinya, berpaling, dan menolaknya.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part184_blok1831-1840.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part184_blok1831-1840.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1836)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part184_blok1831-1840.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part184_blok1831-1840.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1836)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -546,7 +546,7 @@ Akhir Tafsir Surah Al-Muddatstsir. Segala puji dan karunia hanya milik Allah.
 
 [Dan cukuplah Allah menjadi penolong kami dan Dia sebaik-baik Pelindung.] [[Tambahan dari naskah M.]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part184_blok1831-1840.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part184_blok1831-1840.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1837)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part184_blok1831-1840.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part184_blok1831-1840.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1837)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 

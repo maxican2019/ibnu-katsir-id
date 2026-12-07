@@ -1,7 +1,7 @@
 # Surat 63. Al-Munafiqun (المنافقون)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1782 · QS 63:1-4
@@ -54,7 +54,7 @@ Firman-Nya: “Mereka menjadikan sumpah-sumpah mereka sebagai perisai, lalu mere
 
 Imam Ahmad berkata: Telah menceritakan kepada kami Yazid, telah menceritakan kepada kami Abdul Malik bin Qudamah al-Jumahi, dari Ishaq bin Bakr [[Dalam naskah A: “Bukair”.]] bin Abil Furat, dari Sa‘id bin Abis Sa‘id al-Maqburi, dari ayahnya, dari Abu Hurairah radhiyallahu ‘anhu, dari Nabi ﷺ, beliau bersabda: “Sesungguhnya orang-orang munafik mempunyai tanda-tanda yang dengannya mereka dikenali: salam penghormatan mereka adalah laknat, makanan mereka adalah hasil rampasan, dan harta rampasan mereka adalah pengkhianatan. Mereka tidak mendekati masjid kecuali dengan menjauhinya, dan tidak mendatangi salat kecuali pada bagian akhirnya. Mereka bersikap sombong, tidak bergaul dan tidak pula disenangi untuk diajak bergaul. Pada malam hari mereka seperti kayu-kayu, sedangkan pada siang hari mereka gaduh.” Yazid pernah mengatakan: “Pada siang hari mereka gaduh.” [[Al-Musnad (2/293).]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part179_blok1781-1790.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part179_blok1781-1790.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1782)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part179_blok1781-1790.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part179_blok1781-1790.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1782)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -170,7 +170,7 @@ Ikrimah, Ibnu Zaid, dan selain keduanya menyebutkan: Ketika orang-orang pulang k
 
 Abu Bakar Abdullah bin az-Zubair berkata dalam Musnad-nya: Sufyan bin Uyainah telah menceritakan kepada kami, Abu Harun al-Madani telah menceritakan kepada kami. Ia berkata: Abdullah bin Abdullah bin Ubay bin Salul berkata kepada ayahnya: “Demi Allah, engkau tidak akan pernah memasuki Madinah sampai engkau mengatakan: ‘Rasulullah ﷺ adalah orang yang kuat, sedangkan aku adalah orang yang lemah.’” Ia berkata: Kemudian ia datang kepada Nabi ﷺ dan berkata: “Wahai Rasulullah, telah sampai kepadaku bahwa engkau ingin membunuh ayahku. Demi Zat yang mengutusmu dengan membawa kebenaran, aku tidak pernah berani menatap wajahnya karena segan kepadanya. Jika engkau menghendaki agar aku membawakan kepalanya kepadamu, sungguh aku akan membawakannya. Sebab, aku tidak suka melihat pembunuh ayahku berjalan di hadapanku.” [[Musnad al-Humaidi (2/520).]] \
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part179_blok1781-1790.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part179_blok1781-1790.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1783)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part179_blok1781-1790.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part179_blok1781-1790.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1783)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -210,7 +210,7 @@ Ibnu Abi Hatim berkata: Ayahku telah menceritakan kepada kami, Ibnu Nufail telah
 
 Akhir Tafsir Surah “Al-Munafiqun”. Segala puji dan karunia adalah milik Allah.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part179_blok1781-1790.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part179_blok1781-1790.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1784)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part179_blok1781-1790.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part179_blok1781-1790.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1784)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 

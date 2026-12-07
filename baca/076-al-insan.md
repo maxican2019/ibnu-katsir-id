@@ -1,7 +1,7 @@
 # Surat 76. Al-Insan (الإنسان)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1841 · QS 76:1-3
@@ -86,7 +86,7 @@ Imam Ahmad berkata: Abdurrazzaq telah menceritakan kepada kami, Ma'mar telah men
 
 Hadis ini juga diriwayatkan dari Affan, dari Wuhaib—dalam naskah A tertulis: “dari Wahb”—dari Abdullah bin Utsman bin Khutsaim dengan sanad tersebut. [[Al-Musnad (3/321).]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part185_blok1841-1850.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part185_blok1841-1850.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1841)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part185_blok1841-1850.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part185_blok1841-1850.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1841)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -256,7 +256,7 @@ Al-Hafizh Ibnu Asakir meriwayatkan dalam biografi Hisyam bin Sulaiman Ad-Darani,
 
 “Syahwat manusia mewariskan kehinaan kepadanya... dan menjerumuskannya ke dalam cobaan yang panjang.” [[Lihat Mukhtashar Tarikh Dimasyq karya Ibnu Manzhur (27/86). Dalam kitab tersebut, bagian awal syair ini berbunyi: “Betapa banyak orang terbunuh oleh syahwat dan tertawan.”]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part185_blok1841-1850.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part185_blok1841-1850.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1842)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part185_blok1841-1850.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part185_blok1841-1850.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1842)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -420,7 +420,7 @@ Firman-Nya: ﴿Sesungguhnya ini adalah balasan untuk kalian, dan usaha kalian te
 
 Firman-Nya: ﴿Dan usaha kalian telah disyukuri.﴾ Maksudnya, Allah membalas amal kalian yang sedikit dengan balasan yang berlimpah.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part185_blok1841-1850.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part185_blok1841-1850.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1843)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part185_blok1841-1850.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part185_blok1841-1850.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1843)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -472,7 +472,7 @@ Kemudian Allah berfirman: ﴿Dia memasukkan siapa yang Dia kehendaki ke dalam ra
 
 [Akhir Surah Al-Insan.] [[Tambahan dari naskah M dan A.]] [Allah lebih mengetahui.] [[Tambahan dari naskah A.]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part185_blok1841-1850.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part185_blok1841-1850.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1844)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part185_blok1841-1850.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part185_blok1841-1850.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1844)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 

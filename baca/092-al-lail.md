@@ -1,7 +1,7 @@
 # Surat 92. Al-Lail (الليل)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1886 · QS 92:1-11
@@ -154,7 +154,7 @@ Ibnu Jarir berkata: Dan disebutkan bahwa ayat ini turun tentang Abu Bakr Ash-Shi
 
 Firman-Nya: ﴿Dan hartanya tidak bermanfaat baginya apabila ia telah binasa (terjatuh)﴾. Mujahid berkata: yakni apabila ia mati. Abu Shalih dan Malik dari Zaid bin Aslam berkata: apabila ia terjatuh ke dalam neraka.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part189_blok1881-1890.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part189_blok1881-1890.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1886)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part189_blok1881-1890.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part189_blok1881-1890.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1886)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 
@@ -246,7 +246,7 @@ Lebih dari satu mufassir telah menyebutkan bahwa ayat-ayat ini turun tentang Abu
 
 Akhir tafsir Surah "Al-Lail" dan segala puji serta karunia bagi Allah [[Dalam A: "ولله الحمد والمنة والثناء الحسن الجميل" (dan bagi Allah segala puji, karunia, dan sanjungan yang baik lagi indah).]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part189_blok1881-1890.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part189_blok1881-1890.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1887)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part189_blok1881-1890.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part189_blok1881-1890.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1887)</sub>
 
 _Terjemahan: claude, status done; tinjauan: machine._
 

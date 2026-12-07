@@ -1,7 +1,7 @@
 # Surat 70. Al-Ma'arij (المعارج)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1818 · QS 70:1-7
@@ -182,7 +182,7 @@ Ibnu Jarir meriwayatkan dari Ya‘qub [[Dalam naskah A: “Manshur”.]], dari I
 
 Firman-Nya: ﴿Maka bersabarlah engkau dengan kesabaran yang baik.﴾ Maksudnya, wahai Muhammad, bersabarlah menghadapi pendustaan kaummu terhadapmu dan permintaan mereka agar azab disegerakan karena mereka menganggap azab itu mustahil terjadi. Hal ini seperti firman-Nya: ﴿Orang-orang yang tidak beriman meminta agar Kiamat segera terjadi, sedangkan orang-orang yang beriman merasa takut terhadapnya dan mengetahui bahwa Kiamat itu benar-benar akan terjadi.﴾ [Asy-Syura: 18]. Allah berfirman: ﴿Sesungguhnya mereka memandangnya jauh (mustahil terjadi),﴾ yakni orang-orang kafir memandang kedatangan azab dan terjadinya Kiamat sebagai sesuatu yang jauh, dalam arti mustahil terjadi. ﴿Sedangkan Kami memandangnya dekat.﴾ Maksudnya, orang-orang beriman meyakini bahwa hal itu dekat, meskipun waktunya tidak diketahui kecuali oleh Allah ‘Azza wa Jalla. Namun, segala sesuatu yang akan datang pasti dekat dan pasti terjadi.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part182_blok1811-1820.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part182_blok1811-1820.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1818)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part182_blok1811-1820.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part182_blok1811-1820.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1818)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -250,7 +250,7 @@ Al-Hasan Al-Bashri berkata, “Wahai anak Adam, engkau telah mendengar ancaman A
 
 Qatadah berkata mengenai firman-Nya: ﴿Serta mengumpulkan harta lalu menyimpannya,﴾ “Ia adalah orang yang sangat gemar mengumpulkan dan menimbun keburukan.”
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part182_blok1811-1820.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part182_blok1811-1820.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1819)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part182_blok1811-1820.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part182_blok1811-1820.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1819)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -338,7 +338,7 @@ Firman-Nya: ﴿Dan orang-orang yang memberikan kesaksian mereka.﴾ Maksudnya, m
 
 Kemudian Allah berfirman: ﴿Dan orang-orang yang memelihara salatnya.﴾ [[Dalam naskah A: “yang senantiasa melaksanakan salatnya”.]] Maksudnya, mereka menjaganya dari segi waktu-waktunya, rukun-rukunnya, kewajiban-kewajibannya, dan perkara-perkara yang dianjurkan di dalamnya. Pembicaraan dibuka dengan menyebut salat dan ditutup pula dengan menyebutnya. Hal ini menunjukkan perhatian terhadap salat dan penegasan kemuliaannya, sebagaimana telah dikemukakan pada awal Surah ﴿Sungguh beruntung orang-orang yang beriman.﴾ Atas dasar itu Allah berfirman di sana: ﴿Mereka itulah orang-orang yang akan mewarisi, yang akan mewarisi (surga) Firdaus. Mereka kekal di dalamnya.﴾ [Al-Mu'minun: 10–11]. Sedangkan di sini Allah berfirman: ﴿Mereka itu berada di dalam surga dan dimuliakan.﴾ Maksudnya, mereka dimuliakan dengan berbagai macam kenikmatan dan kebahagiaan.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part182_blok1811-1820.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part182_blok1811-1820.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1820)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part182_blok1811-1820.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part182_blok1811-1820.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1820)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -422,7 +422,7 @@ Firman-Nya: ﴿Pandangan mereka tertunduk,﴾ maksudnya, tunduk dan merendah. �
 
 Akhir tafsir Surah “Sa'ala Sa'il”. Segala puji dan karunia hanya milik Allah.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part183_blok1821-1830.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part183_blok1821-1830.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1821)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part183_blok1821-1830.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part183_blok1821-1830.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1821)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 

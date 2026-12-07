@@ -1,7 +1,7 @@
 # Surat 81. At-Takwir (التكوير)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1860 · QS 81:1-14
@@ -350,7 +350,7 @@ Firman-Nya: ﴿Setiap jiwa akan mengetahui apa yang telah dihadirkannya.﴾ Inil
 
 Ibnu Abi Hatim berkata: Telah menceritakan kepada kami ayahku, telah menceritakan kepada kami Abdah, telah menceritakan kepada kami Ibnu Al-Mubarak, telah mengabarkan kepada kami Muhammad bin Mutharrif, dari Zaid bin Aslam, dari ayahnya, ia berkata: Ketika turun ayat: ﴿Apabila matahari digulung,﴾ Umar berkata, ketika sampai pada firman-Nya: ﴿Setiap jiwa akan mengetahui apa yang telah dihadirkannya,﴾ ia berkata: "Untuk inilah pembicaraan itu berlangsung."
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part186_blok1851-1860.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part186_blok1851-1860.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1860)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part186_blok1851-1860.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part186_blok1851-1860.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1860)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -582,7 +582,7 @@ Sufyan Ats-Tsauri berkata, dari Sa'id bin 'Abdul 'Aziz, dari Sulaiman bin Musa: 
 
 Akhir tafsir surah "At-Takwir" walhamdulillah [dan almannah] [[tambahan dari (naskah) mim.]] .
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part187_blok1861-1870.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part187_blok1861-1870.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1861)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part187_blok1861-1870.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part187_blok1861-1870.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1861)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 

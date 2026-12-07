@@ -1,7 +1,7 @@
 # Surat 65. Ath-Thalaq (الطلاق)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1790 · QS 65:1
@@ -130,7 +130,7 @@ Abu al-Qasim ath-Thabarani berkata: Ahmad bin Abdullah al-Bazzar at-Tustari tela
 
 An-Nasa'i juga meriwayatkannya. [[Al-Mu‘jam al-Kabir (24/382) dan Sunan an-Nasa'i (6/144).]] Ia meriwayatkannya dari Ahmad bin Yahya ash-Shufi, dari Abu Nu‘aim al-Fadhl bin Dukain, dari Sa‘id bin Yazid, yaitu al-Ahmasi al-Bajali al-Kufi. Abu Hatim ar-Razi berkata: “Ia seorang syaikh; meriwayatkan darinya ...” [[Al-Jarh wa at-Ta‘dil karya Ibnu Abi Hatim (4/74).]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part179_blok1781-1790.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part179_blok1781-1790.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1790)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part179_blok1781-1790.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part179_blok1781-1790.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1790)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -270,7 +270,7 @@ Kemudian Ahmad meriwayatkannya dari Abdurrazzaq, dari Sufyan, dari Basyir, dari 
 
 Firman-Nya: ﴿Sesungguhnya Allah melaksanakan urusan-Nya﴾ yakni, Dia melaksanakan ketetapan-ketetapan dan hukum-hukum-Nya terhadap makhluk-Nya sesuai dengan apa yang Dia kehendaki dan inginkan. ﴿Sungguh, Allah telah menetapkan ukuran bagi segala sesuatu﴾ sebagaimana firman-Nya: ﴿Dan segala sesuatu di sisi-Nya ada ukurannya.﴾ [Ar-Ra'd: 8]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part180_blok1791-1800.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part180_blok1791-1800.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1791)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part180_blok1791-1800.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part180_blok1791-1800.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1791)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -398,7 +398,7 @@ Firman-Nya: ﴿Barang siapa bertakwa kepada Allah, niscaya Dia menjadikan kemuda
 
 Kemudian Allah berfirman: ﴿Itulah perintah Allah yang diturunkan-Nya kepada kamu﴾ yakni, hukum dan syariat-Nya yang Dia turunkan kepada kalian melalui perantaraan Rasulullah ﷺ. ﴿Barang siapa bertakwa kepada Allah, niscaya Dia akan menghapus kesalahan-kesalahannya dan melipatgandakan pahala baginya﴾ yakni, Dia menghilangkan hal yang dikhawatirkan darinya dan memberikan pahala yang berlimpah atas amal yang sedikit.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part180_blok1791-1800.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part180_blok1791-1800.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1792)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part180_blok1791-1800.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part180_blok1791-1800.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1792)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -494,7 +494,7 @@ Abu Hurairah berkata, "Demi Zat yang jiwa Abu al-Qasim berada di tangan-Nya, itu
 
 Di tempat lain, Ahmad berkata: Abu Amir telah menceritakan kepada kami, Abu Bakr telah menceritakan kepada kami, dari Hisyam, dari Muhammad—yaitu Ibnu Sirin—dari Abu Hurairah yang berkata: Seorang laki-laki masuk menemui keluarganya. Ketika melihat keadaan mereka yang sangat membutuhkan, ia keluar menuju tanah lapang. Setelah istrinya melihat hal itu, ia bangkit menuju alat penggiling, meletakkan biji-bijian di dalamnya, lalu menuju tungku dan menyalakannya. Kemudian ia berdoa, "Ya Allah, berilah kami rezeki." Ia pun melihat, ternyata wadah besar telah penuh. Ia pergi ke tungku dan mendapati tungku itu juga telah penuh. Suaminya kemudian pulang dan bertanya, "Apakah kalian mendapatkan sesuatu setelah aku pergi?" Istrinya menjawab, "Ya, dari Tuhan kita." Laki-laki itu bangkit menuju alat penggiling, lalu menceritakan kejadian tersebut kepada Nabi ﷺ. Nabi ﷺ bersabda, "Ketahuilah, seandainya engkau tidak mengangkatnya, niscaya alat itu akan terus berputar sampai hari kiamat." [[Al-Musnad (2/513).]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part180_blok1791-1800.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part180_blok1791-1800.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1793)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part180_blok1791-1800.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part180_blok1791-1800.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1793)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -534,7 +534,7 @@ Ibnu Jarir berkata, "Pendapat yang benar ialah bahwa rasul merupakan penjelas da
 
 Penafsiran yang serupa dengan ini telah dikemukakan sebelumnya lebih dari satu kali, sehingga tidak perlu diulang kembali.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part180_blok1791-1800.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part180_blok1791-1800.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1794)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part180_blok1791-1800.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part180_blok1791-1800.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1794)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -578,7 +578,7 @@ Imam Abu Bakr Abdullah bin Muhammad bin Abi ad-Dunya al-Qurasyi berkata dalam ki
 
 Hadis ini mursal dan sangat mungkar. Utsman bin Abi Dahrasy disebutkan oleh Ibnu Abi Hatim dalam kitabnya. Ia berkata, "Ia meriwayatkan dari seorang laki-laki dari keluarga al-Hakam bin Abi al-Ash. Sufyan bin Uyainah, Yahya bin Sulaim ath-Tha'ifi, dan Ibnu al-Mubarak meriwayatkan darinya." Aku mendengar ayahku mengatakan demikian. [[Al-Jarh wat-Ta'dil (6/149).]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part180_blok1791-1800.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part180_blok1791-1800.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1795)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part180_blok1791-1800.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part180_blok1791-1800.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1795)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 

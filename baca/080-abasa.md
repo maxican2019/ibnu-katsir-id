@@ -1,7 +1,7 @@
 # Surat 80. 'Abasa (عبس)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1857 · QS 80:1-16
@@ -119,7 +119,7 @@ Firman-Nya: (Yang mulia lagi berbakti), maksudnya, penciptaan mereka mulia, baik
 
 Imam Ahmad berkata: Telah menceritakan kepada kami Ismail, telah menceritakan kepada kami Hisyam, dari Qatadah, dari Zurarah bin Aufa, dari Sa'd bin Hisyam, dari Aisyah, ia berkata: Rasulullah ﷺ bersabda: "Orang yang membaca Al-Qur'an dengan mahir akan bersama para utusan yang mulia lagi berbakti. Adapun orang yang membaca Al-Qur'an dengan terbata-bata dan merasa kesulitan, maka baginya dua pahala." Seluruh imam hadis meriwayatkannya melalui jalur Qatadah dengan sanad tersebut [[Al-Musnad (6/48), Shahih Al-Bukhari nomor (4937), Shahih Muslim nomor (798), Sunan Abu Dawud nomor (1454), Sunan At-Tirmidzi nomor (2904), Sunan An-Nasa'i Al-Kubra nomor (8047), dan Sunan Ibnu Majah nomor (3779).]].
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part186_blok1851-1860.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part186_blok1851-1860.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1857)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part186_blok1851-1860.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part186_blok1851-1860.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1857)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -244,7 +244,7 @@ Sanad riwayat ini sahih. Lebih dari seorang perawi meriwayatkannya dari Anas den
 
 Firman-Nya: (Sebagai kesenangan bagi kalian dan bagi hewan ternak kalian), maksudnya, sebagai sumber kehidupan bagi kalian dan hewan ternak kalian di negeri ini hingga hari Kiamat.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part186_blok1851-1860.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part186_blok1851-1860.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1858)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part186_blok1851-1860.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part186_blok1851-1860.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1858)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -348,7 +348,7 @@ Firman-Nya: (Mereka itulah orang-orang kafir lagi durhaka). Maksudnya, hati mere
 
 Akhir tafsir Surah "'Abasa". Segala puji dan karunia hanyalah milik Allah.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part186_blok1851-1860.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part186_blok1851-1860.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1859)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part186_blok1851-1860.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part186_blok1851-1860.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1859)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 

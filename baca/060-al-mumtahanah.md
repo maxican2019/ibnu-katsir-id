@@ -1,7 +1,7 @@
 # Surat 60. Al-Mumtahanah (الممتحنة)
 
 > **Penafian.** Terjemahan Indonesia pada data ini dihasilkan dengan bantuan kecerdasan buatan (AI) dan penyuntingan manual, dan belum diverifikasi sepenuhnya oleh ahli tafsir atau ahli bahasa Arab. Teks dapat mengandung kesalahan; rujuklah kitab asli dan ulama untuk hal yang penting.
-> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/<pengguna>/<repo>), versi data 0.1.0. Lihat [TERMS.md](https://github.com/<pengguna>/<repo>/blob/main/TERMS.md).
+> Sumber: Tafsir Ibnu Katsir, Tafsir Ibnu Katsir Terbuka (Arab + Indonesia) (https://github.com/maxican2019/ibnu-katsir-id), versi data 0.1.0. Lihat [TERMS.md](https://github.com/maxican2019/ibnu-katsir-id/blob/main/TERMS.md).
 
 
 ### Blok 1767 · QS 60:1-3
@@ -122,7 +122,7 @@ Sebab turunnya bagian awal surah yang mulia ini ialah kisah Hathib bin Abi Balta
 
 "Muslim dan Abu Dawud meriwayatkannya dari hadis Hammad bin Salamah dengan sanad tersebut [[Musnad (3/268), Shahih Muslim no. (203), dan Sunan Abu Dawud no. (8174).]] .
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part177_blok1761-1770.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part177_blok1761-1770.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1767)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part177_blok1761-1770.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part177_blok1761-1770.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1767)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -194,7 +194,7 @@ Allah Ta'ala berfirman kepada hamba-hamba-Nya yang beriman, yang Dia perintahkan
 
 "Ali bin Abi Thalhah meriwayatkan dari Ibnu Abbas: ﴿Yang Mahakaya﴾ ialah Dia yang sempurna kekayaan-Nya. Dia adalah Allah. Sifat ini hanya layak bagi-Nya. Tidak ada yang setara dengan-Nya dan tidak ada sesuatu pun yang menyerupai-Nya. Mahasuci Allah Yang Maha Esa lagi Maha Mengalahkan. ﴿Yang Maha Terpuji﴾ ialah Zat yang layak dipuji oleh makhluk-Nya. Maksudnya, Dia terpuji dalam seluruh perbuatan dan perkataan-Nya. Tidak ada tuhan selain Dia dan tidak ada Rabb selain Dia."
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part177_blok1761-1770.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part177_blok1761-1770.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1768)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part177_blok1761-1770.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part177_blok1761-1770.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1768)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -286,7 +286,7 @@ Firman Allah Ta'ala: ﴿Sesungguhnya Allah mencintai orang-orang yang berlaku ad
 
 Firman Allah Ta'ala: ﴿Sesungguhnya Allah hanya melarang kalian menjadikan sebagai teman setia orang-orang yang memerangi kalian karena agama, mengusir kalian dari negeri kalian, dan membantu pihak lain untuk mengusir kalian. Barang siapa menjadikan mereka sebagai teman setia, mereka itulah orang-orang yang zalim﴾. Allah Ta'ala melarang kalian menjadikan mereka sebagai sekutu dan teman dekat, serta memerintahkan kalian memusuhi mereka. Kemudian Allah mempertegas larangan tersebut dan memperingatkan agar tidak menjadikan mereka sebagai teman setia, sebagaimana firman-Nya: ﴿Wahai orang-orang yang beriman, janganlah kalian menjadikan orang-orang Yahudi dan Nasrani sebagai teman setia﴾ [Al-Ma'idah: 51].
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part177_blok1761-1770.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part177_blok1761-1770.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1769)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part177_blok1761-1770.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part177_blok1761-1770.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1769)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -438,7 +438,7 @@ Demikian pula Mujahid berkata mengenai firman-Nya: ﴿Lalu kalian memperoleh kem
 
 Pendapat ini tidak bertentangan dengan pendapat pertama. Sebab, apabila cara pertama memungkinkan untuk dilakukan, itulah yang lebih utama. Jika tidak memungkinkan, maka pembayaran diambil dari harta rampasan perang yang diperoleh dari tangan orang-orang kafir. Ketentuan ini lebih luas, dan inilah yang dipilih oleh Ibnu Jarir. Segala puji dan karunia adalah milik Allah.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part177_blok1761-1770.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part177_blok1761-1770.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1770)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part177_blok1761-1770.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part177_blok1761-1770.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1770)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -634,7 +634,7 @@ Muslim meriwayatkan hadis ini secara tersendiri dalam Shahih-nya melalui hadis A
 
 Dari Abu Sa'id, bahwa Rasulullah ﷺ melaknat perempuan yang meratap dan perempuan yang mendengarkan ratapan. Hadis ini diriwayatkan oleh Abu Dawud. [[Sunan Abu Dawud no. 3128.]]
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part178_blok1771-1780.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part178_blok1771-1780.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1771)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part178_blok1771-1780.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part178_blok1771-1780.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1771)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
@@ -670,7 +670,7 @@ Penafsiran kedua: Maknanya ialah sebagaimana orang-orang kafir yang berada di da
 
 Al-A'masy meriwayatkan dari Abu Adh-Dhuha, dari Masruq, dari Ibnu Mas'ud mengenai firman-Nya: ﴿Sebagaimana orang-orang kafir telah berputus asa terhadap penghuni kubur﴾. Ia berkata: Seperti keputusasaan orang kafir ketika ia meninggal, melihat pahala yang akan diterimanya, dan menyaksikannya. Ini juga merupakan pendapat Mujahid, Ikrimah, Muqatil, Ibnu Zaid, Al-Kalbi, dan Manshur. Inilah pendapat yang dipilih oleh Ibnu Jarir.
 
-<sub>[Koreksi terjemahan](https://github.com/<pengguna>/<repo>/blob/main/data/id/ibnu_katsir_INDONESIA_part178_blok1771-1780.md) · [Koreksi teks Arab](https://github.com/<pengguna>/<repo>/blob/main/data/ar/ibnu_katsir_ARAB_part178_blok1771-1780.md) · [Laporkan kesalahan](https://github.com/<pengguna>/<repo>/issues/new?title=Blok+1772)</sub>
+<sub>[Koreksi terjemahan](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/id/ibnu_katsir_INDONESIA_part178_blok1771-1780.md) · [Koreksi teks Arab](https://github.com/maxican2019/ibnu-katsir-id/blob/main/data/ar/ibnu_katsir_ARAB_part178_blok1771-1780.md) · [Laporkan kesalahan](https://github.com/maxican2019/ibnu-katsir-id/issues/new?title=Blok+1772)</sub>
 
 _Terjemahan: manual, status done; tinjauan: machine._
 
