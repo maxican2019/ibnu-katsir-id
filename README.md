@@ -11,7 +11,7 @@ Repositori ini menyimpan **Tafsir Ibnu Katsir** lengkap: 1.911 blok tafsir yang 
   - Terjemahan Indonesia: folder [`data/id/`](data/id) (10 blok per berkas).
   - Teks Arab: folder [`data/ar/`](data/ar).
 - Satu **blok** adalah satu bagian tafsir yang membahas satu ayat atau beberapa ayat berurutan. Judul tiap blok memuat rujukan ayatnya, misalnya `QS 2:255`.
-- Versi bacaan per surat (`baca/`) sedang disiapkan.
+- Versi bacaan per surat (Arab + Indonesia): [`baca/`](baca/README.md), dibangun otomatis dari data.
 - Menemukan kesalahan? Lihat [Cara berkontribusi](CONTRIBUTING.md); tersedia jalur yang tidak memerlukan keahlian teknis.
 
 ## Untuk pengembang: API
@@ -47,6 +47,7 @@ python scripts/validate.py                        # periksa data
 python scripts/md_to_db.py --out ibnu_katsir_id_full.db
 python scripts/build_api.py --out dist            # hasil: dist/api/v1/
 python scripts/check_api.py dist                  # uji hasil build
+python scripts/build_baca.py                      # hasil: baca/
 ```
 
 Hanya butuh Python 3.9 atau lebih baru, tanpa paket tambahan.
@@ -63,6 +64,8 @@ Hanya butuh Python 3.9 atau lebih baru, tanpa paket tambahan.
 data/ar/      teks Arab (sumber kebenaran)
 data/id/      terjemahan Indonesia (sumber kebenaran)
 data/meta/    nama surat dan batas juz
-scripts/      validasi dan pembangun API / database
+baca/         Markdown bacaan per surat (dibuat bot)
+scripts/      validasi dan pembangun API / database / bacaan
+.github/      workflow CI, templat isu dan pull request
 config/       pengaturan proyek dan teks penafian
 ```
