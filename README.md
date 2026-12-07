@@ -16,7 +16,7 @@ Repositori ini menyimpan **Tafsir Ibnu Katsir** lengkap: 1.911 blok tafsir yang 
 
 ## Untuk pengembang: API
 
-Basis URL (setelah situs terbit): `https://<pengguna>.github.io/<repo>/api/v1/`
+Basis URL (setelah situs terbit): `https://maxican2019.github.io/ibnu-katsir-id/api/v1/`
 
 | Kebutuhan | Endpoint |
 |---|---|
