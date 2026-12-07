@@ -1,0 +1,101 @@
+name: Terbitkan
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+    paths-ignore: ['baca/**', 'CHANGELOG.md']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: terbitkan
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Validasi
+        run: python scripts/validate.py
+      - name: Bangun API
+        run: |
+          export SOURCE_DATE_EPOCH=$(git log -1 --format=%ct)
+          python scripts/build_api.py --out dist
+          python scripts/check_api.py dist
+      - name: Bangun database
+        run: python scripts/md_to_db.py --out ibnu_katsir_id_full.db
+      - name: Siapkan situs
+        run: |
+          cp config/notice.json dist/notice.json
+          touch dist/.nojekyll
+          tar -czf api-v1.tar.gz -C dist api
+          gzip -k -9 ibnu_katsir_id_full.db
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rilis
+          path: |
+            api-v1.tar.gz
+            ibnu_katsir_id_full.db.gz
+
+  pages:
+    needs: build
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
+
+  baca:
+    needs: build
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python scripts/build_baca.py
+      - name: Commit bila ada perubahan
+        run: |
+          if [ -n "$(git status --porcelain baca)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add baca
+            git commit -m "Bangun ulang baca/ [skip ci]"
+            git push
+          fi
+
+  release:
+    needs: build
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: rilis
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            api-v1.tar.gz
+            ibnu_katsir_id_full.db.gz
+          generate_release_notes: true

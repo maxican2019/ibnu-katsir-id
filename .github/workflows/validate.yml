@@ -1,0 +1,64 @@
+name: Validasi
+
+on:
+  pull_request:
+    paths: ['data/**', 'scripts/**', 'config/**', 'VERSION']
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Pull request terjemahan tidak boleh mengubah teks Arab (dan sebaliknya)
+        run: |
+          git diff --name-only origin/${{ github.base_ref }}...HEAD > changed.txt
+          cat changed.txt
+          if grep -q '^data/ar/' changed.txt && grep -q '^data/id/' changed.txt; then
+            echo "::error::Satu pull request tidak boleh mengubah data/ar/ dan data/id/ sekaligus."
+            exit 1
+          fi
+          if grep -q '^data/ar/' changed.txt; then
+            echo "::notice::Menyentuh data/ar/: butuh label perlu-tinjauan-arab dan persetujuan penelaah Arab."
+          fi
+
+      - name: Batas 10 blok per pull request
+        run: |
+          python3 - <<'PY'
+          import subprocess, re
+          import os, sys
+          sys.path.insert(0, 'scripts')
+          from mdlib import parse_file
+          files = [l for l in open('changed.txt').read().split() if l.startswith('data/') and l.endswith('.md')]
+          touched = 0
+          for f in files:
+              base = subprocess.run(['git','show',f'origin/${{ github.base_ref }}:{f}'], capture_output=True, text=True, encoding='utf-8').stdout
+              old = {}
+              if base:
+                  open('/tmp/old.md','w',encoding='utf-8').write(base)
+                  old = {a['id']: t for a, t, _ in parse_file('/tmp/old.md')}
+              for a, t, _ in parse_file(f):
+                  if old.get(a['id']) != t: touched += 1
+          print('blok berubah:', touched)
+          if touched > 10:
+              print('::error::Lebih dari 10 blok berubah; pecah menjadi beberapa pull request.')
+              sys.exit(1)
+          PY
+
+      - name: Validasi data
+        run: python scripts/validate.py
+
+      - name: Uji build (database, API, bacaan)
+        run: |
+          python scripts/md_to_db.py --out /tmp/uji.db
+          python scripts/build_api.py --out /tmp/dist
+          python scripts/check_api.py /tmp/dist
+          python scripts/build_baca.py --out /tmp/baca

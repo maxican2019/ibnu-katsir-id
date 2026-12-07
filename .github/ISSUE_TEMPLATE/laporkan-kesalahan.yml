@@ -1,0 +1,34 @@
+name: Laporkan kesalahan
+description: Laporkan salah ketik, salah terjemah, atau kesalahan teks Arab pada sebuah blok
+labels: [koreksi]
+body:
+  - type: input
+    id: blok
+    attributes:
+      label: Nomor blok
+      description: Ada di judul `### Blok N · QS …`
+    validations:
+      required: true
+  - type: dropdown
+    id: jenis
+    attributes:
+      label: Jenis kesalahan
+      options: [Salah ketik, Terjemahan, Teks Arab, Format]
+    validations:
+      required: true
+  - type: textarea
+    id: salah
+    attributes:
+      label: Teks yang salah
+    validations:
+      required: true
+  - type: textarea
+    id: usulan
+    attributes:
+      label: Usulan perbaikan
+    validations:
+      required: true
+  - type: textarea
+    id: rujukan
+    attributes:
+      label: Rujukan (kitab, jilid, halaman)
